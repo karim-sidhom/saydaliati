@@ -2,10 +2,10 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <script>/*FARHOUM-BRIDGE v1 : actif seulement avec ?bridge=1, n'ajoute rien au fonctionnement normal*/
+    <script>/*FARHOUM-BRIDGE v2 (rayon min 2 km : toutes les pharmacies) : actif seulement avec ?bridge=1, n'ajoute rien au fonctionnement normal*/
 (function(){
   if(location.search.indexOf('bridge=1')<0) return;
-  var APP="saydaliati", QS="amenity=pharmacy", DEF="\u0635\u064a\u062f\u0644\u064a\u0629", RADII=[0.5, 1, 2, 5, 10, 20], BAD=[];
+  var APP="saydaliati", QS="amenity=pharmacy", DEF="\u0635\u064a\u062f\u0644\u064a\u0629", RADII=[2, 5, 10, 20], BAD=[];
   function d2r(x){return x*Math.PI/180;}
   function hav(a,b,c,e){var R=6371,dl=d2r(c-a),dn=d2r(e-b),x=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(d2r(a))*Math.cos(d2r(c))*Math.sin(dn/2)*Math.sin(dn/2);return R*2*Math.atan2(Math.sqrt(x),Math.sqrt(1-x));}
   function vb(lat,lon,r){var lD=r/111.32,oD=r/(111.32*Math.max(Math.cos(d2r(lat)),0.1));return (lon-oD).toFixed(5)+','+(lat-lD).toFixed(5)+','+(lon+oD).toFixed(5)+','+(lat+lD).toFixed(5);}
