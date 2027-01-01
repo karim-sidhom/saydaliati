@@ -33,6 +33,16 @@ function extraire(html, gouvernorat) {
   throw new Error("aucune liste de nuit sur la page");
 }
 
+// Numéro tunisien valable = +216 et 8 chiffres. Un numéro partagé par deux gouvernorats est faux quelque part : on l'enlève.
+function nettoyerTel(liste) {
+  const ou = {};
+  for (const p of liste) {
+    if (!/^\+216[2-9]\d{7}$/.test(p.tel ?? "")) p.tel = null;
+    else (ou[p.tel] ??= new Set()).add(p.gouvernorat);
+  }
+  for (const p of liste) if (p.tel && ou[p.tel].size > 1) p.tel = null;
+}
+
 const pharmacies = [], erreurs = [];
 for (const g of GOUVERNORATS) {
   try {
@@ -47,6 +57,7 @@ for (const g of GOUVERNORATS) {
   }
   await new Promise((ok) => setTimeout(ok, 2000)); // on ménage leur serveur
 }
+nettoyerTel(pharmacies);
 if (!pharmacies.length) { console.error("Rien récupéré : l'ancien nuits.json est conservé."); process.exit(1); }
 await writeFile("nuits.json.tmp", JSON.stringify({
   releve: new Date().toISOString(), type: "nuit",
