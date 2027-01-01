@@ -416,7 +416,11 @@
 
         /* ══ GARDE / NUIT ══ */
         .garde-maj { display:none; font-size:12px; color:var(--text-dim); margin-bottom:14px; text-align:center; }
-        #sec-nuit { display:none; }
+        #sec-nuit, #sec-toutes { display:none; }
+        #sec-toutes { margin-bottom:28px; }
+        #toutes-titre { display:none; font-size:13px; color:var(--text-dim); text-align:center; margin:14px 0; }
+        .p-ferme { display:inline-block; margin-top:5px; padding:2px 10px; border-radius:20px; font-size:12px; font-weight:700; color:#ffb3bd; background:rgba(232,68,90,0.16); border:1px solid rgba(232,68,90,0.45); }
+        .est-fermee .p-name, .est-fermee .p-rank { opacity:.65; }
         #sec-nuit .sec-head { justify-content:space-between; }
         #sec-nuit .sec-head bdi { font-family:'Tajawal',sans-serif; font-size:13px; color:var(--text-dim); }
         .p-nuit { font-family:'Amiri',serif; font-size:15px; font-weight:700; color:var(--gold-bright); }
@@ -885,6 +889,12 @@
         <div class="garde-maj" id="nuit-maj"></div>
         <div class="pharmacy-list" id="nuit-list"></div>
     </section>
+    <!-- BOUTON : toutes les autres, marquées fermées -->
+    <section id="sec-toutes">
+        <button id="btn-toutes" class="load-more-btn" aria-expanded="false" aria-controls="toutes-list" onclick="basculerToutes()"></button>
+        <div id="toutes-titre"></div>
+        <div class="pharmacy-list" id="toutes-list" style="margin:0"></div>
+    </section>
     <section id="sec-jour">
     <div class="sec-head">
         <span>☽</span>
@@ -1076,15 +1086,17 @@ function haversineKm(a,b,c,e){const R=6371,dL=d2r(c-a),dO=d2r(e-b),x=Math.sin(dL
 
 function showNotif(text,imp){if(!window.Toastify){console.info(text);return;}Toastify({text,duration:4000,gravity:'bottom',position:'right',stopOnFocus:false,style:{background:imp?'rgba(212,160,23,0.92)':'rgba(6,13,58,0.95)',color:imp?'#060d3a':'#b8a878',border:imp?'1px solid #f5c842':'1px solid rgba(212,160,23,0.3)',borderRadius:'10px',fontFamily:"'Tajawal',sans-serif",fontSize:'13px',fontWeight:'700',padding:'10px 16px',boxShadow:'0 4px 16px rgba(0,0,0,0.5)'}}).showToast();}
 
-function pharmacyState(msg){const l=document.getElementById('pharmacy-list');l.innerHTML='';const d=document.createElement('div');d.className='p-state';d.textContent=msg;l.appendChild(d);}
+let listeCible='pharmacy-list', dejaAffichees=[];
+function pharmacyState(msg){const l=document.getElementById(listeCible);l.innerHTML='';const d=document.createElement('div');d.className='p-state';d.textContent=msg;l.appendChild(d);}
 
 function renderPharmacies(items,radiusKm,shown=5,placeLabel='',onExpand=null){
     // Annoncer la première page seulement
     // La nuit en Tunisie, l'orateur lit la rubrique « pharmacies de nuit »
-    if(shown===5&&!ttsNuit) announcePharmacies(items);
+    const enPlus=listeCible==='toutes-list', fermee=enPlus?texteFermee():'';
+    if(shown===5&&!ttsNuit&&!enPlus) announcePharmacies(items);
     const sfx=placeLabel?` — ${placeLabel}`:'';
-    document.getElementById('zone-title').textContent=`الصيدليات${sfx} (< ${radiusKm} كم)`;
-    const list=document.getElementById('pharmacy-list'); list.innerHTML='';
+    document.getElementById(enPlus?'toutes-titre':'zone-title').textContent=`${enPlus?'باقي الصيدليات':'الصيدليات'}${sfx} (< ${radiusKm} كم)`;
+    const list=document.getElementById(listeCible); list.innerHTML='';
     items.slice(0,shown).forEach((m,i)=>{
         const item=document.createElement('div');item.className='pharmacy-item';
         const rank=document.createElement('div');rank.className='p-rank';rank.textContent=i+1;
@@ -1092,13 +1104,14 @@ function renderPharmacies(items,radiusKm,shown=5,placeLabel='',onExpand=null){
         const nm=document.createElement('div');nm.className='p-name';nm.textContent=m.name;
         const ds=document.createElement('div');ds.className='p-dist';ds.textContent=`📍 ${m.dist<1?(m.dist*1000).toFixed(0)+' م':m.dist.toFixed(2)+' كم'}`;
         info.append(nm,ds);
+        if(fermee){const f=document.createElement('div');f.className='p-ferme';f.textContent=fermee;info.append(f);item.classList.add('est-fermee');}
         const btn=document.createElement('a');btn.className='btn-map';btn.target='_blank';btn.rel='noopener';
         btn.href=`https://www.google.com/maps/search/?api=1&query=${m.lat}%2C${m.lon}`;
         btn.textContent='✦ خريطة';
         item.append(rank,info,btn); list.appendChild(item);
     });
-    if(shown<items.length){const rem=items.length-shown;const more=document.createElement('button');more.className='load-more-btn';more.textContent=`✦ عرض 5 صيدليات أخرى (${rem} متبقية)`;more.onclick=()=>renderPharmacies(items,radiusKm,shown+5,placeLabel,onExpand);list.appendChild(more);}
-    else if(onExpand){const more=document.createElement('button');more.className='load-more-btn';more.textContent='☽ توسيع نطاق البحث';more.onclick=onExpand;list.appendChild(more);}
+    if(shown<items.length){const rem=items.length-shown;const more=document.createElement('button');more.className='load-more-btn';more.textContent=`✦ عرض 5 صيدليات أخرى (${rem} متبقية)`;more.onclick=()=>{listeCible=enPlus?'toutes-list':'pharmacy-list';renderPharmacies(items,radiusKm,shown+5,placeLabel,onExpand);};list.appendChild(more);}
+    else if(onExpand){const more=document.createElement('button');more.className='load-more-btn';more.textContent='☽ توسيع نطاق البحث';more.onclick=()=>{listeCible=enPlus?'toutes-list':'pharmacy-list';onExpand();};list.appendChild(more);}
 }
 
 function viewbox(lat,lon,r){const lD=r/111.32,oD=r/(111.32*Math.max(Math.cos(d2r(lat)),0.1));return`${(lon-oD).toFixed(5)},${(lat-lD).toFixed(5)},${(lon+oD).toFixed(5)},${(lat+lD).toFixed(5)}`;}
@@ -1154,13 +1167,54 @@ function texteMaj(iso){
 }
 const nomPropre=n=>n.toLowerCase().replace(/(^|[\s('’.-])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase());
 function fermeesGet(P){try{return JSON.parse(memoGet('fermees-'+P.cle))||{};}catch(e){return{};}}
+// Prochaine ouverture normale, hors dimanches et jours fériés connus
+let listeRecue=true; // false : liste absente, on ne peut pas affirmer « fermée »
+function texteFermee(){
+    if(!listeRecue)return'قد تكون مغلقة الآن';
+    const t=heureTunis(),m=t.getUTCHours()*60+t.getUTCMinutes(),jours=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+    for(let k=0;k<8;k++){
+        const d=new Date(t);d.setUTCDate(d.getUTCDate()+k);
+        const iso=jourISO(d),h=[5,6,7].includes(d.getUTCMonth())?480:510;
+        if(d.getUTCDay()===0||FERIES.includes(iso.slice(5))||FERIES_MOBILES.includes(iso)||gardePubliee===iso||(k===0&&m>=h))continue;
+        return`مغلقة الآن · تفتح ${k===0?'اليوم':k===1?'غداً':jours[d.getUTCDay()]} ${h===480?'08:00':'08:30'}`;
+    }
+    return'مغلقة الآن';
+}
+let toutesOuvertes=false, posToutes=null;
+function majBoutonToutes(){
+    const b=document.getElementById('btn-toutes');
+    b.textContent=toutesOuvertes?'✕ إخفاء باقي الصيدليات':(listeRecue?'✦ عرض كل الصيدليات (مغلقة الآن)':'✦ عرض كل الصيدليات (قد تكون مغلقة)');
+    b.setAttribute('aria-expanded',toutesOuvertes);
+    document.getElementById('toutes-titre').style.display=toutesOuvertes?'block':'none';
+    if(!toutesOuvertes)document.getElementById('toutes-list').innerHTML='';
+}
+async function basculerToutes(){
+    toutesOuvertes=!toutesOuvertes; majBoutonToutes();
+    if(!toutesOuvertes||!posToutes)return;
+    document.getElementById('toutes-titre').textContent='';
+    listeCible='toutes-list';
+    await chercherToutes(posToutes.lat,posToutes.lon,pharmacySearchSeq,posToutes.label,true);
+}
+// Ne jamais marquer « fermée » une pharmacie déjà affichée comme ouverte
+const motsNom=n=>new Set((n||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().split(/[^\p{L}]+/u).filter(x=>x.length>3&&!/^(pharmacie|صيدلية|nuit)$/.test(x)));
+function estDejaOuverte(m){
+    return dejaAffichees.some(p=>{
+        if(p.lat==null)return false;
+        const d=haversineKm(m.lat,m.lon,p.lat,p.lon); if(d<0.04)return true; if(d>0.4)return false;
+        const a=motsNom(m.name); return[...motsNom(p.name)].some(x=>a.has(x));
+    });
+}
 function majRubriques(visible){
-    const nuit=periodeGarde().nuit,sn=document.getElementById('sec-nuit'),sj=document.getElementById('sec-jour');
-    ttsNuit=visible&&nuit;
-    sn.style.display=visible?'block':'none';
-    sj.style.display=ttsNuit?'none':'block'; // la nuit : uniquement les pharmacies de nuit
-    if(visible)sj.parentNode.insertBefore(sj,sn);
-    document.getElementById('garde-maj').style.display='none';
+    const P=periodeGarde(),$=i=>document.getElementById(i),sn=$('sec-nuit'),sj=$('sec-jour'),st=$('sec-toutes');
+    ttsNuit=visible&&P.nuit;
+    // Le malade voit d'abord ce qui est ouvert ; le reste est derrière le bouton
+    sn.style.display=visible&&!P.garde||ttsNuit?'block':'none';
+    if(!visible)sn.style.display='none';
+    sj.style.display=ttsNuit?'none':'block';
+    st.style.display=visible&&(P.nuit||P.garde)?'block':'none';
+    const parent=sj.parentNode,fin=[sn,sj,st].reduce((a,b)=>a.compareDocumentPosition(b)&4?b:a).nextSibling;
+    (P.nuit?[sn,st,sj]:[sj,st,sn]).forEach(x=>parent.insertBefore(x,fin));
+    $('garde-maj').style.display='none';
 }
 // Recherche par nom dans OpenStreetMap, en français puis en arabe
 const cacheNuitOSM={};
@@ -1182,6 +1236,7 @@ async function afficherNuit(lat,lon,seq){
     const etat=x=>{list.innerHTML='';const d=document.createElement('div');d.className='p-state';d.textContent=x;list.append(d);};
     if(!list.children.length)etat('جارٍ التحميل...');
     const data=await chargerGarde(P); if(seq!==pharmacySearchSeq)return;
+    if(P.ouvert&&!data){listeRecue=false;majBoutonToutes();}
     const ete=[5,6,7].includes(heureTunis().getUTCMonth());
     maj.textContent=(P.ouvert?`مفتوحة الآن حتى ${P.fin}`:`تفتح من ${ete?'20:00':'19:30'} إلى ${ete?'08:00':'08:30'}`)+(data?` · آخر تحديث: ${texteMaj(data.releve)}`:'');
     maj.style.display='block';
@@ -1199,9 +1254,8 @@ async function afficherNuit(lat,lon,seq){
     };
 }
 function gardeAbsente(lat,lon,seq){
+    listeRecue=false; majBoutonToutes();
     pharmacyState('قائمة صيدليات المناوبة لم تصل بعد.');
-    const b=document.createElement('button');b.className='load-more-btn';b.textContent='✦ عرض كل الصيدليات (قد تكون مغلقة)';
-    b.onclick=()=>chercherToutes(lat,lon,seq,'',true);document.getElementById('pharmacy-list').append(b);
 }
 // true = la liste de garde est affichée
 async function afficherGarde(lat,lon,seq){
@@ -1234,7 +1288,7 @@ async function afficherGarde(lat,lon,seq){
 function renderGarde(items,P,shown,cible='pharmacy-list'){
     const fermees=fermeesGet(P),vis=items.filter(m=>!fermees[m.id]);
     const deNuit=cible==='nuit-list';
-    if(deNuit===ttsNuit)_lastPharmacyItems=vis.filter(m=>m.dist!=null);
+    if(deNuit===ttsNuit){_lastPharmacyItems=vis.filter(m=>m.dist!=null);dejaAffichees=items;}
     const list=document.getElementById(cible);list.innerHTML='';
     list.dataset.etendu=shown>5?'1':'0'; // ne pas replier une liste que l'utilisateur a ouverte
     const mk=(t,c,x)=>{const e=document.createElement(t);e.className=c;if(x!=null)e.textContent=x;return e;};
@@ -1258,17 +1312,17 @@ function renderGarde(items,P,shown,cible='pharmacy-list'){
 setInterval(()=>{if(periodeAffichee&&periodeGarde().cle!==periodeAffichee&&Number.isFinite(currentLat))findNearby(currentLat,currentLng);},60000);
 
 async function findNearby(lat,lon){
-    const seq=++pharmacySearchSeq;
+    const seq=++pharmacySearchSeq; listeCible='pharmacy-list';
     pharmacyState('جارٍ البحث عن الصيدليات...');
     const geo=await reverseGeocode(lat,lon);
     if(seq!==pharmacySearchSeq)return;
     const parts=[geo.city,geo.state,geo.country].filter(Boolean);
     const label=[...new Set(parts)].join('، ');
     const enTunisie=geo.countryCode?geo.countryCode==='TN':(lat>30.2&&lat<37.6&&lon>7.5&&lon<11.6);
-    majRubriques(enTunisie);
     // Un jour de semaine avec une liste de garde publiée = fête religieuse
     if(enTunisie&&!periodeGarde().nuit&&!periodeGarde().garde){const d=await chargerGarde({nuit:false});if(seq!==pharmacySearchSeq)return;if(d)gardePubliee=d.date;}
-    const P=periodeGarde(); periodeAffichee=enTunisie?P.cle:'';
+    const P=periodeGarde(); if(P.cle!==periodeAffichee)toutesOuvertes=false; periodeAffichee=enTunisie?P.cle:'';
+    listeRecue=true; majRubriques(enTunisie); majBoutonToutes(); dejaAffichees=[]; posToutes={lat,lon,label};
     const complement=enTunisie?await afficherNuit(lat,lon,seq):null;
     if(seq!==pharmacySearchSeq)return;
     if(!(enTunisie&&P.nuit)){
@@ -1279,7 +1333,8 @@ async function findNearby(lat,lon){
             if(enTunisie&&P.pause){const n=document.getElementById('garde-maj');n.textContent='⚠️ أغلب الصيدليات تغلق من 13:00 إلى 15:00';n.style.display='block';}
         }
     }
-    if(complement&&seq===pharmacySearchSeq)complement();
+    if(complement&&seq===pharmacySearchSeq)await complement();
+    if(enTunisie&&(P.nuit||P.garde)&&toutesOuvertes&&seq===pharmacySearchSeq){listeCible='toutes-list';await chercherToutes(lat,lon,seq,label,true);}
 }
 async function chercherToutes(lat,lon,seq,label,enTunisie){
     const norm=places=>places.map(p=>{const mL=parseFloat(p.lat),mO=parseFloat(p.lon);const n=p.name||(p.display_name&&p.display_name.split(',')[0].trim())||'صيدلية';return{name:n,lat:mL,lon:mO,dist:haversineKm(lat,lon,mL,mO)};}).sort((a,b)=>a.dist-b.dist);
@@ -1291,7 +1346,7 @@ async function chercherToutes(lat,lon,seq,label,enTunisie){
         catch(e){if(seq!==pharmacySearchSeq)return true;pharmacyState('⚠️ تعذّر الاتصال بالخوادم. حاول مجدداً.');return true;}
         finally{if(t)clearTimeout(t);}
         if(seq!==pharmacySearchSeq)return true;
-        const items=norm(pay.places||[]).filter(m=>m.dist<=r&&!(enTunisie&&estNuit(m.name)));
+        const items=norm(pay.places||[]).filter(m=>m.dist<=r&&!(enTunisie&&estNuit(m.name))&&!(listeCible==='toutes-list'&&estDejaOuverte(m)));
         if(!items.length){if(req)return false;pharmacyState(`لم يتم العثور على صيدليات في نطاق ${r} كم.`);return true;}
         const hasNext=rIdx<RADII.length-1;
         renderPharmacies(items,r,5,label,hasNext?()=>tryR(rIdx+1,false):null);
