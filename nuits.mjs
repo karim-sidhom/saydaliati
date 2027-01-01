@@ -1,7 +1,7 @@
 // Récupère les pharmacies de NUIT (elles sont fixes) avec téléphone et GPS.
 // Node 18+ : node nuits.mjs  -> nuits.json
 // À lancer une fois par semaine, et le 1er juin / 1er septembre (changement d'horaires).
-import { writeFile, rename } from "node:fs/promises";
+import { readFile, writeFile, rename } from "node:fs/promises";
 
 const BASE = "https://www.pharmaciedegarde.tn/";
 const GOUVERNORATS = [
@@ -33,6 +33,16 @@ function extraire(html, gouvernorat) {
   throw new Error("aucune liste de nuit sur la page");
 }
 
+// Si un gouvernorat n'a pas pu être lu cette fois, on garde ce qu'on avait déjà pour lui.
+async function completer(fichier, pharmacies, erreurs, valable) {
+  let avant; try { avant = JSON.parse(await readFile(fichier, "utf8")); } catch { return; }
+  if (!valable(avant)) return;
+  for (let i = erreurs.length - 1; i >= 0; i--) {
+    const l = avant.pharmacies.filter((p) => p.gouvernorat === erreurs[i].gouvernorat);
+    if (l.length) { pharmacies.push(...l); erreurs.splice(i, 1); }
+  }
+}
+
 // Numéro tunisien valable = +216 et 8 chiffres. Un numéro partagé par deux gouvernorats est faux quelque part : on l'enlève.
 function nettoyerTel(liste) {
   const ou = {};
@@ -57,6 +67,7 @@ for (const g of GOUVERNORATS) {
   }
   await new Promise((ok) => setTimeout(ok, 2000)); // on ménage leur serveur
 }
+if (pharmacies.length) await completer("nuits.json", pharmacies, erreurs, () => true);
 nettoyerTel(pharmacies);
 if (!pharmacies.length) { console.error("Rien récupéré : l'ancien nuits.json est conservé."); process.exit(1); }
 await writeFile("nuits.json.tmp", JSON.stringify({

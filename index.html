@@ -52,7 +52,11 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="صيدليتي">
-    <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=4">
+    <link rel="icon" href="./logo.svg?v=4" type="image/svg+xml">
+    <meta name="description" content="صيدليات الليل والمناوبة الأقرب إليك في تونس">
+    <meta property="og:title" content="صيدليتي"><meta property="og:description" content="الصيدلية المفتوحة الآن، الأقرب إليك"><meta property="og:type" content="website">
+    <meta property="og:url" content="https://saydaliati.kieda.online/"><meta property="og:image" content="https://saydaliati.kieda.online/installer.jpg?v=4"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image">
     <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css" rel="stylesheet">
     <style>
@@ -712,6 +716,24 @@
             color: var(--gold-bright); font-weight: 700; direction: ltr;
         }
 
+        /* ══ INSTALLATION ══ */
+        #btn-installer { display:none; width:100%; align-items:center; gap:14px; text-align:start; margin-bottom:24px; padding:10px 14px; border-radius:18px; cursor:pointer; font-family:'Tajawal',sans-serif; color:#020b2e; background:linear-gradient(135deg,var(--gold-shine),var(--gold-bright) 45%,#e09a10); border:1px solid #fff3a8; box-shadow:0 8px 28px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.8); }
+        #btn-installer.visible { display:flex; }
+        #btn-installer img { width:52px; height:52px; border-radius:13px; flex:none; }
+        #btn-installer b { display:block; font-size:18px; }
+        #btn-installer small { font-size:13px; }
+        #fen-installer { margin:auto auto 0; width:100%; max-width:520px; max-height:94dvh; overflow:auto; padding:0 0 calc(18px + env(safe-area-inset-bottom)); border:1px solid rgba(255,255,255,.3); border-bottom:0; border-radius:24px 24px 0 0; background:#071346; color:var(--text); font-family:'Tajawal',sans-serif; }
+        #fen-installer::backdrop { background:rgba(0,3,20,.72); }
+        #fen-installer img.grande { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; }
+        #fen-installer ul, #fen-installer ol { margin:16px 22px; padding:0; list-style:none; line-height:1.5; font-size:16px; }
+        #fen-installer li { padding:6px 0; }
+        #fen-installer ol { counter-reset:e; }
+        #fen-installer ol li { display:flex; gap:12px; align-items:center; counter-increment:e; }
+        #fen-installer ol li::before { content:counter(e); flex:none; width:30px; height:30px; border-radius:50%; display:grid; place-items:center; background:var(--gold-bright); color:#020b2e; font-weight:800; }
+        .inst-act { display:flex; gap:10px; margin:0 22px; }
+        .inst-act button { flex:1; min-height:50px; border-radius:14px; font:800 16px 'Tajawal',sans-serif; cursor:pointer; color:var(--gold-shine); background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.3); }
+        .inst-act #inst-oui { flex:2; color:#020b2e; background:linear-gradient(135deg,var(--gold-shine),var(--gold-bright)); border:0; }
+
         /* ══ SALATI (repris d'Alami) ══ */
         .salat { margin-bottom:24px; padding:12px; font-size:14px; }
         .salat::before, .salat::after { display:none; }
@@ -881,6 +903,15 @@
             <span class="star-item">✦</span>
         </div>
     </div>
+
+    <!-- INSTALLATION -->
+    <button id="btn-installer" type="button"><img src="./icon-192.png?v=4" alt=""><span><b>📲 ثبّت صيدليتي</b><small>مجاناً على شاشة هاتفك الرئيسية</small></span></button>
+    <dialog id="fen-installer" aria-label="تثبيت صيدليتي">
+        <img class="grande" src="./installer.jpg?v=4" alt="صيدليتي: الصيدلية المفتوحة الآن، الأقرب إليك" loading="lazy">
+        <ul id="inst-plus"><li>🌙 صيدليات الليل والمناوبة بلمسة واحدة</li><li>📞 اتصال مباشر والطريق إلى الصيدلية</li><li>🕌 مواقيت الصلاة وأرقام الطوارئ</li></ul>
+        <ol id="inst-etapes" hidden></ol>
+        <div class="inst-act"><button type="button" id="inst-oui">تثبيت الآن</button><button type="button" id="inst-non">لاحقاً</button></div>
+    </dialog>
 
     <!-- وضع التحديد -->
     <div class="select-wrap">
@@ -1399,6 +1430,7 @@ async function afficherNuit(lat,lon,seq){
 function gardeAbsente(lat,lon,seq){
     listeRecue=false; majBoutonToutes();
     pharmacyState('قائمة صيدليات المناوبة لم تصل بعد.');
+    const o=document.createElement('a');o.className='load-more-btn';o.style.cssText='display:block;text-align:center;text-decoration:none';o.href='https://apothicare.tn/findmaps';o.target='_blank';o.rel='noopener';o.textContent='🗺️ الخريطة الرسمية لهيئة الصيادلة';document.getElementById('pharmacy-list').append(o);
 }
 // true = la liste de garde est affichée
 async function afficherGarde(lat,lon,seq){
@@ -1409,7 +1441,7 @@ async function afficherGarde(lat,lon,seq){
     const maj=document.getElementById('garde-maj');
     document.getElementById('zone-title').textContent='صيدليات المناوبة اليوم';
     if(!data){_lastPharmacyItems=[];gardeAbsente(lat,lon,seq);return true;}
-    maj.textContent=`حتى الساعة ${P.fin} · آخر تحديث: ${texteMaj(data.releve)}`;maj.style.display='block';
+    maj.textContent=`حتى الساعة ${P.fin} · آخر تحديث: ${texteMaj(data.releve)} · المصدر: ${data.source||''}`;maj.style.display='block';
     const tous=data.pharmacies.filter(p=>p.lat!=null&&p.lon!=null)
         .map(p=>({...p,id:p.gouvernorat+'|'+p.nom,name:nomPropre(p.nom),dist:haversineKm(lat,lon,p.lat,p.lon)})).sort((a,b)=>a.dist-b.dist);
     const proches=tous.filter(p=>p.dist<=GARDE_KM);
@@ -1783,6 +1815,28 @@ window.onload=function(){
     startGPS();
     initPrayerTimes();
 };
+
+// ══ Installation : fenêtre du téléphone si elle existe (Android), sinon les étapes à suivre (iPhone, autres navigateurs) ══
+(function(){
+    const $=i=>document.getElementById(i),b=$('btn-installer'),f=$('fen-installer');let invite=null;
+    if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return; // déjà installée
+    b.classList.add('visible');
+    const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+    const interne=/FBAN|FBAV|FB_IAB|Instagram|TikTok|musical_ly|Line\//i.test(ua); // ouvert dans Facebook, Instagram… : installation impossible
+    addEventListener('beforeinstallprompt',e=>{e.preventDefault();invite=e;if(f.open)etat();});
+    addEventListener('appinstalled',()=>{invite=null;b.classList.remove('visible');if(f.open)f.close();showNotif('✅ تم تثبيت صيدليتي على هاتفك',true);});
+    function etat(){
+        const e=$('inst-etapes'),pas=invite?[]:interne?['اضغط على ⋯ أو ⋮ في أعلى الشاشة',ios?'اختر «فتح في Safari»':'اختر «فتح في Chrome»','ثم اضغط على «ثبّت صيدليتي» من جديد']
+            :ios?['اضغط على زر المشاركة ⬆️ في المتصفح','اختر «إضافة إلى الشاشة الرئيسية» ➕','اضغط على «إضافة»']
+            :['افتح قائمة المتصفح ⋮','اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»','اضغط على «تثبيت»'];
+        e.replaceChildren(...pas.map(x=>{const l=document.createElement('li');l.textContent=x;return l;}));
+        e.hidden=!pas.length;$('inst-plus').hidden=!!pas.length;$('inst-oui').hidden=!invite;$('inst-non').textContent=invite?'لاحقاً':'فهمت';
+    }
+    b.onclick=()=>{etat();f.showModal();f.scrollTop=0;};
+    $('inst-non').onclick=()=>f.close();
+    f.onclick=e=>{if(e.target===f)f.close();};
+    $('inst-oui').onclick=async()=>{const i=invite;if(!i)return;invite=null;f.close();i.prompt();const c=await i.userChoice.catch(()=>null);if(c&&c.outcome==='accepted')b.classList.remove('visible');};
+})();
 
 // Vidéo de fond : image fixe si l'utilisateur économise ses données ou refuse les animations
 (function(){

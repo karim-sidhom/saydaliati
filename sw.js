@@ -1,12 +1,14 @@
-const CACHE_NAME = "saydaliati-v2";
+const CACHE_NAME = "saydaliati-v4";
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./logo.svg",
-  "./icon-192.png",
-  "./icon-512.png",
-  "./apple-touch-icon.png",
+  "./icon-192.png?v=4",
+  "./icon-512.png?v=4",
+  "./alami-mosque.js?v=10",
+  "./nuits.json",
+  "./fond.jpg",
+  "./apple-touch-icon.png?v=4",
 ];
 
 self.addEventListener("install", (e) => {
@@ -38,6 +40,26 @@ self.addEventListener("fetch", (e) => {
 
   const url = new URL(e.request.url);
   if (url.origin !== self.location.origin) return;
+
+  // Vidéos : directement par le réseau (l'iPhone les demande par morceaux)
+  if (url.pathname.endsWith(".mp4")) return;
+
+  // Listes de pharmacies : toujours la version en ligne ; la copie ne sert que sans internet
+  if (url.pathname.endsWith(".json")) {
+    const cle = url.origin + url.pathname;
+    e.respondWith(
+      fetch(e.request)
+        .then((response) => {
+          if (response.status === 200) {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(cle, clone));
+          }
+          return response;
+        })
+        .catch(() => caches.match(cle).then((r) => r || Response.error())),
+    );
+    return;
+  }
 
   if (e.request.mode === "navigate") {
     e.respondWith(
