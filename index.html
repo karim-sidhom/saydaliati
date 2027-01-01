@@ -712,6 +712,31 @@
             color: var(--gold-bright); font-weight: 700; direction: ltr;
         }
 
+        /* ══ SALATI (repris d'Alami) ══ */
+        .salat { margin-bottom:24px; padding:12px; font-size:14px; }
+        .salat::before, .salat::after { display:none; }
+        .salat-head { display:flex; align-items:center; gap:6px 10px; flex-wrap:wrap; margin-bottom:10px; }
+        .salat-head b { color:var(--gold-shine); }
+        .salat-head .hijri { flex:1 1 auto; font-size:13px; opacity:.9; }
+        .sbtn { border:1px solid rgba(255,255,255,.32); background:rgba(255,255,255,.12); color:var(--gold-shine); border-radius:999px; padding:0 14px; min-height:44px; font:700 13px 'Tajawal',sans-serif; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; }
+        .salat-row { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px; }
+        .pr { background:rgba(255,255,255,.10); border-radius:10px; padding:8px 2px; text-align:center; border:1px solid transparent; }
+        .pr span { display:block; font-size:13px; }
+        .pr b { display:block; font-size:18px; font-variant-numeric:tabular-nums; color:#fff; direction:ltr; }
+        .pr small { display:block; font-size:11.5px; color:var(--gold-shine); min-height:16px; }
+        .pr.next { border-color:var(--gold-bright); background:rgba(255,215,0,.20); }
+        .pr.next b { color:var(--gold-shine); }
+        .mosque { display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; margin-top:10px; padding-top:10px; border-top:1px solid rgba(255,255,255,.22); line-height:1.6; }
+        .mosque.iq { margin-top:4px; padding-top:0; border-top:0; }
+        .mosque:empty { display:none; }
+        .mosque .lbl { width:100%; font-size:13px; opacity:.9; }
+        .mosque a { color:var(--gold-shine); font-weight:700; text-decoration:none; border-bottom:1px dotted; padding:8px 0; unicode-bidi:plaintext; }
+        .mosque.iq b { color:var(--gold-shine); font-variant-numeric:tabular-nums; }
+        .salat-ad { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:10px; padding-top:10px; border-top:1px solid rgba(255,255,255,.22); }
+        .salat-ad label { display:flex; align-items:center; gap:10px; min-height:44px; font-weight:700; cursor:pointer; }
+        .salat-ad small { display:block; font-weight:400; font-size:12px; opacity:.85; }
+        .salat-ad input { width:22px; height:22px; accent-color:var(--gold-bright); flex:none; }
+
         /* ══ VUE DE LA RUE ══ */
         .btn-vue { min-height:44px; padding:0 12px; border-radius:10px; font-family:'Tajawal',sans-serif; font-size:13px; font-weight:700; cursor:pointer; white-space:nowrap; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.32); color:var(--gold-shine); }
         .btn-vue[hidden] { display:none; }
@@ -879,18 +904,14 @@
     </div>
 
     <!-- ═══ مواقيت الصلاة — شريط أفقي ═══ -->
-    <div class="prayer-section" id="prayer-section">
-        <div class="prayer-card">
-            <div class="prayer-card-header">
-                <span class="prayer-card-title">🕌 مواقيت الصلاة</span>
-                <span class="prayer-hijri" id="prayer-hijri">تونس</span>
-            </div>
-            <div class="prayer-strip" id="prayer-strip">
-                <div style="color:var(--text-dim);font-size:12px;font-family:'Tajawal',sans-serif;padding:10px 0;">جارٍ تحميل المواقيت...</div>
-            </div>
-
-        </div>
-    </div>
+    <section class="salat prayer-card" id="salat" aria-label="مواقيت الصلاة">
+        <div class="salat-head"><b>🕌 مواقيت الصلاة</b><span id="salatWhere"></span><span id="salatHijri" class="hijri"></span>
+            <a class="sbtn" href="https://salati.kieda.online/" target="_blank" rel="noopener">صلاتي ↗</a></div>
+        <div class="salat-row" id="salatRow"></div>
+        <div class="mosque" id="mosque"></div>
+        <div class="mosque iq" id="iqama"></div>
+        <div class="salat-ad"><label><input type="checkbox" id="adhOk"><span>🔊 تشغيل الأذان عند كل صلاة<small>يجب أن يكون التطبيق مفتوحاً وصوت الهاتف مشغّلاً</small></span></label><button type="button" class="sbtn" id="adhTry">تجربة</button></div>
+    </section>
 
     <!-- رابط خرائط قوقل -->
     <div class="maps-global">
@@ -970,14 +991,15 @@
     <div class="adhan-label">حان وقت الصلاة · الأذان</div>
     <div class="adhan-mosque-box">
         <div class="adhan-mosque-text">هل تبحث عن مسجد قريب منك؟</div>
-        <a class="adhan-mosque-link" href="https://salati.online/" target="_blank" rel="noopener">
-            🕌 salati.online
+        <a class="adhan-mosque-link" href="https://salati.kieda.online/" target="_blank" rel="noopener">
+            🕌 صلاتي
         </a>
     </div>
     <button class="adhan-close-btn" onclick="closeAdhan()">✦ إغلاق</button>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="alami-mosque.js?v=10"></script>
 <script>
 const d2r = d => d * Math.PI / 180;
 let currentLat=null, currentLng=null, gpsWatchId=null, pharmacySearchSeq=0, appLocationSeq=0, lastCountryCode='';
@@ -1490,6 +1512,7 @@ function initApp(lat,lng,opts={}){
         renderEmergencyNumbers(geo.countryCode||'');
         if(isManual){const parts=[geo.city,geo.state,geo.country].filter(Boolean);const info=document.getElementById('manual-location-info');if(parts.length>0){info.textContent='📍 '+[...new Set(parts)].join('، ');info.style.display='block';}else info.style.display='none';}
     });
+    salatBouge(lat,lng,isManual?'الموقع اليدوي':'موقعي');
     findNearby(lat,lng);
 }
 
@@ -1566,8 +1589,6 @@ const PRAYER_KEYS = [
     { key:'Isha',    ar:'العشاء'  },
 ];
 
-const TUNIS_LAT = 36.8065, TUNIS_LON = 10.1815;
-
 let _prayerData     = null;
 let _prayerTick     = null;
 let _notifiedAdhan  = new Set();
@@ -1580,33 +1601,78 @@ function _toMin(ts){
     return (+p[0]||0)*60+(+p[1]||0);
 }
 
-async function _fetchAPI(){
-    const n=new Date();
-    const url=`https://api.aladhan.com/v1/timings/${n.getDate()}-${n.getMonth()+1}-${n.getFullYear()}?latitude=${TUNIS_LAT}&longitude=${TUNIS_LON}&method=3&school=0`;
-    try{
-        const r=await fetch(url);
-        const j=await r.json();
-        if(j.code===200) return j.data;
-    }catch(e){}
-    return null;
+/* Repris d'Alami : même calcul que Salati (méthode « Tunisie et Maghreb » : Fajr 18°, Isha 17°), à ta position, sans internet */
+let salatPos={lat:36.8065,lng:10.1815,nom:'تونس'};
+function calculPrieres(lat,lng,date){
+    const r2d=x=>x*180/Math.PI,fa=a=>a-360*Math.floor(a/360),fh=h=>h-24*Math.floor(h/24);
+    let y=date.getFullYear(),m=date.getMonth()+1;const j=date.getDate();if(m<=2){y--;m+=12;}
+    const A=Math.floor(y/100),B=2-A+Math.floor(A/4),D=Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+j+B-1524.5-2451545;
+    const g=fa(357.529+.98560028*D),q=fa(280.459+.98564736*D),L=fa(q+1.915*Math.sin(d2r(g))+.02*Math.sin(d2r(2*g))),e=23.439-.00000036*D;
+    const RA=r2d(Math.atan2(Math.cos(d2r(e))*Math.sin(d2r(L)),Math.cos(d2r(L))))/15,dec=r2d(Math.asin(Math.sin(d2r(e))*Math.sin(d2r(L))));
+    const midi=12-date.getTimezoneOffset()/60-lng/15-(q/15-fh(RA));
+    const ha=(a,s)=>{const c=(Math.sin(d2r(a))-Math.sin(d2r(lat))*Math.sin(d2r(dec)))/(Math.cos(d2r(lat))*Math.cos(d2r(dec)));return c>1||c<-1?null:midi+s*r2d(Math.acos(c))/15;};
+    const asr=r2d(Math.atan(1/(1+Math.tan(d2r(Math.abs(lat-dec))))));
+    return{Fajr:ha(-18,-1),Dhuhr:midi,Asr:ha(asr,1),Maghrib:ha(-.8333,1),Isha:ha(-17,1)};
+}
+const hmPriere=h=>{if(h==null||isNaN(h))return'--:--';const m=((Math.round(h*60)%1440)+1440)%1440;return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');};
+function majPrieres(){
+    const n=new Date(),p=calculPrieres(salatPos.lat,salatPos.lng,n),t={};
+    PRAYER_KEYS.forEach(k=>t[k.key]=hmPriere(p[k.key]));
+    _prayerData={timings:t,jour:n.toDateString()};
+}
+// Position venue de l'appli : pas de deuxième demande GPS
+let mosqueeCle='';
+function salatBouge(lat,lng,nom){
+    salatPos={lat,lng,nom}; majPrieres(); _renderStrip();
+    const k=lat.toFixed(3)+','+lng.toFixed(3)+'-'+new Date().toDateString();
+    if(k!==mosqueeCle){mosqueeCle=k;chercherMosquee(k,lat,lng);}
+}
+function afficherMosquee(m,q){
+    const $=i=>document.getElementById(i),a=m||q,fmt=d=>d<1000?Math.max(10,Math.round(d/10)*10)+' م':(d/1000).toFixed(d<10000?1:0)+' كم';
+    const mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;e.textContent=x;return e;};
+    $('mosque').replaceChildren();$('iqama').replaceChildren();
+    if(!a){$('mosque').append(mk('span','','لم يتم العثور على مسجد على بعد أقل من 25 كم'));return;}
+    const l=mk('a','',a.name);l.href='https://www.google.com/maps/dir/?api=1&destination='+a.lat+','+a.lng;l.target='_blank';l.rel='noopener';
+    $('mosque').append(mk('span','lbl',m?'أقرب مسجد ينشر مواقيته:':'أقرب مسجد:'),l,mk('span','',fmt(a.dist)+' 🧭'));
+    if(!m){$('iqama').append(mk('span','','مواقيت الإقامة غير منشورة للمساجد القريبة'));return;}
+    $('iqama').append(mk('span','lbl','الإقامة:'));
+    const ligne=(n,h)=>{const e=mk('span','',n+' ');e.append(mk('b','',h));$('iqama').append(e);};
+    m.iqama.forEach((h,i)=>ligne(PRAYER_KEYS[i].ar,h)); if(m.jumua&&m.jumua.length)ligne('الجمعة',m.jumua[0]);
+}
+async function chercherMosquee(cle,lat,lng){
+    const k='salat-mq-'+cle;
+    try{const c=JSON.parse(memoGet(k));if(c){afficherMosquee(c.m,c.q);return;}}catch(e){}
+    if(!window.AlamiMosque)return;
+    document.getElementById('mosque').textContent='جارٍ البحث عن أقرب مسجد…';document.getElementById('iqama').replaceChildren();
+    const m=await AlamiMosque.nearestIqama(lat,lng).catch(()=>null); let q=null;
+    if(!m){await new Promise(ok=>setTimeout(ok,5000)); // laisse d'abord passer la recherche des pharmacies
+        if(cle!==mosqueeCle)return; q=await AlamiMosque.search(lat,lng).catch(()=>null);if(q)delete q.pois;}
+    if(m||q)memoSet(k,JSON.stringify({m,q}));
+    if(cle===mosqueeCle)afficherMosquee(m,q);
 }
 
 function _vibrate3(){
     if(navigator.vibrate) navigator.vibrate([500,200,500,200,500]);
 }
 
+// Mêmes enregistrements que Salati : si le premier ne marche pas, on passe au suivant
+const ADHAN_SONS=['https://raw.githubusercontent.com/Kiwifu/adhan-mp3/main/Ali_Ibn_Ahmad_Mala_1_-_Al_Haram_Al_Maki_%28%D8%B9%D9%84%D9%8A_%D8%A8%D9%86_%D8%A3%D8%AD%D9%85%D8%AF_%D9%85%D9%84%D8%A7_-_%D8%A7%D9%84%D8%AD%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D9%83%D9%8A%29.mp3', 'https://raw.githubusercontent.com/Kiwifu/adhan-mp3/main/Abdulbasit_Abdusamad_1_-_Egypt_%28%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A8%D8%A7%D8%B3%D8%B7_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B5%D9%85%D8%AF_-_%D9%85%D8%B5%D8%B1%29.mp3'];
+const SILENCE='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
+const adhanActif=()=>memoGet('adhan-ok')==='1';
+function _lecteurAdhan(){
+    if(_adhanAudio)return _adhanAudio;
+    const a=_adhanAudio=new Audio();a.volume=0.9;
+    a.onended=()=>{if(!a.src.startsWith('data:'))closeAdhan();};
+    a.onerror=()=>{if(a.src.startsWith('data:')||!_minaretShowing)return;const n=(a._n||0)+1;if(n<ADHAN_SONS.length){a._n=n;a.src=ADHAN_SONS[n];a.play().catch(()=>{});}else showNotif('تعذّر تشغيل الأذان: تحقّق من الاتصال',false);};
+    return a;
+}
 function _playAdhan(){
-    _stopAdhan();
-    try{
-        _adhanAudio=new Audio('https://www.islamcan.com/audio/adhan/azan1.mp3');
-        _adhanAudio.volume=0.9;
-        _adhanAudio.onended=()=>closeAdhan();
-        _adhanAudio.play().catch(()=>{});
-    }catch(e){}
+    window.speechSynthesis&&window.speechSynthesis.cancel(); // jamais deux sons à la fois
+    const a=_lecteurAdhan();a._n=0;a.src=ADHAN_SONS[0];a.play().catch(()=>{});
 }
-function _stopAdhan(){
-    if(_adhanAudio){_adhanAudio.pause();_adhanAudio.currentTime=0;_adhanAudio=null;}
-}
+function _stopAdhan(){if(_adhanAudio)_adhanAudio.pause();}
+// Un toucher débloque le lecteur, sinon le téléphone refuse le son à l'heure de la prière
+addEventListener('pointerdown',()=>{if(adhanActif()&&!_adhanAudio){const a=_lecteurAdhan();a.src=SILENCE;a.play().catch(()=>{});}},{passive:true});
 
 function _showMinaret(){
     if(_minaretShowing) return;
@@ -1635,53 +1701,16 @@ function _openAdhan(prayerAr){
     _playAdhan();
 }
 
-const PRAYER_ICONS = { Fajr:'🌙', Dhuhr:'☀️', Asr:'🌤️', Maghrib:'🌅', Isha:'🌑' };
-
 function _renderStrip(){
     if(!_prayerData) return;
-    const now=new Date();
-    const nowMins=now.getHours()*60+now.getMinutes();
-    const strip=document.getElementById('prayer-strip');
-    if(!strip) return;
-
-    // find current & next prayer
-    let activeIdx=-1, nextIdx=-1;
-    const mins=PRAYER_KEYS.map(p=>_toMin(_prayerData.timings[p.key]||'00:00'));
-    for(let i=mins.length-1;i>=0;i--){ if(nowMins>=mins[i]){activeIdx=i;break;} }
-    nextIdx = (activeIdx < mins.length-1) ? activeIdx+1 : 0;
-
-    strip.innerHTML=PRAYER_KEYS.map((p,i)=>{
-        const t=(_prayerData.timings[p.key]||'--:--').substring(0,5);
-        const isActive=i===activeIdx;
-        const isNext=i===nextIdx && activeIdx!==-1;
-        // badge "الآن" seulement si la prière vient de commencer (dans les 60 min)
-        const pMins=mins[i];
-        const elapsed=nowMins-pMins;
-        let badge='';
-        if(isNext) badge='<span class="pc-badge" style="background:rgba(255,215,0,0.15);color:var(--gold-bright);border:1px solid rgba(255,215,0,0.4);">التالي</span>';
-        return `<div class="prayer-cell${isActive?' active':''}${isNext?' next-prayer':''}">
-            <span class="pc-icon">${PRAYER_ICONS[p.key]||'🕌'}</span>
-            <span class="pc-name">${p.ar}</span>
-            <span class="pc-time">${t}</span>
-            ${badge}
-        </div>`;
-    }).join('');
-
-    // hijri date
-    try{
-        const h=_prayerData.date&&_prayerData.date.hijri;
-        if(h){document.getElementById('prayer-hijri').textContent=`${h.day} ${h.month.ar} ${h.year}`;}
-    }catch(e){}
-}
-
-function manualAdhan(){
-    // unlock audio on user gesture then open adhan
-    const p=PRAYER_KEYS.find((_,i)=>{
-        const now=new Date();const nm=now.getHours()*60+now.getMinutes();
-        const m=_prayerData?_toMin(_prayerData.timings[PRAYER_KEYS[i].key]||'00:00'):0;
-        return nm>=m;
-    })||PRAYER_KEYS[0];
-    _openAdhan(p?p.ar:'الصلاة');
+    const n=new Date(),h=n.getHours()*60+n.getMinutes(),mins=PRAYER_KEYS.map(p=>_toMin(_prayerData.timings[p.key]));
+    let next=mins.findIndex((m,i)=>_prayerData.timings[PRAYER_KEYS[i].key]!=='--:--'&&m>h),reste;
+    if(next>=0)reste=mins[next]-h;
+    else{const d=new Date(n);d.setDate(d.getDate()+1);next=0;reste=1440-h+_toMin(hmPriere(calculPrieres(salatPos.lat,salatPos.lng,d).Fajr));}
+    const H=Math.floor(reste/60),M=reste%60,dans='بعد '+(H?H+' س ':'')+M+' د';
+    document.getElementById('salatRow').innerHTML=PRAYER_KEYS.map((p,i)=>`<div class="pr${i===next?' next':''}"><span>${p.ar}</span><b>${_prayerData.timings[p.key]}</b><small>${i===next?dans:''}</small></div>`).join('');
+    document.getElementById('salatWhere').textContent='· '+salatPos.nom;
+    try{document.getElementById('salatHijri').textContent='· '+new Intl.DateTimeFormat('ar-TN-u-ca-islamic',{day:'numeric',month:'long',year:'numeric'}).format(n);}catch(e){}
 }
 
 function _tick(){
@@ -1691,7 +1720,8 @@ function _tick(){
     const nowMins=now.getHours()*60+now.getMinutes();
     const nowSecs=now.getSeconds();
 
-    _renderStrip();
+    if(_prayerData.jour!==todayKey){majPrieres();_notifiedAdhan.clear();_notified15.clear();}
+    if(nowSecs===0||nowSecs===30) _renderStrip();
 
     PRAYER_KEYS.forEach(p=>{
         const pMins=_toMin(_prayerData.timings[p.key]||'00:00');
@@ -1702,7 +1732,7 @@ function _tick(){
             const k=p.key+'_adhan_'+todayKey;
             if(!_notifiedAdhan.has(k)){
                 _notifiedAdhan.add(k);
-                _openAdhan(p.ar);
+                if(adhanActif())_openAdhan(p.ar); // seulement si la case est cochée
                 showNotif('🕌 حان وقت '+p.ar,true);
             }
         }
@@ -1718,19 +1748,15 @@ function _tick(){
             }
         }
     });
-
-    // re-fetch à minuit
-    if(now.getHours()===0 && now.getMinutes()===0 && nowSecs<5){
-        _notifiedAdhan.clear();_notified15.clear();
-        _fetchAPI().then(d=>{if(d){_prayerData=d;_renderStrip();}});
-    }
 }
 
-async function initPrayerTimes(){
-    const data=await _fetchAPI();
-    if(data){ _prayerData=data; _renderStrip(); }
+function initPrayerTimes(){
+    majPrieres(); _renderStrip();
     if(_prayerTick) clearInterval(_prayerTick);
     _prayerTick=setInterval(_tick,1000);
+    const c=document.getElementById('adhOk'); c.checked=adhanActif();
+    c.onchange=()=>{memoSet('adhan-ok',c.checked?'1':'0');if(c.checked&&!_adhanAudio){const a=_lecteurAdhan();a.src=SILENCE;a.play().catch(()=>{});}};
+    document.getElementById('adhTry').onclick=()=>_openAdhan('الأذان');
 }
 
 window.onload=function(){
