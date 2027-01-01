@@ -434,7 +434,6 @@
         }
         .garde-act a { flex:1; }
         .garde-appel { border-radius:10px; font-weight:800; text-decoration:none; background:linear-gradient(135deg,var(--gold-deep),var(--gold-bright)); color:var(--royal-deep); }
-        .garde-fermee { background:none; border:0; color:#ff8d9c; padding:0 8px; }
 
         /* ══ MAPS LINK ══ */
         .maps-global { text-align: center; margin-bottom: 24px; }
@@ -712,6 +711,45 @@
             font-family: 'DM Mono', monospace; font-size: 13px;
             color: var(--gold-bright); font-weight: 700; direction: ltr;
         }
+
+        /* ══ VUE DE LA RUE ══ */
+        .btn-vue { min-height:44px; padding:0 12px; border-radius:10px; font-family:'Tajawal',sans-serif; font-size:13px; font-weight:700; cursor:pointer; white-space:nowrap; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.32); color:var(--gold-shine); }
+        .garde-act .btn-vue { flex:1; }
+        .simple-act { display:flex; flex-direction:column; gap:6px; flex-shrink:0; }
+        .simple-act .btn-map { display:flex; align-items:center; justify-content:center; min-height:44px; }
+        .vue { position:fixed; inset:0; z-index:1000; display:none; flex-direction:column; background:#020b2e; }
+        .vue.ouverte { display:flex; }
+        .vue-haut { display:flex; align-items:center; gap:10px; padding:calc(10px + env(safe-area-inset-top)) 14px 10px; }
+        .vue-nom { flex:1; min-width:0; font-weight:700; font-size:15px; unicode-bidi:plaintext; text-align:right; overflow-wrap:anywhere; }
+        .vue button, .vue a { min-height:44px; display:flex; align-items:center; justify-content:center; border-radius:12px; font-family:'Tajawal',sans-serif; font-size:13px; font-weight:700; cursor:pointer; text-decoration:none; color:var(--gold-shine); background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.30); }
+        .vue #vue-x { width:44px; font-size:18px; }
+        .vue iframe { flex:1; width:100%; border:0; background:#0a1440; }
+        .vue-note { font-size:12px; color:#f0dfae; text-align:center; padding:8px 14px 0; }
+        .vue-bas { display:flex; gap:8px; padding:10px 14px calc(14px + env(safe-area-inset-bottom)); }
+        .vue-bas > * { flex:1; }
+        .vue-bas button[aria-pressed="true"] { background:linear-gradient(135deg,var(--gold-deep),var(--gold-bright)); color:#020b2e; }
+
+        /* ══ FOND VIDÉO + EFFET MIROIR ══ */
+        .bg-video { position:fixed; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; z-index:0; background:#020b2e url('./fond.jpg') center/cover no-repeat; }
+        .bg-jabir, .bg-pattern, .bg-ornament, .bg-centre { display:none !important; }
+        .bg-overlay { background:linear-gradient(180deg, rgba(2,11,46,0.66) 0%, rgba(2,11,46,0.50) 35%, rgba(2,11,46,0.70) 100%); }
+        :root { --miroir:rgba(4,14,52,0.50); --bord-miroir:rgba(255,255,255,0.30); --text-dim:#f0dfae; }
+        .quran-banner, .prayer-card, .pharmacy-item, .emergency-card, .gps-bar, .app-select, .pos-input, .load-more-btn, #tts-toggle-btn {
+            background:
+                linear-gradient(115deg, rgba(255,255,255,0.20) 0%, rgba(255,255,255,0.05) 24%, rgba(255,255,255,0) 46%, rgba(255,255,255,0.09) 100%),
+                var(--miroir) !important;
+            -webkit-backdrop-filter: blur(14px) saturate(1.5); backdrop-filter: blur(14px) saturate(1.5);
+            border:1px solid var(--bord-miroir) !important;
+            box-shadow: 0 8px 28px rgba(0,0,0,0.32), inset 0 1px 0 rgba(255,255,255,0.45), inset 0 -1px 0 rgba(255,255,255,0.10) !important;
+        }
+        .app-select option { background:#061450; color:#fff8e1; }
+        .p-dist { color:var(--gold-shine); }
+        .btn-map { background:rgba(255,255,255,0.12); border-color:rgba(255,255,255,0.32); color:var(--gold-shine); }
+        .sec-head, .p-nuit, .garde-maj, #toutes-titre, .maps-global a, .app-sub, .jabir-credit, .footer-sub { text-shadow:0 1px 6px rgba(0,0,0,0.85); }
+        .jabir-credit { color:rgba(255,229,102,0.9); }
+        .footer-sub { color:rgba(255,229,102,0.8); }
+        .emergency-title { color:#ffb3bd; }
+        @media (prefers-reduced-transparency: reduce) { :root { --miroir:rgba(4,14,52,0.94); } }
     </style>
 </head>
 <body>
@@ -720,7 +758,7 @@
 <div class="gold-bottomline"></div>
 
 <!-- CENTRAL SPINNING ORNAMENT -->
-<div style="
+<div class="bg-centre" style="
     position:fixed; inset:0; z-index:1; pointer-events:none;
     display:flex; align-items:center; justify-content:center;
     overflow:hidden;
@@ -756,6 +794,7 @@
 </div>
 
 <!-- JABIR IBN HAYYAN BACKGROUND -->
+<video class="bg-video" id="bg-video" muted loop playsinline preload="none" poster="./fond.jpg" aria-hidden="true" tabindex="-1"></video>
 <div class="bg-jabir"></div>
 <div class="bg-overlay"></div>
 <div class="bg-pattern"></div>
@@ -908,6 +947,18 @@
     <div class="footer">
         <span class="footer-arabic">صيدليتي</span>
         <span class="footer-sub">تحديد المواقع · في الوقت الفعلي</span>
+    </div>
+</div>
+
+<!-- Vue de la rue (Google Street View) -->
+<div class="vue" id="vue" role="dialog" aria-modal="true" aria-labelledby="vue-nom">
+    <div class="vue-haut"><div class="vue-nom" id="vue-nom"></div><button id="vue-x" aria-label="إغلاق" onclick="fermerVue()">✕</button></div>
+    <iframe id="vue-cadre" title="Street View" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="vue-note">أقرب صورة متوفرة من Google · أدِر الصورة بإصبعك لرؤية الصيدلية</div>
+    <div class="vue-bas">
+        <button id="vue-rue" onclick="modeVue('rue')">👁 الشارع</button>
+        <button id="vue-sat" onclick="modeVue('sat')">🛰 من فوق</button>
+        <a id="vue-google" target="_blank" rel="noopener">↗ Google</a>
     </div>
 </div>
 
@@ -1108,7 +1159,8 @@ function renderPharmacies(items,radiusKm,shown=5,placeLabel='',onExpand=null){
         const btn=document.createElement('a');btn.className='btn-map';btn.target='_blank';btn.rel='noopener';
         btn.href=`https://www.google.com/maps/search/?api=1&query=${m.lat}%2C${m.lon}`;
         btn.textContent='✦ خريطة';
-        item.append(rank,info,btn); list.appendChild(item);
+        const act=document.createElement('div');act.className='simple-act';act.append(btn,boutonVue(m.name,m.lat,m.lon));
+        item.append(rank,info,act); list.appendChild(item);
     });
     if(shown<items.length){const rem=items.length-shown;const more=document.createElement('button');more.className='load-more-btn';more.textContent=`✦ عرض 5 صيدليات أخرى (${rem} متبقية)`;more.onclick=()=>{listeCible=enPlus?'toutes-list':'pharmacy-list';renderPharmacies(items,radiusKm,shown+5,placeLabel,onExpand);};list.appendChild(more);}
     else if(onExpand){const more=document.createElement('button');more.className='load-more-btn';more.textContent='☽ توسيع نطاق البحث';more.onclick=()=>{listeCible=enPlus?'toutes-list':'pharmacy-list';onExpand();};list.appendChild(more);}
@@ -1121,11 +1173,45 @@ async function fetchPharm(lat,lon,r,ctrl){const url=`https://nominatim.openstree
 async function reverseGeocode(lat,lon){try{const res=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${lat}&lon=${lon}&accept-language=ar`);if(!res.ok)throw new Error('');const d=await res.json();if(d&&d.address){const cc=d.address.country_code?d.address.country_code.toUpperCase():'';const city=d.address.city||d.address.town||d.address.village||'';const state=d.address.state||'';const country=d.address.country||'';return{countryCode:cc,city,state,country};}}catch(e){}return{countryCode:'',city:'',state:'',country:''};}
 
 // ══════════════════════════════════════════════════════
+// MODULE VUE — Street View de chaque pharmacie (repris d'Alami)
+// ══════════════════════════════════════════════════════
+let vuePos=null, vueRetour=null;
+function boutonVue(nom,lat,lon){
+    const b=document.createElement('button');b.className='btn-vue';b.textContent='👁 شاهدها';b.setAttribute('aria-label','مشاهدة '+nom);
+    b.onclick=()=>{
+        vuePos=lat+','+lon;vueRetour=b;
+        document.getElementById('vue-nom').textContent=nom;
+        document.getElementById('vue-google').href='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+encodeURIComponent(vuePos);
+        document.getElementById('vue').classList.add('ouverte');document.body.style.overflow='hidden';
+        document.getElementById('bg-video').pause();
+        history.pushState({vue:1},'');modeVue('rue');document.getElementById('vue-x').focus();
+    };
+    return b;
+}
+function modeVue(m){
+    document.getElementById('vue-rue').setAttribute('aria-pressed',m==='rue');
+    document.getElementById('vue-sat').setAttribute('aria-pressed',m==='sat');
+    // location.replace : ne remplit pas l'historique, le bouton retour ferme donc la vue
+    document.getElementById('vue-cadre').contentWindow.location.replace(m==='rue'
+        ?'https://maps.google.com/maps?layer=c&cbll='+vuePos+'&cbp=12,0,0,0,0&output=svembed'
+        :'https://maps.google.com/maps?q='+vuePos+'&t=k&z=19&output=embed');
+}
+function cacherVue(){
+    const v=document.getElementById('vue');if(!v.classList.contains('ouverte'))return;
+    v.classList.remove('ouverte');document.body.style.overflow='';
+    document.getElementById('vue-cadre').contentWindow.location.replace('about:blank');
+    const f=document.getElementById('bg-video');if(f.src)f.play().catch(()=>{});
+    if(vueRetour)vueRetour.focus();
+}
+function fermerVue(){if(history.state&&history.state.vue)history.back();else cacherVue();}
+addEventListener('popstate',cacherVue);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('vue').classList.contains('ouverte'))fermerVue();});
+
+// ══════════════════════════════════════════════════════
 // MODULE GARDE — pharmacies de garde (jour) et de nuit, Tunisie
 // Lit nuits.json et gardes.json, posés à côté de index.html
 // ══════════════════════════════════════════════════════
 const URL_NUITS='./nuits.json', URL_GARDES='./gardes.json';
-const URL_SIGNALER=''; // ton serveur : reçoit {nom,gouvernorat,type,date}
 const GARDE_KM=30;
 let periodeAffichee='', ttsNuit=false;
 // Une pharmacie dont le nom contient « nuit » (français) ou « ليل » (arabe) va dans la rubrique de nuit
@@ -1166,7 +1252,6 @@ function texteMaj(iso){
     return d.getUTCDate()+'/'+(d.getUTCMonth()+1)+'/'+d.getUTCFullYear();
 }
 const nomPropre=n=>n.toLowerCase().replace(/(^|[\s('’.-])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase());
-function fermeesGet(P){try{return JSON.parse(memoGet('fermees-'+P.cle))||{};}catch(e){return{};}}
 // Prochaine ouverture normale, hors dimanches et jours fériés connus
 let listeRecue=true; // false : liste absente, on ne peut pas affirmer « fermée »
 function texteFermee(){
@@ -1286,7 +1371,7 @@ async function afficherGarde(lat,lon,seq){
     return true;
 }
 function renderGarde(items,P,shown,cible='pharmacy-list'){
-    const fermees=fermeesGet(P),vis=items.filter(m=>!fermees[m.id]);
+    const vis=items;
     const deNuit=cible==='nuit-list';
     if(deNuit===ttsNuit){_lastPharmacyItems=vis.filter(m=>m.dist!=null);dejaAffichees=items;}
     const list=document.getElementById(cible);list.innerHTML='';
@@ -1299,13 +1384,9 @@ function renderGarde(items,P,shown,cible='pharmacy-list'){
             mk('div','p-dist',m.dist==null?'المسافة غير معروفة':`📍 ${m.dist<1?(m.dist*1000).toFixed(0)+' م':m.dist.toFixed(2)+' كم'}`));
         if(m.tel){const a=mk('a','garde-appel','📞 اتصال');a.href='tel:'+m.tel;act.append(a);}
         const c=mk('a','btn-map','✦ الطريق');c.target='_blank';c.rel='noopener';c.href=m.dist==null?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([m.nom,m.adresse,m.gouvernorat,'Tunisie'].filter(Boolean).join(', ')):`https://www.google.com/maps/dir/?api=1&destination=${m.lat}%2C${m.lon}`;
-        const f=mk('button','garde-fermee','وجدتها مغلقة');
-        f.onclick=()=>{const x=fermeesGet(P);x[m.id]=1;memoSet('fermees-'+P.cle,JSON.stringify(x));renderGarde(items,P,shown,cible);showNotif('شكراً، أخفيناها من قائمتك',true);
-            if(URL_SIGNALER)fetch(URL_SIGNALER,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nom:m.nom,gouvernorat:m.gouvernorat,type:P.nuit?'nuit':'jour',date:new Date().toISOString()})}).catch(()=>{});};
-        act.append(c);if(!deNuit||P.ouvert)act.append(f);item.append(mk('div','p-rank',i+1),info,act);list.append(item);
+        act.append(c);if(m.dist!=null)act.append(boutonVue(m.name,m.lat,m.lon));item.append(mk('div','p-rank',i+1),info,act);list.append(item);
     });
     if(shown<vis.length){const b=mk('button','load-more-btn',`✦ عرض المزيد (${vis.length-shown} متبقية)`);b.onclick=()=>renderGarde(items,P,shown+5,cible);list.append(b);}
-    if(items.some(m=>fermees[m.id])){const b=mk('button','load-more-btn','↺ إظهار الصيدليات المخفية');b.onclick=()=>{memoSet('fermees-'+P.cle,'{}');renderGarde(items,P,shown,cible);};list.append(b);}
     if(!vis.length)list.prepend(mk('div','p-state','لا توجد صيدلية أخرى قريبة.'));
 }
 // Bascule automatique jour / nuit si l'appli reste ouverte
@@ -1640,6 +1721,17 @@ window.onload=function(){
     startGPS();
     initPrayerTimes();
 };
+
+// Vidéo de fond : image fixe si l'utilisateur économise ses données ou refuse les animations
+(function(){
+    const v=document.getElementById('bg-video'),eco=navigator.connection&&navigator.connection.saveData;
+    if(!v||eco||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    v.muted=true; v.src=matchMedia('(max-aspect-ratio: 1/1)').matches?'./fond-mobile.mp4':'./fond.mp4';
+    const jouer=()=>{if(!document.hidden)v.play().catch(()=>{});};
+    jouer();
+    document.addEventListener('visibilitychange',()=>document.hidden?v.pause():jouer());
+    document.addEventListener('touchstart',jouer,{once:true,passive:true}); // iPhone en économie d'énergie
+})();
 
 // Service Worker
 if ('serviceWorker' in navigator) {
