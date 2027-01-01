@@ -1,49 +1,460 @@
 {
   "date": "2027-01-01",
-  "releve": "2027-01-01T07:23:43.606Z",
+  "releve": "2027-01-01T07:34:37.307Z",
   "type": "garde",
-  "source": "Tunisie Numérique",
-  "erreurs": [
-    {
-      "gouvernorat": "tunis",
-      "erreur": "pas de garde publiée ; Tunisie Numérique : HTTP 403"
-    },
-    {
-      "gouvernorat": "ariana",
-      "erreur": "pas de garde publiée ; Tunisie Numérique : HTTP 403"
-    },
-    {
-      "gouvernorat": "zaghouan",
-      "erreur": "pas de garde publiée ; Tunisie Numérique : HTTP 403"
-    }
-  ],
+  "source": "pharmaciedegarde.tn",
+  "erreurs": [],
   "pharmacies": [
     {
-      "nom": "PHARMACIE BEN AMAR ALI",
-      "adresse": "75, Av. Habib Bourguiba Route Mahdia km 5 , Sakit Eddayer 3011 Sfax",
-      "gouvernorat": "sfax",
-      "tel": "+21674890360",
-      "lat": 34.781812,
-      "lon": 10.778218
+      "nom": "Pharmacie Mohamed Moncef Bel Cadhi",
+      "adresse": "43 avenue habib bourguiba le colisée",
+      "gouvernorat": "tunis",
+      "tel": "+21671348443",
+      "lat": 36.799914,
+      "lon": 10.18219
     },
     {
-      "nom": "PHARMACIE ZOUARI EP.CHABOUNI RADHIA",
-      "adresse": "Avenue Habib Bourguiba",
-      "gouvernorat": "sfax",
-      "tel": "+21674294818",
-      "lat": 34.79355,
-      "lon": 10.781087
+      "nom": "Pharmacie Miled Meriem",
+      "adresse": "40,rue de Ghana",
+      "gouvernorat": "tunis",
+      "tel": "+21670287937",
+      "lat": 36.805155,
+      "lon": 10.180876
     },
     {
-      "nom": "PHARMACIE MNEJJA WALID",
-      "adresse": "route saltniya km 5.5 sfax",
-      "gouvernorat": "sfax",
-      "tel": "+21674888823",
-      "lat": 34.77709,
-      "lon": 10.792519
+      "nom": "Pharmacie Salma Zahaf",
+      "adresse": "117 AVENUE DE LA LIBERTE TUNIS",
+      "gouvernorat": "tunis",
+      "tel": "+21671890295",
+      "lat": 36.817926,
+      "lon": 10.178645
     },
     {
-      "nom": "PHARMACIE KARRAY NOOMEN",
+      "nom": "Pharmacie Trabelsi Adlene",
+      "adresse": "12 rue Belhassine Jerad Sidi El Bahri",
+      "gouvernorat": "tunis",
+      "tel": "+21671331920",
+      "lat": 36.807217,
+      "lon": 10.176056
+    },
+    {
+      "nom": "Pharmacie Laghouanem Belgacem",
+      "adresse": "24, avenue de France,1000,Tunis.",
+      "gouvernorat": "tunis",
+      "tel": "+21656689393",
+      "lat": 36.799013,
+      "lon": 10.175838
+    },
+    {
+      "nom": "Pharmacie Ben Ghozzia Nesrine",
+      "adresse": "228-230, Rue Bab Saâdoun",
+      "gouvernorat": "tunis",
+      "tel": "+21636154595",
+      "lat": 36.806952,
+      "lon": 10.163044
+    },
+    {
+      "nom": "Pharmacie Henchiri Mourad",
+      "adresse": "Av.H.Bourguiba Centre Commercial",
+      "gouvernorat": "tunis",
+      "tel": "+21671275683",
+      "lat": 36.850152,
+      "lon": 10.325825
+    },
+    {
+      "nom": "Pharmacie Jamila Khrouf",
+      "adresse": "27 Avenue 14 Janvier Sidi Bou Said",
+      "gouvernorat": "tunis",
+      "tel": "+21671728222",
+      "lat": 36.872787,
+      "lon": 10.340018
+    },
+    {
+      "nom": "Pharmacie Selima Ghorbel Lazrak",
+      "adresse": "28 RUE 8714 (menzel mabrouk)",
+      "gouvernorat": "tunis",
+      "tel": "+21671894135",
+      "lat": 36.836278,
+      "lon": 10.19387
+    },
+    {
+      "nom": "Pharmacie Ben Hamza Chenchah Hedia",
+      "adresse": "RESIDENCE LES 2 LACS,PASSAGE DU LAC INARI LES BERGES DU LAC 1053",
+      "gouvernorat": "tunis",
+      "tel": "+21671961064",
+      "lat": 36.831251,
+      "lon": 10.231784
+    },
+    {
+      "nom": "Pharmacie Chebah Chokri",
+      "adresse": "25 rue abou bakr el bokri 1073 montplaisir tunis",
+      "gouvernorat": "tunis",
+      "tel": "+21671950128",
+      "lat": 36.819556,
+      "lon": 10.190279
+    },
+    {
+      "nom": "Pharmacie Ajoua Ahmed",
+      "adresse": "2 rue Omar ibn echikh cite el khadra",
+      "gouvernorat": "tunis",
+      "tel": "+21671773438",
+      "lat": 36.830997,
+      "lon": 10.195302
+    },
+    {
+      "nom": "Pharmacie Masmoudi Mohamed Walid",
+      "adresse": "Clinique Pasteur\" Centre Urbain Nord\"",
+      "gouvernorat": "tunis",
+      "tel": "+21653168932",
+      "lat": 36.848827,
+      "lon": 10.199042
+    },
+    {
+      "nom": "Pharmacie Jemmali Ep.ben Ammar Rachida",
+      "adresse": "120 rue 9007 sidi fathalla",
+      "gouvernorat": "tunis",
+      "tel": "+21671492180",
+      "lat": 36.765396,
+      "lon": 10.210421
+    },
+    {
+      "nom": "Pharmacie Aymen Khelifi",
+      "adresse": "12 Boulevard de la Méditerranée - Station Métro 2 - Mourouj 2",
+      "gouvernorat": "tunis",
+      "tel": "+21671376000",
+      "lat": 36.74245,
+      "lon": 10.196706
+    },
+    {
+      "nom": "Pharmacie Lassaad Khemiri",
+      "adresse": "station taher hadded ibn sina",
+      "gouvernorat": "tunis",
+      "tel": "+21671357350",
+      "lat": 36.761082,
+      "lon": 10.186566
+    },
+    {
+      "nom": "Pharmacie Alyssa",
+      "adresse": "Rue Habib Chatti centre Capi Manar1",
+      "gouvernorat": "tunis",
+      "tel": "+21671884317",
+      "lat": 36.835064,
+      "lon": 10.148078
+    },
+    {
+      "nom": "Pharmacie Hedi Fazaa",
+      "adresse": "36 avenue abdelaziz el saoued Manar 2",
+      "gouvernorat": "tunis",
+      "tel": "+21671883509",
+      "lat": 36.839139,
+      "lon": 10.160446
+    },
+    {
+      "nom": "Pharmacie Riahi Aimen",
+      "adresse": "14, avenue El Menzah",
+      "gouvernorat": "tunis",
+      "tel": "+21671231313",
+      "lat": 36.838002,
+      "lon": 10.179609
+    },
+    {
+      "nom": "Pharmacie Ben Ghachem Lotfi",
+      "adresse": "Centre Makni El Menzah 9A",
+      "gouvernorat": "tunis",
+      "tel": "+21670861034",
+      "lat": 36.845942,
+      "lon": 10.153633
+    },
+    {
+      "nom": "Pharmacie Ben Tkhayat Abdelkrim",
+      "adresse": "14 bis av elfaouz cite i khaldoun",
+      "gouvernorat": "tunis",
+      "tel": "+21671924436",
+      "lat": 36.827305,
+      "lon": 10.138311
+    },
+    {
+      "nom": "Pharmacie Youssef Najar",
+      "adresse": "80 avenue 15 octobre 1963",
+      "gouvernorat": "tunis",
+      "tel": "+21671493771",
+      "lat": 36.772222,
+      "lon": 10.188608
+    },
+    {
+      "nom": "Pharmacie Lazrak Melika",
+      "adresse": "Résidence Essadaka I Rte M.C 130",
+      "gouvernorat": "tunis",
+      "tel": "+21671506782",
+      "lat": 36.830651,
+      "lon": 10.123217
+    },
+    {
+      "nom": "Pharmacie Chemli Faouzi",
+      "adresse": "13,rue Abou Abdallah Essoufi",
+      "gouvernorat": "tunis",
+      "tel": "+21671223123",
+      "lat": 36.82399,
+      "lon": 10.122758
+    },
+    {
+      "nom": "Pharmacie Tmar Manel",
+      "adresse": "mostpha Khaznadar malessine",
+      "gouvernorat": "tunis",
+      "tel": "+21671560659",
+      "lat": 36.801344,
+      "lon": 10.15897
+    },
+    {
+      "nom": "Pharmacie Ezzouhour Farouk Khabthani",
+      "adresse": "1 rue sabra et chatila cité ezzouhour",
+      "gouvernorat": "tunis",
+      "tel": "+21629490229",
+      "lat": 36.794488,
+      "lon": 10.131041
+    },
+    {
+      "nom": "Pharmacie Chichti Rached",
+      "adresse": "61, Av. 13 Août - Somrane",
+      "gouvernorat": "tunis",
+      "tel": "+21671225462",
+      "lat": 36.79654,
+      "lon": 10.14281
+    },
+    {
+      "nom": "Pharmacie Bsila Ali",
+      "adresse": "Avenue Houcine Day Diar Ben Mahmoud El Agba TUNIS",
+      "gouvernorat": "tunis",
+      "tel": "+21670669989",
+      "lat": 36.786371,
+      "lon": 10.082885
+    },
+    {
+      "nom": "Pharmacie Landa Anouar",
+      "adresse": "39, Rue Hrairia",
+      "gouvernorat": "tunis",
+      "tel": "+21671289855",
+      "lat": 36.791141,
+      "lon": 10.121112
+    },
+    {
+      "nom": "Pharmacie Landoulsi Boutheina",
+      "adresse": "13,Avenue Ennakhil",
+      "gouvernorat": "tunis",
+      "tel": "+21671599465",
+      "lat": 36.789722,
+      "lon": 10.110031
+    },
+    {
+      "nom": "Pharmacie Chaabouni Mohamed Adel",
+      "adresse": "8, Rue Houcine Day",
+      "gouvernorat": "tunis",
+      "tel": "+21671938695",
+      "lat": 36.798609,
+      "lon": 10.105946
+    },
+    {
+      "nom": "Pharmacie Kastalli ép. Riahi Najoua",
+      "adresse": "Avenue Mongi Slim - Cité Taieb M'hiri",
+      "gouvernorat": "tunis",
+      "tel": "+21671760642",
+      "lat": 36.855862,
+      "lon": 10.257025
+    },
+    {
+      "nom": "Pharmacie Hamdi Amel Smaoui",
+      "adresse": "62, avenue Habib Bourguiba. 2060 La Goulette",
+      "gouvernorat": "tunis",
+      "tel": "+21671735684",
+      "lat": 36.820097,
+      "lon": 10.306976
+    },
+    {
+      "nom": "Pharmacie Farah Slim",
+      "adresse": "Lac médical centre cité les pins Lac 2 à côté des urgences de la clinique Hannibal",
+      "gouvernorat": "tunis",
+      "tel": "+21671267599",
+      "lat": 36.8454,
+      "lon": 10.283794
+    },
+    {
+      "nom": "Pharmacie Hababou Ghariani",
+      "adresse": "av habib bourguiba marsa plage",
+      "gouvernorat": "tunis",
+      "tel": "+21671728200",
+      "lat": 36.884315,
+      "lon": 10.331982
+    },
+    {
+      "nom": "Pharmacie Chine ép. Nefoussi Houyem",
+      "adresse": "Angle rue de la paix et route express Gammarth",
+      "gouvernorat": "tunis",
+      "tel": "+21671981668",
+      "lat": 36.882274,
+      "lon": 10.304219
+    },
+    {
+      "nom": "Pharmacie Ebtissem Mousli Maherzi",
+      "adresse": "Av. De l'environnement - Gammarth-village",
+      "gouvernorat": "tunis",
+      "tel": "+21671918697",
+      "lat": 36.90468,
+      "lon": 10.298087
+    },
+    {
+      "nom": "Pharmacie Aida Chekir ep Khemiri",
+      "adresse": "Rue ezzine ben achour 2070 la marsa",
+      "gouvernorat": "tunis",
+      "tel": "+21671740444",
+      "lat": 36.878191,
+      "lon": 10.32522
+    },
+    {
+      "nom": "Pharmacie Nefzi Zeineb",
+      "adresse": "Avenue Habib Bougatfa",
+      "gouvernorat": "tunis",
+      "tel": "+21671509148",
+      "lat": 36.819806,
+      "lon": 10.139573
+    },
+    {
+      "nom": "Pharmacie Bibi Amina",
+      "adresse": "37, avenue Mongi Slim",
+      "gouvernorat": "tunis",
+      "tel": "+21653502847",
+      "lat": 36.815543,
+      "lon": 10.127261
+    },
+    {
+      "nom": "Pharmacie Ben Ghachem Ep.ben Jaafar Azza",
+      "adresse": "Av. de l'Indépendance - Imm. Star n° 11",
+      "gouvernorat": "tunis",
+      "tel": "+21671512003",
+      "lat": 36.804795,
+      "lon": 10.123121
+    },
+    {
+      "nom": "Pharmacie Grassa Mohamed Kamel",
+      "adresse": "1,2 Centre Commecial",
+      "gouvernorat": "tunis",
+      "tel": "+21694940714",
+      "lat": 36.822308,
+      "lon": 10.118936
+    },
+    {
+      "nom": "Pharmacie Mellouli Ep.gorgi Imen",
+      "adresse": "2,Av. Habib Bourguiba",
+      "gouvernorat": "tunis",
+      "tel": "+21671511795",
+      "lat": 36.808042,
+      "lon": 10.137463
+    },
+    {
+      "nom": "Pharmacie Ben Miloud Mohamed Sami",
+      "adresse": "Résidence \"HALIMA\" avenue Khaled Ibn El Walid",
+      "gouvernorat": "tunis",
+      "tel": null,
+      "lat": 36.863775,
+      "lon": 10.282754
+    },
+    {
+      "nom": "Pharmacie Settari Mohamed Salah",
+      "adresse": "Intersection de la rue Carthage et de la rue Gafsa, La Marsa, Tunisie 2046",
+      "gouvernorat": "tunis",
+      "tel": "+21628860612",
+      "lat": 36.852346,
+      "lon": 10.284932
+    },
+    {
+      "nom": "Pharmacie Safa Snoussi",
+      "adresse": "272 Avenue Habib Bourguiba le kram",
+      "gouvernorat": "tunis",
+      "tel": "+21629343937",
+      "lat": 36.835594,
+      "lon": 10.316721
+    },
+    {
+      "nom": "Pharmacie Maha Bousnina",
+      "adresse": "Résidence Diar Soukra Ain Zaghouan",
+      "gouvernorat": "tunis",
+      "tel": "+21670727260",
+      "lat": 36.859091,
+      "lon": 10.270102
+    },
+    {
+      "nom": "Pharmacie Lazaar Aicha",
+      "adresse": "29, Avenue Farhat Hached",
+      "gouvernorat": "tunis",
+      "tel": "+21671971053",
+      "lat": 36.84211,
+      "lon": 10.313897
+    },
+    {
+      "nom": "Pharmacie Khabthani Taoufik",
+      "adresse": "Boulevard Bab Menara",
+      "gouvernorat": "tunis",
+      "tel": "+21671560724",
+      "lat": 36.793532,
+      "lon": 10.169954
+    },
+    {
+      "nom": "Pharmacie Belkaaloul Ahmed Mohamed",
+      "adresse": "3, Place Mongi Bali",
+      "gouvernorat": "tunis",
+      "tel": "+21671259858",
+      "lat": 36.794915,
+      "lon": 10.179478
+    },
+    {
+      "nom": "Pharmacie Bouzouita Med Ali",
+      "adresse": "89 rue du sahel montfleury",
+      "gouvernorat": "tunis",
+      "tel": "+21636646437",
+      "lat": 36.77493,
+      "lon": 10.178776
+    },
+    {
+      "nom": "Pharmacie Gribaa Lamine",
+      "adresse": "Rue 42590, route régionale 39, sidi Hassine",
+      "gouvernorat": "tunis",
+      "tel": "+21671935897",
+      "lat": 36.778503,
+      "lon": 10.113128
+    },
+    {
+      "nom": "Pharmacie Hasnaoui Monia",
+      "adresse": "125,rue 42800 - Rte Attar",
+      "gouvernorat": "tunis",
+      "tel": "+21671592405",
+      "lat": 36.768039,
+      "lon": 10.111776
+    },
+    {
+      "nom": "Pharmacie Ben Tanfous Ep.besrour Nabiha",
+      "adresse": "Sidi Abdallah Maïou - Km 7 Rte de Fouchana",
+      "gouvernorat": "tunis",
+      "tel": "+21671590262",
+      "lat": 36.733059,
+      "lon": 10.123886
+    },
+    {
+      "nom": "Pharmacie Nehdi Jeguerime Sondess",
+      "adresse": "Route mornaguia, rond point borj Chakir",
+      "gouvernorat": "tunis",
+      "tel": "+21697240965",
+      "lat": 36.776401,
+      "lon": 10.090213
+    },
+    {
+      "nom": "Pharmacie Hadriche Ep.kessis Olfa",
+      "adresse": "Cité Ben Brahim I",
+      "gouvernorat": "sfax",
+      "tel": "+21674644144",
+      "lat": 34.742911,
+      "lon": 10.527171
+    },
+    {
+      "nom": "Pharmacie Karray Noomen",
       "adresse": "Baghdad",
       "gouvernorat": "sfax",
       "tel": "+21674277233",
@@ -51,47 +462,71 @@
       "lon": 10.092118
     },
     {
-      "nom": "PHARMACIE EL AYADI AMOR",
-      "adresse": "Rue Hédi Chaker",
-      "gouvernorat": "sfax",
-      "tel": "+21674271056",
-      "lat": 34.740785,
-      "lon": 10.528501
-    },
-    {
-      "nom": "PHARMACIE KETTANI MOEZ",
+      "nom": "Pharmacie Kettani Moez",
       "adresse": "rue environnement",
       "gouvernorat": "sfax",
-      "tel": null,
+      "tel": "+21698518772",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "PHARMACIE ABDELKAFI WACEF",
-      "adresse": "Route Taniour Km 7.2 Chihia",
+      "nom": "Pharmacie Feki Wissem Ben Med Rached",
+      "adresse": "Avenue Habib Bourguiba ELHENCHA 3010",
       "gouvernorat": "sfax",
-      "tel": "+21674847757",
-      "lat": 34.799948,
-      "lon": 10.74169
+      "tel": "+21653125126",
+      "lat": 35.123453,
+      "lon": 10.741118
     },
     {
-      "nom": "PHARMACIE BEN YOUSSEF RACHIDA EP. AJROUD",
-      "adresse": "Route teniour km 5.5 , chihia Sfax",
+      "nom": "Pharmacie Chiraz Zeghal",
+      "adresse": "sfax, complexe Ben Othman , jbeniana 3080",
       "gouvernorat": "sfax",
-      "tel": "+21674251037",
-      "lat": 34.784999,
-      "lon": 10.746029
+      "tel": "+21621774465",
+      "lat": 35.0341,
+      "lon": 10.9086
     },
     {
-      "nom": "PHARMACIE GHORBEL RIDHA",
-      "adresse": "Route de Gabés km 1 avenue de l'environnement",
+      "nom": "Pharmacie Bhiri Hechmi",
+      "adresse": "Habib bourguiba",
       "gouvernorat": "sfax",
-      "tel": "+21674462512",
-      "lat": 34.726198,
-      "lon": 10.740393
+      "tel": "+21674481074",
+      "lat": 34.705509,
+      "lon": 11.202879
     },
     {
-      "nom": "PHARMACIE MOUAKHAR EP.AMOUS RAKIA",
+      "nom": "Pharmacie Kilani Abdelaziz",
+      "adresse": "Rue lieutenant Sadok Belhadj Mahares",
+      "gouvernorat": "sfax",
+      "tel": "+21650143712",
+      "lat": 34.525945,
+      "lon": 10.497118
+    },
+    {
+      "nom": "Pharmacie Amel Medhioub ep Kammoun",
+      "adresse": "Menzel chaker",
+      "gouvernorat": "sfax",
+      "tel": "+21674645507",
+      "lat": 34.968474,
+      "lon": 10.369986
+    },
+    {
+      "nom": "Pharmacie Zouari Ep.chabouni Radhia",
+      "adresse": "Avenue Habib Bourguiba",
+      "gouvernorat": "sfax",
+      "tel": "+21674294818",
+      "lat": 34.79355,
+      "lon": 10.781087
+    },
+    {
+      "nom": "Pharmacie Ben Amar Ali",
+      "adresse": "75, Av. Habib Bourguiba Route Mahdia km 5 , Sakit Eddayer 3011 Sfax",
+      "gouvernorat": "sfax",
+      "tel": "+21674890360",
+      "lat": 34.781812,
+      "lon": 10.778218
+    },
+    {
+      "nom": "Pharmacie Mouakhar Ep.amous Rakia",
       "adresse": "Rte de Sidi Mansour Km 4",
       "gouvernorat": "sfax",
       "tel": "+21674215111",
@@ -99,12 +534,172 @@
       "lon": 10.7913
     },
     {
-      "nom": "PHARMACIE AFFES ADEL",
+      "nom": "Pharmacie Mnejja Walid",
+      "adresse": "route saltniya km 5.5 sfax",
+      "gouvernorat": "sfax",
+      "tel": "+21674888823",
+      "lat": 34.77709,
+      "lon": 10.792519
+    },
+    {
+      "nom": "Pharmacie El Aoud Chokri",
+      "adresse": "Route de Tunis km 7",
+      "gouvernorat": "sfax",
+      "tel": "+21674253900",
+      "lat": 34.807896,
+      "lon": 10.761614
+    },
+    {
+      "nom": "Pharmacie Ben Youssef Rachida ep. Ajroud",
+      "adresse": "Route teniour km 5.5 , chihia Sfax",
+      "gouvernorat": "sfax",
+      "tel": "+21674251037",
+      "lat": 34.784999,
+      "lon": 10.746029
+    },
+    {
+      "nom": "Pharmacie Abdelkafi Wacef",
+      "adresse": "Route Taniour Km 7.2 Chihia",
+      "gouvernorat": "sfax",
+      "tel": "+21674847757",
+      "lat": 34.799948,
+      "lon": 10.74169
+    },
+    {
+      "nom": "Pharmacie Ayadi Sana",
+      "adresse": "Rue de république",
+      "gouvernorat": "sfax",
+      "tel": "+21674802370",
+      "lat": 34.785423,
+      "lon": 10.760421
+    },
+    {
+      "nom": "Pharmacie Makni Makni Nazih",
+      "adresse": "17 AV MOKTAR EZZIADI",
+      "gouvernorat": "sfax",
+      "tel": "+21674856310",
+      "lat": 34.801576,
+      "lon": 10.762573
+    },
+    {
+      "nom": "Pharmacie Ghorbel Ridha",
+      "adresse": "Route de Gabés km 1 avenue de l'environnement",
+      "gouvernorat": "sfax",
+      "tel": "+21674462512",
+      "lat": 34.726198,
+      "lon": 10.740393
+    },
+    {
+      "nom": "Pharmacie Taoufik Maalej",
+      "adresse": "ROUTE DE SOKRA KM2,5",
+      "gouvernorat": "sfax",
+      "tel": "+21631552451",
+      "lat": 34.726619,
+      "lon": 10.725617
+    },
+    {
+      "nom": "Pharmacie Mnif Imed",
+      "adresse": "route gremda klm 6.5",
+      "gouvernorat": "sfax",
+      "tel": "+21674266820",
+      "lat": 34.788055,
+      "lon": 10.719281
+    },
+    {
+      "nom": "Pharmacie Sellami Samir",
+      "adresse": "gremda Km 4.5",
+      "gouvernorat": "sfax",
+      "tel": "+21698483468",
+      "lat": 34.774524,
+      "lon": 10.729199
+    },
+    {
+      "nom": "Pharmacie Mejdoub Ep.fendri Leila",
+      "adresse": "Rte Menzel Chaker Km 4,5",
+      "gouvernorat": "sfax",
+      "tel": "+21674624329",
+      "lat": 34.754388,
+      "lon": 10.708684
+    },
+    {
+      "nom": "Pharmacie Najib Chaabouni",
+      "adresse": "RTE DE GREMDA KM 12",
+      "gouvernorat": "sfax",
+      "tel": "+21674658904",
+      "lat": 34.825495,
+      "lon": 10.675641
+    },
+    {
+      "nom": "Pharmacie Tbolbi Mohamed Ali Mallek",
+      "adresse": "761, Rue Ettbolbi km6 magasin n°2. Résidence Tulipe - gremda",
+      "gouvernorat": "sfax",
+      "tel": "+21693046884",
+      "lat": 34.789771,
+      "lon": 10.736394
+    },
+    {
+      "nom": "Pharmacie Fakhfakh Salma",
+      "adresse": "ROUTE LAFRANE KM 305 SFAX",
+      "gouvernorat": "sfax",
+      "tel": "+21620265882",
+      "lat": 34.768012,
+      "lon": 10.721815
+    },
+    {
+      "nom": "Pharmacie Khrouf Asma ep Triki",
+      "adresse": "ROUTE ELAIN KM 6.2",
+      "gouvernorat": "sfax",
+      "tel": "+21674652778",
+      "lat": 34.770967,
+      "lon": 10.705221
+    },
+    {
+      "nom": "Pharmacie Affes Adel",
       "adresse": "Angle Av.Majida Boulila, Rte Menzel Chaker",
       "gouvernorat": "sfax",
       "tel": "+21670032522",
       "lat": 34.735741,
       "lon": 10.749036
+    },
+    {
+      "nom": "Pharmacie Neifar Mohamed",
+      "adresse": "014, Beb Jebli",
+      "gouvernorat": "sfax",
+      "tel": "+21674406332",
+      "lat": 34.738178,
+      "lon": 10.758568
+    },
+    {
+      "nom": "Pharmacie Kolsi Nabiha",
+      "adresse": "Ahmed aloulou.im Nozha",
+      "gouvernorat": "sfax",
+      "tel": "+21674401062",
+      "lat": 34.737756,
+      "lon": 10.753838
+    },
+    {
+      "nom": "Pharmacie Malek Gargouri",
+      "adresse": "Route de Tunis KM 1",
+      "gouvernorat": "sfax",
+      "tel": "+21674216661",
+      "lat": 34.749834,
+      "lon": 10.761169
+    },
+    {
+      "nom": "Pharmacie Ketata Mongi",
+      "adresse": "Route El Ain km 0,7",
+      "gouvernorat": "sfax",
+      "tel": "+21674243159",
+      "lat": 34.742443,
+      "lon": 10.751373
+    },
+    {
+      "nom": "Pharmacie Salwa Trabelsi",
+      "adresse": "22,avenue commandant Bejaoui",
+      "gouvernorat": "sfax",
+      "tel": "+21674200760",
+      "lat": 34.72937,
+      "lon": 10.756597
     },
     {
       "nom": "pharmacie Ellouze Najiba",
@@ -115,39 +710,7 @@
       "lon": 10.733257
     },
     {
-      "nom": "PHARMACIE KETATA MONGI",
-      "adresse": "Route El Ain km 0,7",
-      "gouvernorat": "sfax",
-      "tel": "+21674243159",
-      "lat": 34.742443,
-      "lon": 10.751373
-    },
-    {
-      "nom": "PHARMACIE KOLSI NABIHA",
-      "adresse": "Ahmed aloulou.im Nozha",
-      "gouvernorat": "sfax",
-      "tel": "+21674401062",
-      "lat": 34.737756,
-      "lon": 10.753838
-    },
-    {
-      "nom": "PHARMACIE MALEK GARGOURI",
-      "adresse": "Route de Tunis KM 1",
-      "gouvernorat": "sfax",
-      "tel": "+21674216661",
-      "lat": 34.749834,
-      "lon": 10.761169
-    },
-    {
-      "nom": "PHARMACIE NEIFAR MOHAMED",
-      "adresse": "014, Beb Jebli",
-      "gouvernorat": "sfax",
-      "tel": "+21674406332",
-      "lat": 34.738178,
-      "lon": 10.758568
-    },
-    {
-      "nom": "PHARMACIE OLFA BENT ABDELKADER SELLAMI",
+      "nom": "Pharmacie Olfa Bent Abdelkader Sellami",
       "adresse": "29 av hedi chaker, 100 metres Sfax ville",
       "gouvernorat": "sfax",
       "tel": "+21674212486",
@@ -155,7 +718,7 @@
       "lon": 10.76327
     },
     {
-      "nom": "PHARMACIE RAOUIA BAKLOUTI",
+      "nom": "Pharmacie Raouia Baklouti",
       "adresse": "Route de mahdia km 3",
       "gouvernorat": "sfax",
       "tel": "+21674231580",
@@ -163,7 +726,7 @@
       "lon": 10.773123
     },
     {
-      "nom": "PHARMACIE SAHNOUN ABDELHAMID",
+      "nom": "Pharmacie Sahnoun Abdelhamid",
       "adresse": "R.C. - Clinique Sifax - route Gremda km 2,5",
       "gouvernorat": "sfax",
       "tel": "+21674216333",
@@ -171,23 +734,7 @@
       "lon": 10.745972
     },
     {
-      "nom": "PHARMACIE SALWA TRABELSI",
-      "adresse": "22,avenue commandant Bejaoui",
-      "gouvernorat": "sfax",
-      "tel": "+21674200760",
-      "lat": 34.72937,
-      "lon": 10.756597
-    },
-    {
-      "nom": "PHARMACIE TAOUFIK MAALEJ",
-      "adresse": "ROUTE DE SOKRA KM2,5",
-      "gouvernorat": "sfax",
-      "tel": "+21631552451",
-      "lat": 34.726619,
-      "lon": 10.725617
-    },
-    {
-      "nom": "PHARMACIE TRIKI EP.FOURATI RAKIA",
+      "nom": "Pharmacie Triki Ep.fourati Rakia",
       "adresse": "Rte Teniour km2 près patisserie bourgeoise",
       "gouvernorat": "sfax",
       "tel": "+21674873227",
@@ -195,111 +742,7 @@
       "lon": 10.755848
     },
     {
-      "nom": "PHARMACIE MEJDOUB EP.FENDRI LEILA",
-      "adresse": "Rte Menzel Chaker Km 4,5",
-      "gouvernorat": "sfax",
-      "tel": "+21674624329",
-      "lat": 34.754388,
-      "lon": 10.708684
-    },
-    {
-      "nom": "PHARMACIE KARIM BARKATIZ",
-      "adresse": "Rte de Gabes",
-      "gouvernorat": "sfax",
-      "tel": "+21674688088",
-      "lat": 34.685796,
-      "lon": 10.705017
-    },
-    {
-      "nom": "PHARMACIE TBOLBI MOHAMED ALI MALLEK",
-      "adresse": "761, Rue Ettbolbi km6 magasin n°2. Résidence Tulipe - gremda",
-      "gouvernorat": "sfax",
-      "tel": "+21693046884",
-      "lat": 34.789771,
-      "lon": 10.736394
-    },
-    {
-      "nom": "PHARMACIE MNIF IMED",
-      "adresse": "route gremda klm 6.5",
-      "gouvernorat": "sfax",
-      "tel": "+21674266820",
-      "lat": 34.788055,
-      "lon": 10.719281
-    },
-    {
-      "nom": "PHARMACIE SELLAMI SAMIR",
-      "adresse": "gremda Km 4.5",
-      "gouvernorat": "sfax",
-      "tel": "+21698483468",
-      "lat": 34.774524,
-      "lon": 10.729199
-    },
-    {
-      "nom": "PHARMACIE KHROUF ASMA EP TRIKI",
-      "adresse": "ROUTE ELAIN KM 6.2",
-      "gouvernorat": "sfax",
-      "tel": "+21674652778",
-      "lat": 34.770967,
-      "lon": 10.705221
-    },
-    {
-      "nom": "PHARMACIE ENNOURI NABILA KALLEL",
-      "adresse": "Route El matar km 6",
-      "gouvernorat": "sfax",
-      "tel": "+21692717727",
-      "lat": 34.732814,
-      "lon": 10.683739
-    },
-    {
-      "nom": "PHARMACIE FAKHFAKH SALMA",
-      "adresse": "ROUTE LAFRANE KM 305 SFAX",
-      "gouvernorat": "sfax",
-      "tel": "+21620265882",
-      "lat": 34.768012,
-      "lon": 10.721815
-    },
-    {
-      "nom": "PHARMACIE MAKNI MAKNI NAZIH",
-      "adresse": "17 AV MOKTAR EZZIADI",
-      "gouvernorat": "sfax",
-      "tel": "+21674856310",
-      "lat": 34.801576,
-      "lon": 10.762573
-    },
-    {
-      "nom": "PHARMACIE EL AOUD CHOKRI",
-      "adresse": "Route de Tunis km 7",
-      "gouvernorat": "sfax",
-      "tel": "+21674253900",
-      "lat": 34.807896,
-      "lon": 10.761614
-    },
-    {
-      "nom": "PHARMACIE AYADI SANA",
-      "adresse": "Rue de république",
-      "gouvernorat": "sfax",
-      "tel": "+21674802370",
-      "lat": 34.785423,
-      "lon": 10.760421
-    },
-    {
-      "nom": "PHARMACIE AMEL MEDHIOUB EP KAMMOUN",
-      "adresse": "Menzel chaker",
-      "gouvernorat": "sfax",
-      "tel": "+21674645507",
-      "lat": 34.968474,
-      "lon": 10.369986
-    },
-    {
-      "nom": "PHARMACIE KILANI ABDELAZIZ",
-      "adresse": "Rue lieutenant Sadok Belhadj Mahares",
-      "gouvernorat": "sfax",
-      "tel": "+21650143712",
-      "lat": 34.525945,
-      "lon": 10.497118
-    },
-    {
-      "nom": "PHARMACIE CHENIOUR NAOUFEL",
+      "nom": "Pharmacie Cheniour Naoufel",
       "adresse": "Av. Med Ali",
       "gouvernorat": "sfax",
       "tel": "+21674667111",
@@ -307,47 +750,239 @@
       "lon": 10.070544
     },
     {
-      "nom": "PHARMACIE BHIRI HECHMI",
-      "adresse": "Habib bourguiba",
+      "nom": "Pharmacie Karim Barkatiz",
+      "adresse": "Rte de Gabes",
       "gouvernorat": "sfax",
-      "tel": "+21674481074",
-      "lat": 34.705509,
-      "lon": 11.202879
+      "tel": "+21674688088",
+      "lat": 34.685796,
+      "lon": 10.705017
     },
     {
-      "nom": "PHARMACIE AZZA GARGOURI",
-      "adresse": "Avenue Habib Bourguiba",
+      "nom": "Pharmacie Samet Hedia",
+      "adresse": "Route aéroport km7",
       "gouvernorat": "sfax",
-      "tel": "+21698765303",
-      "lat": 35.028317,
-      "lon": 10.908279
+      "tel": "+21674681291",
+      "lat": 34.731195,
+      "lon": 10.671731
     },
     {
-      "nom": "PHARMACIE FEKI WISSEM BEN MED RACHED",
-      "adresse": "Avenue Habib Bourguiba ELHENCHA 3010",
-      "gouvernorat": "sfax",
-      "tel": "+21653125126",
-      "lat": 35.123453,
-      "lon": 10.741118
+      "nom": "Pharmacie Skander",
+      "adresse": "112 Avenue Mouaouia Ibn Abi Sofiane 2037 El Menzah 7",
+      "gouvernorat": "ariana",
+      "tel": null,
+      "lat": 36.851702,
+      "lon": 10.157378
     },
     {
-      "nom": "PHARMACIE NAJIB CHAABOUNI",
-      "adresse": "RTE DE GREMDA KM 12",
-      "gouvernorat": "sfax",
-      "tel": "+21674658904",
-      "lat": 34.825495,
-      "lon": 10.675641
+      "nom": "Pharmacie Midoun Ep.najjar Myriam",
+      "adresse": "Résidence Dalia - Av. Ibn Khaldoun",
+      "gouvernorat": "ariana",
+      "tel": "+21670823933",
+      "lat": 36.867277,
+      "lon": 10.183039
     },
     {
-      "nom": "PHARMACIE CHAHED MOUNIR",
-      "adresse": "Habib Bourguiba",
+      "nom": "Pharmacie Atallah Aya",
+      "adresse": "Av. Mustapha Hajaiej, Résidence Rosamis",
+      "gouvernorat": "ariana",
+      "tel": "+21671719448",
+      "lat": 36.857014,
+      "lon": 10.181648
+    },
+    {
+      "nom": "Pharmacie Karray Emna",
+      "adresse": "Résidence Essaraya, Av. Hédi Nouira",
+      "gouvernorat": "ariana",
+      "tel": "+21620723433",
+      "lat": 36.864944,
+      "lon": 10.168264
+    },
+    {
+      "nom": "Pharmacie Khabthani Fayez",
+      "adresse": "Société KHABTHANI Bérangère et KHABTHANI Fayez Alexandre - 54, Av. Hédi Nouira - résidence Nour El Houda",
+      "gouvernorat": "ariana",
+      "tel": "+21670831781",
+      "lat": 36.858499,
+      "lon": 10.161753
+    },
+    {
+      "nom": "Pharmacie Aloulou Khedija",
+      "adresse": "Rue cheikh Zaghouani menzah 6",
+      "gouvernorat": "ariana",
+      "tel": "+21671754731",
+      "lat": 36.84755,
+      "lon": 10.166032
+    },
+    {
+      "nom": "Pharmacie Sahnoun Raouf",
+      "adresse": "15 Bis Ave T Mhiri",
+      "gouvernorat": "ariana",
+      "tel": "+21671711914",
+      "lat": 36.858774,
+      "lon": 10.194438
+    },
+    {
+      "nom": "Pharmacie Douik Taaboury Raoudha",
+      "adresse": "Place de l'Evironnement",
+      "gouvernorat": "ariana",
+      "tel": "+21671545964",
+      "lat": 36.824368,
+      "lon": 10.108845
+    },
+    {
+      "nom": "Pharmacie Ben Khedija Amel",
+      "adresse": "Av.T.M'Hiri - Marché Municipal",
+      "gouvernorat": "ariana",
+      "tel": "+21671546982",
+      "lat": 36.832685,
+      "lon": 10.105091
+    },
+    {
+      "nom": "Pharmacie Jabeur et Associés",
+      "adresse": "Société \"Pharmacie Jabeur et Associés\" - Centre Commercial Géant Tunis City - Ennahli",
+      "gouvernorat": "ariana",
+      "tel": "+21670835820",
+      "lat": 36.900665,
+      "lon": 10.124842
+    },
+    {
+      "nom": "Pharmacie Ayadi ép. Ben Hassen Fadhila",
+      "adresse": "112, Av.Habib Bourguiba",
+      "gouvernorat": "ariana",
+      "tel": "+21671558423",
+      "lat": 37.060824,
+      "lon": 10.114416
+    },
+    {
+      "nom": "Pharmacie Barbouche Mohamed Ridha",
+      "adresse": "467, Rte de Bizerte Km 5",
+      "gouvernorat": "ariana",
+      "tel": "+21670563534",
+      "lat": 36.848407,
+      "lon": 10.116945
+    },
+    {
+      "nom": "Pharmacie Tej Leila ep Saffar",
+      "adresse": "Ibn khaldoun",
+      "gouvernorat": "ariana",
+      "tel": "+21670664027",
+      "lat": 36.839561,
+      "lon": 10.114999
+    },
+    {
+      "nom": "Pharmacie Feki Mohamed Hedi",
+      "adresse": "Lot 7 - Diar El Hana - résidence Didon à côté de la foire - Jardins d'El Menzah 1",
+      "gouvernorat": "ariana",
+      "tel": "+21670734378",
+      "lat": 36.854618,
+      "lon": 10.131448
+    },
+    {
+      "nom": "Pharmacie Bchini Nour El Houda",
+      "adresse": "246 jaafer route de raoued",
+      "gouvernorat": "ariana",
+      "tel": "+21670687385",
+      "lat": 36.908397,
+      "lon": 10.179058
+    },
+    {
+      "nom": "Pharmacie Rim Rouahi",
+      "adresse": "18, Rue Hamza Ibn Abdelmottaleb (La Petite Ariana), 2083 ariana Raoued Ariana",
+      "gouvernorat": "ariana",
+      "tel": "+21670685500",
+      "lat": 36.89984,
+      "lon": 10.185327
+    },
+    {
+      "nom": "Pharmacie Wassila Ben Yahmed",
+      "adresse": "35 avenue fethi zouheir route de raoued k1",
+      "gouvernorat": "ariana",
+      "tel": "+21671763866",
+      "lat": 36.8782,
+      "lon": 10.185757
+    },
+    {
+      "nom": "Pharmacie Ahlem Sahnoun Smaoui",
+      "adresse": "Avenue de la terre sidi amor cite chaker pres de aziza raoud",
+      "gouvernorat": "ariana",
+      "tel": "+21622336167",
+      "lat": 36.94498,
+      "lon": 10.17517
+    },
+    {
+      "nom": "Pharmacie Hammami Kammoun Cyrine",
+      "adresse": "5 Avenue Habib Bourguiba Cité El Ghazela",
+      "gouvernorat": "ariana",
+      "tel": "+21671866236",
+      "lat": 36.890268,
+      "lon": 10.180529
+    },
+    {
+      "nom": "Pharmacie Zaier ép. Ben Abdelali Sana",
+      "adresse": "60, Bd. de l'Environnement - Cité Essaâda",
+      "gouvernorat": "ariana",
+      "tel": "+21695363855",
+      "lat": 36.911569,
+      "lon": 10.049137
+    },
+    {
+      "nom": "Pharmacie Ben Aissa Ep.ben Ammar Chiraz",
+      "adresse": "67,avenue Dar Fadhel",
+      "gouvernorat": "ariana",
+      "tel": null,
+      "lat": 36.861953,
+      "lon": 10.25455
+    },
+    {
+      "nom": "Pharmacie Kchir Ep.memmi Monia",
+      "adresse": "111, Av. Jawdet El Hayet - CHOTRANA 1",
+      "gouvernorat": "ariana",
+      "tel": "+21670693059",
+      "lat": 36.887743,
+      "lon": 10.216093
+    },
+    {
+      "nom": "Pharmacie Trifa Ep.kamoun Fariha",
+      "adresse": "87,Av.de l'UMA",
+      "gouvernorat": "ariana",
+      "tel": "+21670683569",
+      "lat": 36.866575,
+      "lon": 10.221334
+    },
+    {
+      "nom": "Pharmacie Ben Hafaiedh Hassen",
+      "adresse": "42 rue Abderrahmen Mami",
+      "gouvernorat": "ariana",
+      "tel": "+21670689110",
+      "lat": 36.869799,
+      "lon": 10.200891
+    },
+    {
+      "nom": "Pharmacie Mghirbi",
+      "adresse": "256 rue el iady el beji beja",
       "gouvernorat": "beja",
-      "tel": "+21678560567",
-      "lat": 36.64993,
-      "lon": 9.608412
+      "tel": "+21698446561",
+      "lat": 36.729084,
+      "lon": 9.178543
     },
     {
-      "nom": "PHARMACIE EL ABASSI MONGI",
+      "nom": "Pharmacie Djebbi Hanen",
+      "adresse": "31 rue okba ibn nafaa beja",
+      "gouvernorat": "beja",
+      "tel": null,
+      "lat": 36.721661,
+      "lon": 9.187598
+    },
+    {
+      "nom": "Pharmacie Sihem Guesmi",
+      "adresse": "111,Avenue Habib Bourguiba",
+      "gouvernorat": "beja",
+      "tel": "+21678561555",
+      "lat": 36.649093,
+      "lon": 9.611363
+    },
+    {
+      "nom": "Pharmacie El Abassi Mongi",
       "adresse": "Avenue de la Republique",
       "gouvernorat": "beja",
       "tel": "+21678470416",
@@ -355,23 +990,15 @@
       "lon": 9.081549
     },
     {
-      "nom": "PHARMACIE ALLANI SOFIEN",
-      "adresse": "25 avenue 18 janvier",
+      "nom": "Pharmacie Ben Hamida Mohamed Ali",
+      "adresse": "Route du Kef - avenue 7 Novembre",
       "gouvernorat": "beja",
-      "tel": "+21678442600",
-      "lat": 36.727551,
-      "lon": 9.184278
+      "tel": "+21697562895",
+      "lat": 36.551363,
+      "lon": 9.437411
     },
     {
-      "nom": "PHARMACIE HAMDANI KHITEM EP MAJED",
-      "adresse": "Rue de la république près de magasin Aziza",
-      "gouvernorat": "beja",
-      "tel": "+21678459253",
-      "lat": 36.720232,
-      "lon": 9.197365
-    },
-    {
-      "nom": "PHARMACIE GHEDIRA AYMEN",
+      "nom": "Pharmacie Ghedira Aymen",
       "adresse": "Avenue de la République",
       "gouvernorat": "beja",
       "tel": null,
@@ -379,47 +1006,7 @@
       "lon": 9.247083
     },
     {
-      "nom": "PHARMACIE SEDDIK SABIHA",
-      "adresse": "21,Avenue de la Paix",
-      "gouvernorat": "ben-arous",
-      "tel": null,
-      "lat": 36.712885,
-      "lon": 10.366521
-    },
-    {
-      "nom": "PHARMACIE MARIEM GARCI BOUATTOUR",
-      "adresse": "76 Av. Moufida Bourguiba Hammam lif ben Arous",
-      "gouvernorat": "ben-arous",
-      "tel": "+21636590546",
-      "lat": 36.737808,
-      "lon": 10.32677
-    },
-    {
-      "nom": "PHARMACIE RYM ZAAFRANE",
-      "adresse": "16 Rue d’Alger",
-      "gouvernorat": "ben-arous",
-      "tel": null,
-      "lat": 36.731378,
-      "lon": 10.334766
-    },
-    {
-      "nom": "PHARMACIE MEJIDI EP BEN MUSTAPHA AMEL",
-      "adresse": "Rte de Khelidia",
-      "gouvernorat": "ben-arous",
-      "tel": "+21624208232",
-      "lat": 36.704885,
-      "lon": 10.233932
-    },
-    {
-      "nom": "PHARMACIE ZNAIDI EP. EL AMRI ILHEM",
-      "adresse": "6, avenue de la République - résidence Awatef",
-      "gouvernorat": "ben-arous",
-      "tel": "+21679355288",
-      "lat": 36.743095,
-      "lon": 10.257042
-    },
-    {
-      "nom": "PHARMACIE AMAL AYED",
+      "nom": "Pharmacie Amal Ayed",
       "adresse": "Rue du 1er Mai",
       "gouvernorat": "ben-arous",
       "tel": "+21671380767",
@@ -427,7 +1014,7 @@
       "lon": 10.220154
     },
     {
-      "nom": "PHARMACIE BAHRI RAOUDHA",
+      "nom": "Pharmacie Bahri Raoudha",
       "adresse": "44,avenue Habib Bourguiba",
       "gouvernorat": "ben-arous",
       "tel": "+21671383391",
@@ -435,23 +1022,15 @@
       "lon": 10.223154
     },
     {
-      "nom": "PHARMACIE AYADI ÉP. FAKHFAKH RAJA",
-      "adresse": "Rue Abou Baker Seddik - Borj Ghorbel",
+      "nom": "Pharmacie Sihem Moussa",
+      "adresse": "Rue de Paris res Cyrine",
       "gouvernorat": "ben-arous",
-      "tel": "+21697557161",
-      "lat": 36.733457,
-      "lon": 10.245231
+      "tel": "+21679484085",
+      "lat": 36.734535,
+      "lon": 10.298503
     },
     {
-      "nom": "PHARMACIE CHOUKAIER SAMI",
-      "adresse": "239, Avenue de la Victoire-Mourouj 4",
-      "gouvernorat": "ben-arous",
-      "tel": "+21652253125",
-      "lat": 36.720511,
-      "lon": 10.217424
-    },
-    {
-      "nom": "PHARMACIE JELIZI M'HAMMED",
+      "nom": "Pharmacie Jelizi M'hammed",
       "adresse": "101, Rue 20 Mars-Mourouj 5",
       "gouvernorat": "ben-arous",
       "tel": "+21671473739",
@@ -459,7 +1038,15 @@
       "lon": 10.207481
     },
     {
-      "nom": "PHARMACIE BOUFRIKHA EP.THABET RIM",
+      "nom": "Pharmacie Choukaier Sami",
+      "adresse": "239, Avenue de la Victoire-Mourouj 4",
+      "gouvernorat": "ben-arous",
+      "tel": "+21652253125",
+      "lat": 36.720511,
+      "lon": 10.217424
+    },
+    {
+      "nom": "Pharmacie Boufrikha Ep.thabet Rim",
       "adresse": "28, avenue des Martyrs-Mourouj 3",
       "gouvernorat": "ben-arous",
       "tel": "+21631214424",
@@ -467,175 +1054,159 @@
       "lon": 10.21029
     },
     {
-      "nom": "PHARMACIE RANIA BEN FREDJ EP HISSAOUI",
-      "adresse": "GP2 bretelle El mghira",
+      "nom": "Pharmacie Boussofara Ep.larbi Fatma",
+      "adresse": "7,Rue Jilani Marchand",
       "gouvernorat": "ben-arous",
-      "tel": "+21651900440",
-      "lat": 36.706087,
-      "lon": 10.174355
+      "tel": "+21671481920",
+      "lat": 36.747567,
+      "lon": 10.310099
     },
     {
-      "nom": "PHARMACIE RIAHI IBTISSEM",
-      "adresse": "Avenue de l indépendance FOUCHANA",
+      "nom": "Pharmacie Amel El Fray Rhim",
+      "adresse": "Rue 14 janvier ENNAKHIL à côté MG",
       "gouvernorat": "ben-arous",
-      "tel": "+21679322310",
-      "lat": 36.697729,
-      "lon": 10.17144
+      "tel": "+21656421976",
+      "lat": 36.742201,
+      "lon": 10.307683
     },
     {
-      "nom": "PHARMACIE DAOULATLI ZIED",
-      "adresse": "19, Av. de l'Environnement",
+      "nom": "Pharmacie Mejidi ep Ben Mustapha Amel",
+      "adresse": "Rte de Khelidia",
       "gouvernorat": "ben-arous",
-      "tel": "+21671455175",
-      "lat": 36.743281,
-      "lon": 10.297914
+      "tel": "+21624208232",
+      "lat": 36.704885,
+      "lon": 10.233932
     },
     {
-      "nom": "PHARMACIE BEN SLIMANE EP. BEN JEMAA SONIA",
-      "adresse": "41bis, Avenue 14 Janvier",
+      "nom": "Pharmacie Leila Azaiez ep Mnif",
+      "adresse": "Avenue de la liberté",
       "gouvernorat": "ben-arous",
-      "tel": "+21671452844",
-      "lat": 36.740127,
-      "lon": 10.311134
+      "tel": "+21629078161",
+      "lat": 36.697917,
+      "lon": 10.16855
     },
     {
-      "nom": "PHARMACIE BOUMAIZA MONIA EP. BAKLOUTI",
-      "adresse": "113 avenue de la République",
-      "gouvernorat": "ben-arous",
-      "tel": "+21627838952",
-      "lat": 36.763911,
-      "lon": 10.27676
-    },
-    {
-      "nom": "PHARMACIE TEBOURBI EP CHTIOUI DORRA",
-      "adresse": "Avenue Mohamed Ali- à côté de carrefour",
-      "gouvernorat": "ben-arous",
-      "tel": "+21671441811",
-      "lat": 36.774055,
-      "lon": 10.273635
-    },
-    {
-      "nom": "PHARMACIE HAKMOUNI ABDELFATTAH",
-      "adresse": "62,avenue Habib Bourguiba Megrine Ben Arous",
-      "gouvernorat": "ben-arous",
-      "tel": "+21644402662",
-      "lat": 36.769777,
-      "lon": 10.232556
-    },
-    {
-      "nom": "PHARMACIE EL AIR MOHAMED AZIZ",
-      "adresse": "Av. de Tunis-Local n° B2-Imm. B - Sliman Riadh",
+      "nom": "Pharmacie Kallel Emna",
+      "adresse": "04RUE SALEH BEN YOUSSEF",
       "gouvernorat": "ben-arous",
       "tel": null,
-      "lat": null,
-      "lon": null
+      "lat": 36.70437,
+      "lon": 10.158718
     },
     {
-      "nom": "PHARMACIE YOMNI ALIA",
-      "adresse": "Avenue de l'Environnement",
+      "nom": "Pharmacie Ghariani Ep.ben Hadj Hassine Dhouha Nahla",
+      "adresse": "7, Avenue de l'environnement - Résidence Imen · El Mourouj",
       "gouvernorat": "ben-arous",
-      "tel": "+21679214877",
-      "lat": 36.723478,
-      "lon": 10.300023
+      "tel": "+21679412300",
+      "lat": 36.70861,
+      "lon": 10.201747
     },
     {
-      "nom": "PHARMACIE HIDRI CYRINE",
-      "adresse": "41, Av. Habib Bourguiba",
-      "gouvernorat": "bizerte",
-      "tel": "+21672453268",
-      "lat": 37.16846,
-      "lon": 10.03493
+      "nom": "Pharmacie Meksi Kamel",
+      "adresse": "96, Avenue Taieb M'Hiri",
+      "gouvernorat": "ben-arous",
+      "tel": "+21671290389",
+      "lat": 36.728481,
+      "lon": 10.343597
     },
     {
-      "nom": "PHARMACIE MLAIKI ANIS",
-      "adresse": "Nouvelle cité, 7040, Ghezala",
-      "gouvernorat": "bizerte",
-      "tel": "+21631587222",
-      "lat": 37.08232,
-      "lon": 9.535785
+      "nom": "Pharmacie Mariem Garci Bouattour",
+      "adresse": "76 Av. Moufida Bourguiba Hammam lif ben Arous",
+      "gouvernorat": "ben-arous",
+      "tel": "+21636590546",
+      "lat": 36.737808,
+      "lon": 10.32677
     },
     {
-      "nom": "PHARMACIE HAKIRI EP.BEJAOUI NAIMA",
-      "adresse": "274, Rue Ali Belhaouane",
-      "gouvernorat": "bizerte",
-      "tel": "+21672465375",
-      "lat": 37.037233,
-      "lon": 9.666123
-    },
-    {
-      "nom": "PHARMACIE BELKAHIA SAMI",
-      "adresse": "Ave Bourguiba, Menzel Abderrahmane",
-      "gouvernorat": "bizerte",
+      "nom": "Pharmacie Belhadj Skander Dorra",
+      "adresse": "63,Avenue Abdelaziz prés de la patisserie « La Reine » Medina jadida",
+      "gouvernorat": "ben-arous",
       "tel": null,
-      "lat": 37.234478,
-      "lon": 9.865113
+      "lat": 36.744325,
+      "lon": 10.250924
     },
     {
-      "nom": "PHARMACIE BEN ROMDHANE RAOUF",
-      "adresse": "Av. 7 Novembre menzel jemil",
+      "nom": "Pharmacie Ourir Fethi",
+      "adresse": "Hedi nouira",
+      "gouvernorat": "ben-arous",
+      "tel": "+21629795043",
+      "lat": 36.742282,
+      "lon": 10.236325
+    },
+    {
+      "nom": "Pharmacie Belhadj Ep.ben Hadj Miled Wafa",
+      "adresse": "1, Avenue Habib Bourguiba",
+      "gouvernorat": "ben-arous",
+      "tel": "+21695860124",
+      "lat": 36.769885,
+      "lon": 10.232545
+    },
+    {
+      "nom": "Pharmacie Nehdi Gandoul Karima",
+      "adresse": "Cité Nozha Mhammedia",
+      "gouvernorat": "ben-arous",
+      "tel": "+21624512439",
+      "lat": 36.686689,
+      "lon": 10.154173
+    },
+    {
+      "nom": "Pharmacie Ihsen Mnif",
+      "adresse": "78 Avenue de la liberté, Cité Essaada Terminus",
+      "gouvernorat": "ben-arous",
+      "tel": "+21629650039",
+      "lat": 36.669191,
+      "lon": 10.154426
+    },
+    {
+      "nom": "Pharmacie Manoubi Ep.ben Lakhal Semia",
+      "adresse": "rue mongi slim",
+      "gouvernorat": "ben-arous",
+      "tel": "+21679350393",
+      "lat": 36.679906,
+      "lon": 10.288216
+    },
+    {
+      "nom": "Pharmacie Ben Ghachem ép. Masmoudi Dorra",
+      "adresse": "10, Avenue Farhat Hached",
+      "gouvernorat": "ben-arous",
+      "tel": "+21620577043",
+      "lat": 36.767508,
+      "lon": 10.267246
+    },
+    {
+      "nom": "Pharmacie Bouderbala Ep.rekik Saloua",
+      "adresse": "2, Rue Taieb Mhiri",
+      "gouvernorat": "ben-arous",
+      "tel": "+21679459081",
+      "lat": 36.772273,
+      "lon": 10.283665
+    },
+    {
+      "nom": "Pharmacie Bouchoucha Ep.lassoued Monia",
+      "adresse": "18,Avenue d'Algerie",
       "gouvernorat": "bizerte",
-      "tel": "+21672441023",
-      "lat": 37.238755,
-      "lon": 9.913702
+      "tel": "+21672433636",
+      "lat": 37.269829,
+      "lon": 9.872763
     },
     {
-      "nom": "PHARMACIE MEHDI KHEMIRI",
-      "adresse": "Rue d'Algérie , en face de khamessi (ex malekh)",
+      "nom": "Pharmacie La Corniche",
+      "adresse": "510 Av Ali Nouri route corniche Bizerte",
       "gouvernorat": "bizerte",
-      "tel": "+21672460219",
-      "lat": 37.154147,
-      "lon": 9.794136
+      "tel": "+21672432760",
+      "lat": 37.298397,
+      "lon": 9.866826
     },
     {
-      "nom": "PHARMACIE YOSRA FEKI EP ABDEDAIEM",
-      "adresse": "23 Rue de l’indépendance a coté de la gare routière et station Louage Bizerte",
+      "nom": "Pharmacie Ben Dlala Abdelhamid",
+      "adresse": "Rue Cheikh Driss",
       "gouvernorat": "bizerte",
-      "tel": "+21696874904",
-      "lat": 37.155789,
-      "lon": 9.789816
+      "tel": "+21672432561",
+      "lat": 37.273337,
+      "lon": 9.872114
     },
     {
-      "nom": "PHARMACIE NACEF BRAHIM",
-      "adresse": "49, avenue Habib Bourguiba",
-      "gouvernorat": "bizerte",
-      "tel": "+21672447155",
-      "lat": 37.213299,
-      "lon": 10.124856
-    },
-    {
-      "nom": "PHARMACIE ESSOUEI JAMIL",
-      "adresse": "AV.HBIB BOURGUIBA",
-      "gouvernorat": "bizerte",
-      "tel": "+21672489210",
-      "lat": 37.059287,
-      "lon": 9.242372
-    },
-    {
-      "nom": "PHARMACIE HAMED SARRA",
-      "adresse": "Complexe Commercial",
-      "gouvernorat": "bizerte",
-      "tel": null,
-      "lat": 37.190716,
-      "lon": 10.181432
-    },
-    {
-      "nom": "PHARMACIE FLISS EP.OUALI SIHEM",
-      "adresse": "Ang.Av.H.Bourguiba-Rte Bizerte",
-      "gouvernorat": "bizerte",
-      "tel": "+21672567968",
-      "lat": 37.160581,
-      "lon": 9.763909
-    },
-    {
-      "nom": "PHARMACIE AMARA MEDDEB CAMELIA",
-      "adresse": "BAZINA",
-      "gouvernorat": "bizerte",
-      "tel": null,
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "PHARMACIE BOUSAADA CHOKRI",
+      "nom": "Pharmacie Bousaada Chokri",
       "adresse": "7V82+3G8, Bizerte",
       "gouvernorat": "bizerte",
       "tel": "+21696628026",
@@ -643,31 +1214,103 @@
       "lon": 9.851322
     },
     {
-      "nom": "PHARMACIE MLIKI MOHAMED LARBI",
-      "adresse": "GP1- BOUCHAMA",
-      "gouvernorat": "gabes",
-      "tel": "+21678892848",
-      "lat": 33.904757,
-      "lon": 10.06278
+      "nom": "Pharmacie Meddeb Dit Hassanette Mondher",
+      "adresse": "Avenue Habib Bourguiba",
+      "gouvernorat": "bizerte",
+      "tel": "+21627219488",
+      "lat": 37.170659,
+      "lon": 10.031894
     },
     {
-      "nom": "PHARMACIE CHOBBIT EP MEFTAH LAMIA",
-      "adresse": "55, Av. Habib Bourguiba",
-      "gouvernorat": "gabes",
-      "tel": "+21675225540",
-      "lat": 33.938032,
-      "lon": 10.065825
+      "nom": "Pharmacie Baloumi Bouazizi Yousra",
+      "adresse": "GP7-Km 75 Rte de Tabarka",
+      "gouvernorat": "bizerte",
+      "tel": null,
+      "lat": 37.084078,
+      "lon": 9.536466
     },
     {
-      "nom": "PHARMACIE NAJAR FAOUZIA",
-      "adresse": "239 av Habib Bourguiba Chenini Gabés",
-      "gouvernorat": "gabes",
-      "tel": "+21675229202",
-      "lat": 33.871792,
-      "lon": 10.062916
+      "nom": "Pharmacie Ben Slama Olfa",
+      "adresse": "Route Régionale n° 126 - BAZINA",
+      "gouvernorat": "bizerte",
+      "tel": "+21672488509",
+      "lat": 36.964785,
+      "lon": 9.301482
     },
     {
-      "nom": "PHARMACIE HADDAJI AMAL",
+      "nom": "Pharmacie Lahdhili Hassib",
+      "adresse": "229,avenue Habib Bourguiba",
+      "gouvernorat": "bizerte",
+      "tel": "+21672467466",
+      "lat": 37.042075,
+      "lon": 9.659871
+    },
+    {
+      "nom": "Pharmacie Mechergui Marouane",
+      "adresse": "20, Rue Taieb M'hiri (steg)",
+      "gouvernorat": "bizerte",
+      "tel": "+21672460352",
+      "lat": 37.155706,
+      "lon": 9.795362
+    },
+    {
+      "nom": "Pharmacie Hachaichi",
+      "adresse": "Avenue Hedi Chaker",
+      "gouvernorat": "bizerte",
+      "tel": "+21672462669",
+      "lat": 37.145142,
+      "lon": 9.785967
+    },
+    {
+      "nom": "Pharmacie Belkahia Sami",
+      "adresse": "Ave Bourguiba, Menzel Abderrahmane",
+      "gouvernorat": "bizerte",
+      "tel": null,
+      "lat": 37.234478,
+      "lon": 9.865113
+    },
+    {
+      "nom": "Pharmacie Mnani Mohamed Lahbib",
+      "adresse": "72, Avenue Habib Bourguiba",
+      "gouvernorat": "bizerte",
+      "tel": "+21672440733",
+      "lat": 37.234313,
+      "lon": 9.91632
+    },
+    {
+      "nom": "Pharmacie Hamed Sarra",
+      "adresse": "Complexe Commercial",
+      "gouvernorat": "bizerte",
+      "tel": null,
+      "lat": 37.190716,
+      "lon": 10.181432
+    },
+    {
+      "nom": "Pharmacie Ben Lakhal Habib",
+      "adresse": "Rue d'Alger",
+      "gouvernorat": "bizerte",
+      "tel": "+21672447020",
+      "lat": 37.21568,
+      "lon": 10.123967
+    },
+    {
+      "nom": "Pharmacie Mechergui Rezk",
+      "adresse": "Avenue Habib Bourguiba",
+      "gouvernorat": "bizerte",
+      "tel": "+21672469135",
+      "lat": 37.05961,
+      "lon": 9.23976
+    },
+    {
+      "nom": "Pharmacie Jendoubi Mohamed Ali",
+      "adresse": "Av.Habib Bourguiba (Passage à Niveau)",
+      "gouvernorat": "bizerte",
+      "tel": null,
+      "lat": 37.15889,
+      "lon": 9.776737
+    },
+    {
+      "nom": "Pharmacie Haddaji Amal",
       "adresse": "118, avenue Habib Bourguiba",
       "gouvernorat": "gabes",
       "tel": "+21675331133",
@@ -675,23 +1318,71 @@
       "lon": 9.794674
     },
     {
-      "nom": "PHARMACIE CHIBANI CHABANI",
-      "adresse": "29,Avenue Habib Bourguiba",
+      "nom": "Pharmacie Nouri Ep.amouri Najet",
+      "adresse": "Avenue Jamel Abdennaceur",
       "gouvernorat": "gabes",
-      "tel": "+21675234001",
-      "lat": 33.888269,
-      "lon": 9.797022
+      "tel": "+21675220611",
+      "lat": 33.87341,
+      "lon": 10.093312
     },
     {
-      "nom": "PHARMACIE BEN KHADRA B.ABBES FATMA",
-      "adresse": "Avenue 27 Octobre",
+      "nom": "Pharmacie Bechraoui Ahmed",
+      "adresse": "17, Avenue Mongi Slim",
       "gouvernorat": "gabes",
-      "tel": "+21675320915",
-      "lat": 33.617952,
-      "lon": 10.285192
+      "tel": "+21675271846",
+      "lat": 33.885037,
+      "lon": 10.099805
     },
     {
-      "nom": "PHARMACIE ALAYA MOHAMED",
+      "nom": "Pharmacie Bessid Samira ep Moussa",
+      "adresse": "Avenue Oasis Elbled Jara gabes",
+      "gouvernorat": "gabes",
+      "tel": "+21675272177",
+      "lat": 33.891174,
+      "lon": 10.09111
+    },
+    {
+      "nom": "Pharmacie Mliki Mohamed Larbi",
+      "adresse": "GP1- BOUCHAMA",
+      "gouvernorat": "gabes",
+      "tel": "+21678892848",
+      "lat": 33.904757,
+      "lon": 10.06278
+    },
+    {
+      "nom": "Pharmacie Baccar Dhaou",
+      "adresse": "Avenue Habib Bourguiba",
+      "gouvernorat": "gabes",
+      "tel": "+21675227070",
+      "lat": 33.877335,
+      "lon": 10.06382
+    },
+    {
+      "nom": "Pharmacie Louhichi Zina",
+      "adresse": "Av.Habib Bourguiba",
+      "gouvernorat": "gabes",
+      "tel": "+21698660871",
+      "lat": 33.841808,
+      "lon": 10.113689
+    },
+    {
+      "nom": "Pharmacie Hachaichi Molka",
+      "adresse": "Av. Abooul Kacem Chebbi - Cité El Manara",
+      "gouvernorat": "gabes",
+      "tel": "+21675295008",
+      "lat": 33.869317,
+      "lon": 10.109096
+    },
+    {
+      "nom": "Hadj Belgacem Lassaad",
+      "adresse": "Avenue 7 Novembre GANNOUCH",
+      "gouvernorat": "gabes",
+      "tel": "+21675225303",
+      "lat": 33.940226,
+      "lon": 10.065136
+    },
+    {
+      "nom": "Pharmacie Alaya Mohamed",
       "adresse": "Habib bourghuiba",
       "gouvernorat": "gabes",
       "tel": "+21675370748",
@@ -699,7 +1390,7 @@
       "lon": 10.008427
     },
     {
-      "nom": "PHARMACIE MILED ABDELWAHEB",
+      "nom": "Pharmacie Miled Abdelwaheb",
       "adresse": "avenue Habib Bourguiba - Jara",
       "gouvernorat": "gabes",
       "tel": "+21621331800",
@@ -707,87 +1398,7 @@
       "lon": 9.973849
     },
     {
-      "nom": "PHARMACIE TECHINI EP.GHARBI MERIEM",
-      "adresse": "avenue Abou El Kacem Chebbi - Teboulbou",
-      "gouvernorat": "gabes",
-      "tel": "+21697270784",
-      "lat": 33.849615,
-      "lon": 10.111382
-    },
-    {
-      "nom": "PHARMACIE HAJJAJ MOHAMED GHOFRANE",
-      "adresse": "Pharmacie Hajjaj 39, Avenue Mohamed Ali pres de maison de culture beb bhar",
-      "gouvernorat": "gabes",
-      "tel": "+21675271152",
-      "lat": 33.885472,
-      "lon": 10.105362
-    },
-    {
-      "nom": "PHARMACIE BOUCHRIKA ABDELAZIZ",
-      "adresse": "248, Avenue Mohamed Ali",
-      "gouvernorat": "gabes",
-      "tel": "+21675272377",
-      "lat": 33.88032,
-      "lon": 10.095879
-    },
-    {
-      "nom": "PHARMACIE CHENNAOUI ÉP. MAZHOUDI OLFA",
-      "adresse": "rue El kARAMA N°40 - SIDI BOULLBABA",
-      "gouvernorat": "gabes",
-      "tel": "+21675292492",
-      "lat": 33.869727,
-      "lon": 10.088196
-    },
-    {
-      "nom": "PHARMACIE OUSSAMA ZARROUK",
-      "adresse": "AV.Ali jmel",
-      "gouvernorat": "gabes",
-      "tel": "+21675271300",
-      "lat": 33.885437,
-      "lon": 10.091861
-    },
-    {
-      "nom": "PHARMACIE BEN MUFTI GHANEM NAJET",
-      "adresse": "35,rue Mohamed Khadouma",
-      "gouvernorat": "gafsa",
-      "tel": "+21676220373",
-      "lat": 34.417149,
-      "lon": 8.789253
-    },
-    {
-      "nom": "PHARMACIE GHARBIA SARRA",
-      "adresse": "4 Avenue Avicenne",
-      "gouvernorat": "gafsa",
-      "tel": "+21676224126",
-      "lat": 34.419894,
-      "lon": 8.794481
-    },
-    {
-      "nom": "PHARMACIE RAHMOUNI MOUNUR",
-      "adresse": "Rue Palestine cité Ennour 2123",
-      "gouvernorat": "gafsa",
-      "tel": "+21676220739",
-      "lat": 34.430056,
-      "lon": 8.782197
-    },
-    {
-      "nom": "PHARMACIE NCIB SONDESS ep Brahmi",
-      "adresse": "Cité des Jeunes, en face du Centre de Recherche de la CPG",
-      "gouvernorat": "gafsa",
-      "tel": "+21676245636",
-      "lat": 34.313553,
-      "lon": 8.389653
-    },
-    {
-      "nom": "PHARMACIE GOUADER EL HABIB",
-      "adresse": "Avenue Habib Bourguiba",
-      "gouvernorat": "gafsa",
-      "tel": "+21676266336",
-      "lat": 34.289518,
-      "lon": 8.75097
-    },
-    {
-      "nom": "PHARMACIE KHALDI HELLA",
+      "nom": "Pharmacie Khaldi Hella",
       "adresse": "Marché Municipal - route Gabes",
       "gouvernorat": "gafsa",
       "tel": "+21629547908",
@@ -795,15 +1406,47 @@
       "lon": 8.803143
     },
     {
-      "nom": "PHARMACIE DINARI EP BOUONI ZAZIA",
-      "adresse": "27, Avenue Habib Thameur",
+      "nom": "Pharmacie Soussi Khaldi Majda",
+      "adresse": "Rue Avicenne - Doualy",
       "gouvernorat": "gafsa",
-      "tel": "+21676252199",
-      "lat": 34.381984,
-      "lon": 8.152187
+      "tel": "+21676224844",
+      "lat": 34.42053,
+      "lon": 8.797215
     },
     {
-      "nom": "PHARMACIE SAIDI NEJIA",
+      "nom": "Pharmacie Tlili ep. Zouari Haifa",
+      "adresse": "Avenue de la République - Cité Ennour",
+      "gouvernorat": "gafsa",
+      "tel": "+21676224454",
+      "lat": 34.427483,
+      "lon": 8.782949
+    },
+    {
+      "nom": "Pharmacie Lamine Hendiri Lamia",
+      "adresse": "Près du café Al-Masila",
+      "gouvernorat": "gafsa",
+      "tel": "+21676224420",
+      "lat": 34.418387,
+      "lon": 8.789742
+    },
+    {
+      "nom": "Pharmacie Gouader El Habib",
+      "adresse": "Avenue Habib Bourguiba",
+      "gouvernorat": "gafsa",
+      "tel": "+21676266336",
+      "lat": 34.289518,
+      "lon": 8.75097
+    },
+    {
+      "nom": "Pharmacie Guitouni Mohamed Naceur",
+      "adresse": "Av. Habib Bourguiba",
+      "gouvernorat": "gafsa",
+      "tel": "+21676241019",
+      "lat": 34.317865,
+      "lon": 8.401943
+    },
+    {
+      "nom": "Pharmacie Saidi Nejia",
       "adresse": "Cité Moderne",
       "gouvernorat": "gafsa",
       "tel": "+21676260464",
@@ -811,7 +1454,15 @@
       "lon": 8.27196
     },
     {
-      "nom": "PHARMACIE JEBRI HATEM",
+      "nom": "Pharmacie Amaidi Sabri",
+      "adresse": "pharmacie dr Sabri amaidi redeyef gafsa",
+      "gouvernorat": "gafsa",
+      "tel": "+21676252850",
+      "lat": 34.381166,
+      "lon": 8.150174
+    },
+    {
+      "nom": "Pharmacie Jebri Hatem",
       "adresse": "Rue 7 Novembre",
       "gouvernorat": "gafsa",
       "tel": "+21676290489",
@@ -819,31 +1470,7 @@
       "lon": 9.25765
     },
     {
-      "nom": "PHARMACIE JAAFAR SAMI",
-      "adresse": "Route nationale gp7 direction tunis / cité el morjane",
-      "gouvernorat": "jendouba",
-      "tel": "+21626791177",
-      "lat": 36.945326,
-      "lon": 8.792238
-    },
-    {
-      "nom": "PHARMACIE AMIRA DALY BAROUNI",
-      "adresse": "Rue Ali Belhaouane en face école Ibn Khaldoun et banque UBCI",
-      "gouvernorat": "jendouba",
-      "tel": "+21658275280",
-      "lat": 36.499668,
-      "lon": 8.780856
-    },
-    {
-      "nom": "PHARMACIE SRIDI CHERNI HADHAMI",
-      "adresse": "Avenue de l'UMA - GP 17 - Cité Intilaka",
-      "gouvernorat": "jendouba",
-      "tel": null,
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "PHARMACIE MARZOUKI NADIA",
+      "nom": "Pharmacie Marzouki Nadia",
       "adresse": "Habib Bourguiba",
       "gouvernorat": "jendouba",
       "tel": "+21678655376",
@@ -851,119 +1478,63 @@
       "lon": 8.688384
     },
     {
-      "nom": "PHARMACIE YASMINE BEN ABDALLAH EP TURKI",
-      "adresse": "1RUE MONCEF BEY",
+      "nom": "Pharmacie Hasni Abdelfatteh",
+      "adresse": "Salah ben youssef",
       "gouvernorat": "jendouba",
-      "tel": "+21678633900",
-      "lat": 36.609177,
-      "lon": 8.966458
+      "tel": "+21678638538",
+      "lat": 36.608904,
+      "lon": 8.973026
     },
     {
-      "nom": "PHARMACIE HAMDI HAJER",
-      "adresse": "Rue de Palestine",
+      "nom": "Pharmacie Abdelli Farah",
+      "adresse": "Av. de la République",
       "gouvernorat": "jendouba",
-      "tel": "+21678641601",
-      "lat": 36.65411,
-      "lon": 8.696547
+      "tel": "+21678641553",
+      "lat": 36.654696,
+      "lon": 8.695031
     },
     {
-      "nom": "PHARMACIE SGATNI MOHSEN",
-      "adresse": "Route souk ahras",
+      "nom": "Pharmacie Inkichari",
+      "adresse": "Avenue Bourguiba",
       "gouvernorat": "jendouba",
-      "tel": "+21678660910",
-      "lat": 36.451361,
-      "lon": 8.440987
+      "tel": "+21678660080",
+      "lat": 36.448604,
+      "lon": 8.441717
     },
     {
-      "nom": "PHARMACIE BOUDEN RADHOUENE",
-      "adresse": "Cité Hajjem",
-      "gouvernorat": "kairouan",
-      "tel": "+21677300155",
-      "lat": 35.67802,
-      "lon": 10.089851
-    },
-    {
-      "nom": "PHARMACIE CHEMLI EMNA",
-      "adresse": "Avenue monji slim - trik Haffouz",
-      "gouvernorat": "kairouan",
-      "tel": "+21629666941",
-      "lat": 35.670278,
-      "lon": 10.083586
-    },
-    {
-      "nom": "PHARMACIE DRIDI YOUSRA EP LABIDI",
-      "adresse": "Avenue Nations Unies face hôtel Amina",
-      "gouvernorat": "kairouan",
-      "tel": "+21670291966",
-      "lat": 35.693058,
-      "lon": 10.103002
-    },
-    {
-      "nom": "PHARMACIE ATALLAH MOHAMED",
-      "adresse": "Socité \" Pharmacie EL FARAJ\" Centre Commercial N°1",
-      "gouvernorat": "kairouan",
+      "nom": "Pharmacie Sridi Cherni Hadhami",
+      "adresse": "Avenue de l'UMA - GP 17 - Cité Intilaka",
+      "gouvernorat": "jendouba",
       "tel": null,
       "lat": null,
       "lon": null
     },
     {
-      "nom": "PHARMACIE GAIEB HIND",
-      "adresse": "Avenue Beit El Hekma",
-      "gouvernorat": "kairouan",
-      "tel": "+21677228494",
-      "lat": 35.667237,
-      "lon": 10.098687
+      "nom": "Pharmacie Lahmar M'hamed",
+      "adresse": "Rue Sakiet Sidi Youssef",
+      "gouvernorat": "jendouba",
+      "tel": "+21623914913",
+      "lat": 36.497554,
+      "lon": 8.776587
     },
     {
-      "nom": "PHARMACIE GHITH HEND",
-      "adresse": "Rue Ibn El Jazzar",
-      "gouvernorat": "kairouan",
-      "tel": "+21677221494",
-      "lat": 35.684069,
-      "lon": 10.092769
+      "nom": "Pharmacie zitouna Naoufel Chater",
+      "adresse": "27, RDC - Imm. Tabarka Center",
+      "gouvernorat": "jendouba",
+      "tel": null,
+      "lat": 36.955661,
+      "lon": 8.759333
     },
     {
-      "nom": "PHARMACIE M'HADHBI CHAMSEDDINE",
-      "adresse": "Sbikha 3110",
+      "nom": "Pharmacie Ben Maamar Dhifaoui Chahrazed",
+      "adresse": "Rue du 14 Janvier 2011 Bou Hajla",
       "gouvernorat": "kairouan",
-      "tel": "+21677368043",
-      "lat": 35.934935,
-      "lon": 10.018886
+      "tel": "+21677266048",
+      "lat": 35.39432,
+      "lon": 10.048647
     },
     {
-      "nom": "PHARMACIE SOUHAIEL HOUCINE",
-      "adresse": "Cité commerciale oueslatia",
-      "gouvernorat": "kairouan",
-      "tel": "+21677350045",
-      "lat": 35.847031,
-      "lon": 9.587815
-    },
-    {
-      "nom": "PHARMACIE AGREBAOUI FATHIA",
-      "adresse": "Rue de l’environnement",
-      "gouvernorat": "kairouan",
-      "tel": "+21677371500",
-      "lat": 35.396151,
-      "lon": 9.540929
-    },
-    {
-      "nom": "PHARMACIE NABILA AFLI",
-      "adresse": "Avenue 9 Avril El Alaa",
-      "gouvernorat": "kairouan",
-      "tel": "+21629890657",
-      "lat": 35.614745,
-      "lon": 9.563769
-    },
-    {
-      "nom": "PHARMACIE FRIJI KKHALIFA",
-      "adresse": "Av la liberté",
-      "gouvernorat": "kairouan",
-      "tel": "+21677268555",
-      "lat": 35.118624,
-      "lon": 10.034072
-    },
-    {
-      "nom": "PHARMACIE DIOUANI BOUJEMAA",
+      "nom": "Pharmacie Diouani Boujemaa",
       "adresse": "L’environnement 3121",
       "gouvernorat": "kairouan",
       "tel": "+21677240336",
@@ -971,15 +1542,15 @@
       "lon": 9.925631
     },
     {
-      "nom": "PHARMACIE KHARROUBI",
-      "adresse": "Rue 14 Janvier",
+      "nom": "Pharmacie Rouis Fouad",
+      "adresse": "14-janv el ALA kairouen",
       "gouvernorat": "kairouan",
-      "tel": "+21698457539",
-      "lat": 35.398602,
-      "lon": 10.051278
+      "tel": "+21677256181",
+      "lat": 35.616388,
+      "lon": 9.561956
     },
     {
-      "nom": "PHARMACIE MAROUA HAMMEDI",
+      "nom": "Pharmacie Maroua Hammedi",
       "adresse": "09 Rue Nouvel ère",
       "gouvernorat": "kairouan",
       "tel": "+21622555668",
@@ -987,71 +1558,79 @@
       "lon": 9.674462
     },
     {
-      "nom": "PHARMACIE JELJELI MAHER",
-      "adresse": "Avenue habib bourguiba",
-      "gouvernorat": "kasserine",
-      "tel": "+21677481278",
-      "lat": 35.575157,
-      "lon": 8.669568
+      "nom": "Pharmacie Agrebaoui Fathia",
+      "adresse": "Rue de l’environnement",
+      "gouvernorat": "kairouan",
+      "tel": "+21677371500",
+      "lat": 35.396151,
+      "lon": 9.540929
     },
     {
-      "nom": "PHARMACIE GOUBA MOHAMED MEHDI",
-      "adresse": "Avenue Habib Bourguiba",
-      "gouvernorat": "kasserine",
-      "tel": "+21677465342",
-      "lat": 35.229988,
-      "lon": 9.128183
+      "nom": "Pharmacie Aymen Gnaoui",
+      "adresse": "98 avenue abi zamaa al balaoui",
+      "gouvernorat": "kairouan",
+      "tel": "+21677227263",
+      "lat": 35.678276,
+      "lon": 10.092863
     },
     {
-      "nom": "PHARMACIE OUNI FETHI",
-      "adresse": "Avenue 7 Novembre",
-      "gouvernorat": "kasserine",
-      "tel": "+21677488781",
-      "lat": 35.54392,
-      "lon": 9.07668
+      "nom": "Pharmacie Walid Allani",
+      "adresse": "avenue beit el hekma kairouan centre",
+      "gouvernorat": "kairouan",
+      "tel": "+21677227357",
+      "lat": 35.669854,
+      "lon": 10.09964
     },
     {
-      "nom": "PHARMACIE AMAMI MOHMED ELAYECH",
-      "adresse": "Avenue 14 janvier",
-      "gouvernorat": "kasserine",
-      "tel": "+21677445060",
-      "lat": 34.750213,
-      "lon": 8.523019
+      "nom": "Pharmacie Chahloul Amara",
+      "adresse": "AVE DE LA RUSSIE AFH4",
+      "gouvernorat": "kairouan",
+      "tel": "+21625716896",
+      "lat": 35.691352,
+      "lon": 10.089401
     },
     {
-      "nom": "PHARMACIE NEFZAOUI HABIB",
-      "adresse": "Rue 7 Novembre",
-      "gouvernorat": "kasserine",
-      "tel": "+21677420777",
-      "lat": 35.352004,
-      "lon": 8.628286
+      "nom": "Pharmacie Dhib Taoufik",
+      "adresse": "4 av habib bourguiba",
+      "gouvernorat": "kairouan",
+      "tel": "+21677226095",
+      "lat": 35.67474,
+      "lon": 10.101194
     },
     {
-      "nom": "PHARMACIE DHAHRI NASREDDINE",
-      "adresse": "Av hbib bourguiba lahouech",
-      "gouvernorat": "kasserine",
-      "tel": "+21677442108",
-      "lat": 34.942154,
-      "lon": 8.554293
+      "nom": "Pharmacie Yosra Harbi",
+      "adresse": "Avenue mongi slim route haffouz",
+      "gouvernorat": "kairouan",
+      "tel": "+21677305308",
+      "lat": 35.671382,
+      "lon": 10.086404
     },
     {
-      "nom": "Pharmacie ABIR HEMISSI",
-      "adresse": "Immeuble abassi avenue douleb Kasserine",
-      "gouvernorat": "kasserine",
-      "tel": "+21677471291",
-      "lat": 35.172009,
-      "lon": 8.838067
+      "nom": "Pharmacie Naoufel Atallah",
+      "adresse": "Telemcen,3100",
+      "gouvernorat": "kairouan",
+      "tel": "+21677229475",
+      "lat": 35.665352,
+      "lon": 10.102701
     },
     {
-      "nom": "PHARMACIE JAMEL CHATTI",
-      "adresse": "Hedi Chaker",
-      "gouvernorat": "kasserine",
-      "tel": "+21677470158",
-      "lat": 35.167709,
-      "lon": 8.833635
+      "nom": "Pharmacie Echifa",
+      "adresse": "Avenue tayeb mhiri · Kairouan Nord",
+      "gouvernorat": "kairouan",
+      "tel": "+21677305308",
+      "lat": 35.699703,
+      "lon": 10.104109
     },
     {
-      "nom": "PHARMACIE SAADAOUI MAKREM",
+      "nom": "Pharmacie M'hadhbi Chamseddine",
+      "adresse": "Sbikha 3110",
+      "gouvernorat": "kairouan",
+      "tel": "+21677368043",
+      "lat": 35.934935,
+      "lon": 10.018886
+    },
+    {
+      "nom": "Pharmacie Saadaoui Makrem",
       "adresse": "Av. Mongi Slim - Ezzouhour Ouest",
       "gouvernorat": "kasserine",
       "tel": "+21677412511",
@@ -1059,7 +1638,39 @@
       "lon": 8.832144
     },
     {
-      "nom": "PHARMACIE MOUSSA EP.EL FAHEM BESMA",
+      "nom": "Pharmacie Nefzaoui Habib",
+      "adresse": "Rue 7 Novembre",
+      "gouvernorat": "kasserine",
+      "tel": "+21677420777",
+      "lat": 35.352004,
+      "lon": 8.628286
+    },
+    {
+      "nom": "Pharmacie Dhahri Nasreddine",
+      "adresse": "Av hbib bourguiba lahouech",
+      "gouvernorat": "kasserine",
+      "tel": "+21677442108",
+      "lat": 34.942154,
+      "lon": 8.554293
+    },
+    {
+      "nom": "Pharmacie Abir Hemissi",
+      "adresse": "Immeuble abassi avenue douleb Kasserine",
+      "gouvernorat": "kasserine",
+      "tel": "+21677471291",
+      "lat": 35.172009,
+      "lon": 8.838067
+    },
+    {
+      "nom": "Pharmacie Jamel Chatti",
+      "adresse": "Hedi Chaker",
+      "gouvernorat": "kasserine",
+      "tel": "+21677470158",
+      "lat": 35.167709,
+      "lon": 8.833635
+    },
+    {
+      "nom": "Pharmacie Moussa Ep.el Fahem Besma",
       "adresse": "Rte Nationale 13",
       "gouvernorat": "kasserine",
       "tel": "+21699679334",
@@ -1067,15 +1678,55 @@
       "lon": 8.895643
     },
     {
-      "nom": "PHARMACIE ZAATOURI MOUNA",
-      "adresse": "Avenue Habib Bourguiba",
-      "gouvernorat": "kebili",
-      "tel": "+21698716086",
-      "lat": 33.464641,
-      "lon": 9.023541
+      "nom": "Pharmacie Amami Mohmed Elayech",
+      "adresse": "Avenue 14 janvier",
+      "gouvernorat": "kasserine",
+      "tel": "+21677445060",
+      "lat": 34.750213,
+      "lon": 8.523019
     },
     {
-      "nom": "PHARMACIE HELALI Aymen",
+      "nom": "Pharmacie Gouba Mohamed Mehdi",
+      "adresse": "Avenue Habib Bourguiba",
+      "gouvernorat": "kasserine",
+      "tel": "+21677465342",
+      "lat": 35.229988,
+      "lon": 9.128183
+    },
+    {
+      "nom": "Pharmacie Ouni Fethi",
+      "adresse": "Avenue 7 Novembre",
+      "gouvernorat": "kasserine",
+      "tel": "+21677488781",
+      "lat": 35.54392,
+      "lon": 9.07668
+    },
+    {
+      "nom": "Pharmacie Jeljeli Maher",
+      "adresse": "Avenue habib bourguiba",
+      "gouvernorat": "kasserine",
+      "tel": "+21677481278",
+      "lat": 35.575157,
+      "lon": 8.669568
+    },
+    {
+      "nom": "Pharmacie Bel Hadj Ali Firas",
+      "adresse": "31, Av Habib Bourguiba",
+      "gouvernorat": "kebili",
+      "tel": "+21625180645",
+      "lat": 33.459467,
+      "lon": 9.024346
+    },
+    {
+      "nom": "Pharmacie Ben Yahia",
+      "adresse": "Rue de l’Environment",
+      "gouvernorat": "kebili",
+      "tel": "+21675460200",
+      "lat": 33.35537,
+      "lon": 8.674941
+    },
+    {
+      "nom": "Pharmacie Helali Aymen",
       "adresse": "Aenue de la Victoire",
       "gouvernorat": "kebili",
       "tel": null,
@@ -1083,15 +1734,7 @@
       "lon": 8.969477
     },
     {
-      "nom": "PHARMACIE FAROUK SBOUI",
-      "adresse": "En face de la délégation Elfaouar",
-      "gouvernorat": "kebili",
-      "tel": "+21675460003",
-      "lat": 33.357175,
-      "lon": 8.672091
-    },
-    {
-      "nom": "PHARMACIE FETHI CHAIRA",
+      "nom": "Pharmacie Fethi Chaira",
       "adresse": "Rue Habib Bourguiba",
       "gouvernorat": "kebili",
       "tel": "+21675480291",
@@ -1099,39 +1742,7 @@
       "lon": 8.848805
     },
     {
-      "nom": "PHARMACIE MAHJOUBI LASSAAD",
-      "adresse": "46,avenue Habib Bourguiba",
-      "gouvernorat": "le-kef",
-      "tel": "+21678277220",
-      "lat": 35.891353,
-      "lon": 8.552643
-    },
-    {
-      "nom": "PHARMACIE ACHOUR MONCEF",
-      "adresse": "25, avenue de l’union",
-      "gouvernorat": "le-kef",
-      "tel": "+21678296186",
-      "lat": 35.767251,
-      "lon": 8.342472
-    },
-    {
-      "nom": "PHARMACIE AMOR HANNACHI",
-      "adresse": "Avenue de l’environnement",
-      "gouvernorat": "le-kef",
-      "tel": "+21678246600",
-      "lat": 36.30264,
-      "lon": 8.769356
-    },
-    {
-      "nom": "PHARMACIE CHERICHI MOHAMED HECHMI",
-      "adresse": "Place de l'Indépendance",
-      "gouvernorat": "le-kef",
-      "tel": null,
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "PHARMACIE GUIZANI AMMAR",
+      "nom": "Pharmacie Guizani Ammar",
       "adresse": "Habib BOURGUIBA",
       "gouvernorat": "le-kef",
       "tel": "+21678280141",
@@ -1139,71 +1750,63 @@
       "lon": 8.826947
     },
     {
-      "nom": "PHARMACIE AFEF BEN MOUSSA",
-      "adresse": "23 Avenue Habib Bourguiba",
+      "nom": "Pharmacie Achour Moncef",
+      "adresse": "25, avenue de l’union",
       "gouvernorat": "le-kef",
-      "tel": "+21678201014",
-      "lat": 36.180121,
-      "lon": 8.711489
+      "tel": "+21678296186",
+      "lat": 35.767251,
+      "lon": 8.342472
     },
     {
-      "nom": "PHARMACIE LAROUSSI ZAGHDOUDI OLFA",
-      "adresse": "Route de Tunis GP5 - Barnoussa",
+      "nom": "Pharmacie Asma Jaouadi",
+      "adresse": "3, Avenue Mongi Slim",
       "gouvernorat": "le-kef",
-      "tel": "+21678229100",
-      "lat": 36.156739,
-      "lon": 8.699366
+      "tel": "+21678228092",
+      "lat": 36.178271,
+      "lon": 8.707521
     },
     {
-      "nom": "PHARMACIE CHOUBANI EP.KEDIDI HABIBA",
-      "adresse": "Avenue de la République",
+      "nom": "Pharmacie Batskikh Ep.chaari Svetlana",
+      "adresse": "Cité Jardin - Barnoussa",
+      "gouvernorat": "le-kef",
+      "tel": "+21678224691",
+      "lat": 36.15962,
+      "lon": 8.696967
+    },
+    {
+      "nom": "Pharmacie Amor Hannachi",
+      "adresse": "Avenue de l’environnement",
+      "gouvernorat": "le-kef",
+      "tel": "+21678246600",
+      "lat": 36.30264,
+      "lon": 8.769356
+    },
+    {
+      "nom": "Pharmacie Hosni Abdelwaheb",
+      "adresse": "22,Rue Hédi Chaker",
+      "gouvernorat": "le-kef",
+      "tel": "+21678282335",
+      "lat": 36.075784,
+      "lon": 9.02574
+    },
+    {
+      "nom": "Pharmacie Mahdi Mlik",
+      "adresse": "Avenue Habib Bourguiba",
       "gouvernorat": "mahdia",
-      "tel": "+21654518892",
-      "lat": 35.49777,
-      "lon": 11.041886
+      "tel": "+21673643006",
+      "lat": 35.237122,
+      "lon": 11.116752
     },
     {
-      "nom": "PHARMACIE SALIHA BANNOUR",
-      "adresse": "Avenue 2 mars",
+      "nom": "Pharmacie Daynouni Mohamed Nidhal",
+      "adresse": "Angle rue Fathel Ben Achour, rue Hadi Chaker",
       "gouvernorat": "mahdia",
-      "tel": "+21654994663",
-      "lat": 35.513358,
-      "lon": 11.043258
+      "tel": "+21654133838",
+      "lat": 35.292445,
+      "lon": 10.705717
     },
     {
-      "nom": "PHARMACIE SOLTANA MONCER",
-      "adresse": "Avenue Hedi Chaker 5170 la chebba",
-      "gouvernorat": "mahdia",
-      "tel": "+21673643650",
-      "lat": 35.234924,
-      "lon": 11.11362
-    },
-    {
-      "nom": "PHARMACIE SIRINE BAYOUDH (PHARMACIE SOCRATE)",
-      "adresse": "Av. Hédi Chaker",
-      "gouvernorat": "mahdia",
-      "tel": "+21694020096",
-      "lat": 35.292932,
-      "lon": 10.702405
-    },
-    {
-      "nom": "PHARMACIE SAKKA KAOUTHAR",
-      "adresse": "234, avenue Habib Bourguiba",
-      "gouvernorat": "mahdia",
-      "tel": "+21694055101",
-      "lat": 35.464613,
-      "lon": 11.038748
-    },
-    {
-      "nom": "PHARMACIE CHAMARI HAMADI",
-      "adresse": "7,avenue Habib Bourguiba",
-      "gouvernorat": "mahdia",
-      "tel": "+21673659110",
-      "lat": 35.37296,
-      "lon": 10.937402
-    },
-    {
-      "nom": "PHARMACIE REKIK EP.ABDELKEFI SOUAD",
+      "nom": "Pharmacie Rekik Ep.abdelkefi Souad",
       "adresse": "85, Av. Habib Bourguiba",
       "gouvernorat": "mahdia",
       "tel": "+21673610864",
@@ -1211,335 +1814,287 @@
       "lon": 10.545425
     },
     {
-      "nom": "PHARMACIE AZAIEZ HASSEN",
+      "nom": "Pharmacie Sioud Slaheddine",
+      "adresse": "10, rue Mongi Slim - route Sfax",
+      "gouvernorat": "mahdia",
+      "tel": "+21673665369",
+      "lat": 35.415004,
+      "lon": 11.000951
+    },
+    {
+      "nom": "Pharmacie Mehdi Hechmi Walid",
+      "adresse": "Avenue Ali Belhouane Ezzahra",
+      "gouvernorat": "mahdia",
+      "tel": "+21673673446",
+      "lat": 35.500834,
+      "lon": 11.04869
+    },
+    {
+      "nom": "Pharmacie Sakka Mohamed et Sami",
+      "adresse": "62 Av Habib Bourguiba",
+      "gouvernorat": "mahdia",
+      "tel": "+21673681931",
+      "lat": 35.504867,
+      "lon": 11.064048
+    },
+    {
+      "nom": "Pharmacie Aloulou Mohamed",
+      "adresse": "117,avenue Habib Bourguiba",
+      "gouvernorat": "mahdia",
+      "tel": "+21673640090",
+      "lat": 35.467082,
+      "lon": 11.042298
+    },
+    {
+      "nom": "Pharmacie Chaouki Mbarek",
+      "adresse": "Place de l’independqnce",
+      "gouvernorat": "mahdia",
+      "tel": "+21673658703",
+      "lat": 35.375366,
+      "lon": 10.937962
+    },
+    {
+      "nom": "Pharmacie Ben Ghachem Monia - Assistante Berjeb Chidem",
+      "adresse": "65,avenue Habib Bourguiba",
+      "gouvernorat": "manouba",
+      "tel": null,
+      "lat": 36.714566,
+      "lon": 9.885773
+    },
+    {
+      "nom": "Pharmacie Trabelsi Mohamed Mahdi",
+      "adresse": "8, avenue Habib Bourguiba",
+      "gouvernorat": "manouba",
+      "tel": "+21692015997",
+      "lat": 36.850172,
+      "lon": 9.935703
+    },
+    {
+      "nom": "Pharmacie Limam Ep.ben Othmane Lamia",
       "adresse": "Avenue Habib Bourguiba",
       "gouvernorat": "manouba",
-      "tel": "+21671539110",
-      "lat": 36.854004,
-      "lon": 9.936054
+      "tel": "+21671539038",
+      "lat": 36.836441,
+      "lon": 9.941065
     },
     {
-      "nom": "PHARMACIE BAHRI SEIF ALLAH",
-      "adresse": "85 avenue de la révolution el battan",
+      "nom": "Pharmacie Mezghani ép. El Haddad Zeineb",
+      "adresse": "Préciser l’adresse · PHARMACIE MEZGHANI ÉP. EL HADDAD ZEINEB",
       "gouvernorat": "manouba",
-      "tel": "+21629641644",
-      "lat": 36.803535,
-      "lon": 9.846701
+      "tel": "+21671622298",
+      "lat": 36.827618,
+      "lon": 10.089619
     },
     {
-      "nom": "PHARMACIE EL KAMEL GHARIANI FRIDA",
-      "adresse": "Avenue de l'Indépendance",
+      "nom": "Pharmacie Nizar Boujelben",
+      "adresse": "152 AVENUE DES MARTYRS- HOPITAL ETTADHAMEN",
       "gouvernorat": "manouba",
-      "tel": "+21671613537",
-      "lat": 36.803046,
-      "lon": 10.115963
+      "tel": "+21698756870",
+      "lat": 36.832294,
+      "lon": 10.095717
     },
     {
-      "nom": "PHARMACIE OUSSAMA SANEKLI",
-      "adresse": "Rue qods cite amel denden",
+      "nom": "Pharmacie Ghammour Sabrine",
+      "adresse": "Rue avenue de 14 janvier. Battan. Manouba",
       "gouvernorat": "manouba",
-      "tel": "+21670523093",
-      "lat": 36.810948,
-      "lon": 10.110948
+      "tel": "+21671640339",
+      "lat": 36.806336,
+      "lon": 9.847232
     },
     {
-      "nom": "PHARMACIE AMANI YAHMADI",
-      "adresse": "Km6 route de mateur",
+      "nom": "Pharmacie Kahia Manouba",
+      "adresse": "6 AVENUE HABIB BOURGUIBA LA MANOUBA",
       "gouvernorat": "manouba",
-      "tel": "+21671622540",
-      "lat": 36.817517,
-      "lon": 10.09399
-    },
-    {
-      "nom": "PHARMACIE JOMAA SOUMAYA",
-      "adresse": "63, avenue Habib Bourguiba",
-      "gouvernorat": "manouba",
-      "tel": "+21670615049",
-      "lat": 36.81051,
-      "lon": 10.094594
-    },
-    {
-      "nom": "PHARMACIE Anissa BENMIM BESBES",
-      "adresse": "Route Chouigui",
-      "gouvernorat": "manouba",
-      "tel": "+21671632220",
-      "lat": 36.832603,
-      "lon": 9.837828
-    },
-    {
-      "nom": "PHARMACIE TAHAR ZEMZEMI",
-      "adresse": "Avenue de la république",
-      "gouvernorat": "manouba",
-      "tel": "+21654110569",
-      "lat": 36.712531,
-      "lon": 9.88312
-    },
-    {
-      "nom": "PHARMACIE BEN HAMIDEN AYED",
-      "adresse": "Rte El Battan - Cité Ennajet",
-      "gouvernorat": "manouba",
-      "tel": "+21671539811",
-      "lat": 36.832638,
-      "lon": 9.939621
-    },
-    {
-      "nom": "PHARMACIE MAIZ NAJET",
-      "adresse": "Route de l'hopital",
-      "gouvernorat": "medenine",
-      "tel": "+21675717300",
-      "lat": 33.134107,
-      "lon": 11.219197
-    },
-    {
-      "nom": "PHARMACIE SLIM ANIS",
-      "adresse": "Place de l'indépendance Ben Gardane",
-      "gouvernorat": "medenine",
-      "tel": "+21698725083",
-      "lat": 33.138784,
-      "lon": 11.217509
-    },
-    {
-      "nom": "PHARMACIE MILI TAHAR",
-      "adresse": "Avenue Habib Bourguiba MEDENINE",
-      "gouvernorat": "medenine",
-      "tel": "+21675641812",
-      "lat": 33.345392,
-      "lon": 10.489444
-    },
-    {
-      "nom": "PHARMACIE BEN HAJ YAHIA RIDHA",
-      "adresse": "08, Avenue Habib Bourguiba",
-      "gouvernorat": "medenine",
-      "tel": "+21675640800",
-      "lat": 33.34801,
-      "lon": 10.487616
-    },
-    {
-      "nom": "PHARMACIE MANITA ALI",
-      "adresse": "Avenue 2 Mai Route Tataouine",
-      "gouvernorat": "medenine",
-      "tel": "+21629071324",
-      "lat": 33.922385,
-      "lon": 8.13342
-    },
-    {
-      "nom": "PHARMACIE SATOURI MONGI",
-      "adresse": "71, Avenue Salah Ben Youssef - 4116 MIDOUN",
-      "gouvernorat": "medenine",
-      "tel": "+21675730120",
-      "lat": 33.809061,
-      "lon": 10.98986
-    },
-    {
-      "nom": "PHARMACIE SLIM",
-      "adresse": "Avenue de la liberté 4116",
-      "gouvernorat": "medenine",
-      "tel": "+21675732222",
-      "lat": 33.814652,
-      "lon": 10.984073
-    },
-    {
-      "nom": "PHARMACIE KODS ZOUAOUI EP JAMAA",
-      "adresse": "Avenue Farhat Hached - en face de l'hôpital",
-      "gouvernorat": "medenine",
-      "tel": "+21624683886",
-      "lat": 33.813131,
-      "lon": 10.99051
-    },
-    {
-      "nom": "PHARMACIE ROJBI HANAN",
-      "adresse": "RADIE",
-      "gouvernorat": "medenine",
       "tel": null,
+      "lat": 36.809126,
+      "lon": 10.092069
+    },
+    {
+      "nom": "Pharmacie Trabelsi Nourhene",
+      "adresse": "02, Rue Ksar Said-Cité El Amel Den Den",
+      "gouvernorat": "manouba",
+      "tel": "+21671607822",
+      "lat": 36.81253,
+      "lon": 10.106165
+    },
+    {
+      "nom": "Pharmacie Ibn Abi Dhiaf",
+      "adresse": "Residence badr La Manouba rue Ibn abi dhiaf",
+      "gouvernorat": "manouba",
+      "tel": "+21627632763",
+      "lat": 36.809307,
+      "lon": 10.102871
+    },
+    {
+      "nom": "Pharmacie Zakhama Wided",
+      "adresse": "Résidence Ibn Khaldoun",
+      "gouvernorat": "manouba",
+      "tel": "+21670615130",
+      "lat": 36.802477,
+      "lon": 10.112011
+    },
+    {
+      "nom": "Pharmacie Amri Mohamed Nejib",
+      "adresse": "11 Av H BOURGUIBA",
+      "gouvernorat": "manouba",
+      "tel": "+21671551500",
+      "lat": 36.759066,
+      "lon": 10.019017
+    },
+    {
+      "nom": "Pharmacie Jihene Sassi",
+      "adresse": "rue de l independance",
+      "gouvernorat": "manouba",
+      "tel": "+21631544054",
+      "lat": 36.843551,
+      "lon": 10.04105
+    },
+    {
+      "nom": "Pharmacie Chaabane ep Joulali Hayet",
+      "adresse": "Avenue Habib Bourguiba TEBOURBA",
+      "gouvernorat": "manouba",
+      "tel": "+21671820156",
+      "lat": 36.829733,
+      "lon": 9.841258
+    },
+    {
+      "nom": "Pharmacie Souai Majed",
+      "adresse": "ROUTE MEDENINE KM 0,5 BEN GUERDANE",
+      "gouvernorat": "medenine",
+      "tel": "+21675710249",
+      "lat": 33.139073,
+      "lon": 11.211562
+    },
+    {
+      "nom": "Pharmacie Majed Neji",
+      "adresse": "ROUTE DE ZARSIS EN FACE CLINIQUE ALRIAYA",
+      "gouvernorat": "medenine",
+      "tel": "+21675711414",
+      "lat": 33.169182,
+      "lon": 11.212106
+    },
+    {
+      "nom": "Pharmacie Milouchi Hamroun Intissar",
+      "adresse": "rue de la Mecque",
+      "gouvernorat": "medenine",
+      "tel": "+21675637995",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "PHARMACIE BOUSSORRA OMAR",
-      "adresse": "Face station louage Sidi makhlouf",
+      "nom": "Pharmacie Jrad Majid",
+      "adresse": "Avenue El Kadi",
       "gouvernorat": "medenine",
-      "tel": "+21675639590",
-      "lat": 33.50539,
-      "lon": 10.479608
+      "tel": "+21675650415",
+      "lat": 33.872752,
+      "lon": 10.859624
     },
     {
-      "nom": "PHARMACIE CHERIGUI GHASSEN",
-      "adresse": "Avenue Habib Bourguiba",
+      "nom": "Pharmacie Ben Ghorbal Abdelkarim",
+      "adresse": "135, avenue Habib Bourguiba",
       "gouvernorat": "medenine",
-      "tel": "+21622830380",
-      "lat": 33.251424,
-      "lon": 10.198433
+      "tel": "+21675650059",
+      "lat": 33.874876,
+      "lon": 10.85729
     },
     {
-      "nom": "PHARMACIE IBN SINA",
-      "adresse": "Avenue Med Elkhamess",
+      "nom": "Pharmacie Chafia Rim Guerfala",
+      "adresse": "Avenue Salah Ben Youssef",
       "gouvernorat": "medenine",
-      "tel": "+21675684655",
-      "lat": 33.510296,
-      "lon": 11.106839
+      "tel": "+21675654350",
+      "lat": 33.869432,
+      "lon": 10.853531
     },
     {
-      "nom": "PHARMACIE JERTILA MOHAMED MONCEF",
-      "adresse": "19, Avenue 20 Mars - zarzis",
+      "nom": "Pharmacie Rojbi Ep.ben Younes Saloua",
+      "adresse": "Complexe médical Ibn Zohr - Sidi Zaied",
       "gouvernorat": "medenine",
-      "tel": "+21675684751",
-      "lat": 33.501487,
-      "lon": 11.106372
+      "tel": "+21675621956",
+      "lat": 33.876944,
+      "lon": 10.874804
     },
     {
-      "nom": "PHARMACIE BORGI MONGI",
-      "adresse": "Rue du 2 Mars 1934",
+      "nom": "Pharmacie Labassi Sami",
+      "adresse": "Avenue de la Liberté",
       "gouvernorat": "medenine",
-      "tel": "+21675650673",
-      "lat": 33.877428,
-      "lon": 10.860604
+      "tel": "+21675730971",
+      "lat": 33.812082,
+      "lon": 10.987126
     },
     {
-      "nom": "PHARMACIE AROUA AHLEM",
-      "adresse": "Av. Habib Bourguiba",
+      "nom": "Pharmacie Ben Amara Jamel",
+      "adresse": "Rte de Midoun",
       "gouvernorat": "medenine",
-      "tel": "+21675654233",
-      "lat": 33.869241,
-      "lon": 10.862409
+      "tel": "+21675651445",
+      "lat": 33.802002,
+      "lon": 10.88453
     },
     {
-      "nom": "PHARMACIE BOUMESSOUER ZEKRI",
-      "adresse": "74 Av mohamed badra",
+      "nom": "Pharmacie Ayoub Ghrab",
+      "adresse": "Rond-point rendez-vous zone touristique midoun",
       "gouvernorat": "medenine",
-      "tel": "+21675650249",
-      "lat": 33.874061,
-      "lon": 10.853591
+      "tel": "+21675740178",
+      "lat": 33.839054,
+      "lon": 10.992379
     },
     {
-      "nom": "PHARMACIE KHENISSI AOUEB RACHED",
-      "adresse": "Complexe Médical Marina bloc A Route Sidi-Salem",
+      "nom": "Pharmacie Insaf Bouziri",
+      "adresse": "Djerba mall près lycée Midoun Av. HABIB BOURGUIBA",
       "gouvernorat": "medenine",
-      "tel": "+21675650021",
-      "lat": 33.887217,
-      "lon": 10.850379
+      "tel": "+21675731520",
+      "lat": 33.805436,
+      "lon": 10.991625
     },
     {
-      "nom": "PHARMACIE BEN AMOR FARHAT",
-      "adresse": "Avenue Habib Bourguiba",
-      "gouvernorat": "monastir",
-      "tel": "+21673577186",
-      "lat": 35.573079,
-      "lon": 10.731337
+      "nom": "Pharmacie Jilani Mounir",
+      "adresse": "Av. Habib Bourguiba-Rte de Gabes",
+      "gouvernorat": "medenine",
+      "tel": "+21675632148",
+      "lat": 33.345083,
+      "lon": 10.489722
     },
     {
-      "nom": "PHARMACIE MOUSSA RAFIK",
-      "adresse": "Avenue de la République . 5025 BENNANE",
-      "gouvernorat": "monastir",
-      "tel": "+21673469381",
-      "lat": 35.676335,
-      "lon": 10.836132
+      "nom": "Pharmacie Katar ép. El Ouederni Aida",
+      "adresse": "Avenue du 2 Mai",
+      "gouvernorat": "medenine",
+      "tel": "+21675640468",
+      "lat": 33.333964,
+      "lon": 10.485399
     },
     {
-      "nom": "PHARMACIE MALEK NAILI",
-      "adresse": "Rue Farhat Hached",
-      "gouvernorat": "monastir",
-      "tel": "+21636373750",
-      "lat": 35.713249,
-      "lon": 10.681442
+      "nom": "Pharmacie Ben Yamna Moufida",
+      "adresse": "Av.7 Novembre - Rte de Jerba",
+      "gouvernorat": "medenine",
+      "tel": "+21675647111",
+      "lat": 33.348526,
+      "lon": 10.493953
     },
     {
-      "nom": "PHARMACIE BETTAIEB EP.AOUAM MESSAOUDA",
-      "adresse": "Av. Haj Ali Soua",
-      "gouvernorat": "monastir",
-      "tel": null,
-      "lat": 35.649944,
-      "lon": 10.88984
+      "nom": "Pharmacie Dakhli Adel",
+      "adresse": "Face Direction Agricole",
+      "gouvernorat": "medenine",
+      "tel": "+21675639034",
+      "lat": 33.507064,
+      "lon": 10.479347
     },
     {
-      "nom": "PHARMACIE HABIB MALEK",
-      "adresse": "Avenue H. Bourguiba",
-      "gouvernorat": "monastir",
-      "tel": "+21673445113",
-      "lat": 35.688741,
-      "lon": 10.841456
+      "nom": "Pharmacie Kamoun Noureddine",
+      "adresse": "Souihel",
+      "gouvernorat": "medenine",
+      "tel": "+21675706272",
+      "lat": 33.536575,
+      "lon": 11.108048
     },
     {
-      "nom": "PHARMACIE EL HALOUANI BOURAOUI",
-      "adresse": "1,Rue Ibn El Jazzar",
-      "gouvernorat": "monastir",
-      "tel": "+21673486335",
-      "lat": 35.620754,
-      "lon": 10.756678
-    },
-    {
-      "nom": "PHARMACIE HELLARA ILHEM",
-      "adresse": "56 avenue Carthage Khniss",
-      "gouvernorat": "monastir",
-      "tel": "+21699534344",
-      "lat": 35.713077,
-      "lon": 10.813478
-    },
-    {
-      "nom": "PHARMACIE BEN DOUISSA FAOUZIA",
-      "adresse": "Cité Commerciale 2 -Av.Habib Bourguiba",
-      "gouvernorat": "monastir",
-      "tel": "+21673412510",
-      "lat": 35.670191,
-      "lon": 10.77645
-    },
-    {
-      "nom": "PHARMACIE HOUSSEM BESBES",
-      "adresse": "Avenue Habib Bourguiba",
-      "gouvernorat": "monastir",
-      "tel": "+21673475100",
-      "lat": 35.631203,
-      "lon": 10.898729
-    },
-    {
-      "nom": "PHARMACIE SKHIRI HABIB",
-      "adresse": "Avenue Habib Bourguiba",
-      "gouvernorat": "monastir",
-      "tel": "+21673526454",
-      "lat": 35.751452,
-      "lon": 10.711238
-    },
-    {
-      "nom": "PHARMACIE MESTIR ABDELHAMID",
+      "nom": "Pharmacie Krichen Sarra",
       "adresse": "Avenue Habib bourguiba",
-      "gouvernorat": "monastir",
-      "tel": "+21673688722",
-      "lat": 35.635515,
-      "lon": 10.971421
+      "gouvernorat": "medenine",
+      "tel": "+21675694776",
+      "lat": 33.501228,
+      "lon": 11.109446
     },
     {
-      "nom": "PHARMACIE CHEDIA CHARNINE MOUSSA",
-      "adresse": "Avenue Habib Bourguiba",
-      "gouvernorat": "monastir",
-      "tel": "+21673461310",
-      "lat": 35.772316,
-      "lon": 10.830323
-    },
-    {
-      "nom": "PHARMACIE INSAF SKHIRI",
-      "adresse": "salem bchir",
-      "gouvernorat": "monastir",
-      "tel": "+21673464555",
-      "lat": 35.771277,
-      "lon": 10.825991
-    },
-    {
-      "nom": "PHARMACIE TEKARI ÉP. BEN SALAH MOUFIDA",
-      "adresse": "Av. 7 Novembre - Rte El Hazem",
-      "gouvernorat": "monastir",
-      "tel": "+21673476498",
-      "lat": 35.772467,
-      "lon": 10.81653
-    },
-    {
-      "nom": "PHARMACIE ZEINEB BELAID",
-      "adresse": "12 avenue du combattant suprême route de kairouan",
-      "gouvernorat": "monastir",
-      "tel": "+21673462623",
-      "lat": 35.770131,
-      "lon": 10.821576
-    },
-    {
-      "nom": "PHARMACIE JAWIDA FEKIH AHMED",
+      "nom": "Pharmacie Jawida Fekih Ahmed",
       "adresse": "Rue Maroc",
       "gouvernorat": "monastir",
       "tel": "+21673458750",
@@ -1547,151 +2102,199 @@
       "lon": 10.989608
     },
     {
-      "nom": "PHARMACIE LEMJID MAKREM",
-      "adresse": "avenue habib bourguiba le combattant daoued el arbi",
-      "gouvernorat": "nabeul",
-      "tel": "+21672269795",
-      "lat": 37.047897,
-      "lon": 11.012319
+      "nom": "Pharmacie Mabrouk",
+      "adresse": "Avenue habib bourguiba menzel ennour 5022",
+      "gouvernorat": "monastir",
+      "tel": "+21673412275",
+      "lat": 35.668552,
+      "lon": 10.777774
     },
     {
-      "nom": "PHARMACIE OUESLATI AMINA",
-      "adresse": "Av de l environnement",
-      "gouvernorat": "nabeul",
-      "tel": "+21672217167",
-      "lat": 36.728331,
-      "lon": 10.857688
+      "nom": "Pharmacie Belaid Bouthaina",
+      "adresse": "75 avenue Ibn El Jazzar",
+      "gouvernorat": "monastir",
+      "tel": "+21624252456",
+      "lat": 35.615844,
+      "lon": 10.754728
     },
     {
-      "nom": "PHARMACIE BEN YOUSSEF AHMED AMINE",
-      "adresse": "72, avenue de la République",
-      "gouvernorat": "nabeul",
-      "tel": "+21672292556",
-      "lat": 36.683004,
-      "lon": 10.588889
+      "nom": "Pharmacie Fantar Souad",
+      "adresse": "170,Avenue Habib Bourguiba",
+      "gouvernorat": "monastir",
+      "tel": "+21673476040",
+      "lat": 35.648433,
+      "lon": 10.884563
     },
     {
-      "nom": "PHARMACIE MEHREZ IHEB",
-      "adresse": "Route de la plage",
-      "gouvernorat": "nabeul",
-      "tel": "+21672351800",
-      "lat": 36.454337,
-      "lon": 10.748802
+      "nom": "Pharmacie Salhi Aymen",
+      "adresse": "Cité commerciale ksibet mediouni",
+      "gouvernorat": "monastir",
+      "tel": "+21673469471",
+      "lat": 35.68679,
+      "lon": 10.843391
     },
     {
-      "nom": "PHARMACIE LAHMAR RIMANE",
-      "adresse": "AV HBIB THAMEUR",
-      "gouvernorat": "nabeul",
-      "tel": "+21672363672",
-      "lat": 36.46893,
-      "lon": 10.745919
+      "nom": "Pharmacie Sonia Trabelsi Bchir",
+      "adresse": "Avenue de l'environnement 5025 Bennane",
+      "gouvernorat": "monastir",
+      "tel": "+21673558555",
+      "lat": 35.678147,
+      "lon": 10.837568
     },
     {
-      "nom": "PHARMACIE BEN HADID MOHAMED",
-      "adresse": "10, avenue Ibn Khaldoun",
-      "gouvernorat": "nabeul",
-      "tel": "+21672296310",
-      "lat": 36.847496,
-      "lon": 11.089081
+      "nom": "Pharmacie Hizem Ep.zili Zohra",
+      "adresse": "64,Av. de la République",
+      "gouvernorat": "monastir",
+      "tel": "+21673461624",
+      "lat": 35.633044,
+      "lon": 10.897638
     },
     {
-      "nom": "PHARMACIE KORBI EP MRAYEDH HAYET",
-      "adresse": "73, avenue du 1er juin",
-      "gouvernorat": "nabeul",
-      "tel": "+21672307733",
-      "lat": 36.84699,
-      "lon": 11.099002
+      "nom": "Pharmacie Skhiri Salim",
+      "adresse": "Avenue de l'environnement",
+      "gouvernorat": "monastir",
+      "tel": "+21699907588",
+      "lat": 35.765381,
+      "lon": 10.810738
     },
     {
-      "nom": "PHARMACIE BEN ABDA HASNA",
-      "adresse": "Angle avenue Ali Belhouane et rue Khemais Hajri",
-      "gouvernorat": "nabeul",
-      "tel": null,
-      "lat": 36.453936,
-      "lon": 10.742395
+      "nom": "Pharmacie Gam ép. Ben Nasr Sana",
+      "adresse": "Avenue ibnou sina place 3 août près clinique debbabi.",
+      "gouvernorat": "monastir",
+      "tel": "+21673467902",
+      "lat": 35.769667,
+      "lon": 10.838381
     },
     {
-      "nom": "PHARMACIE FEKIH MOUNIR",
-      "adresse": "23 Av Mongi Bali.",
-      "gouvernorat": "nabeul",
-      "tel": "+21672231417",
-      "lat": 36.458789,
-      "lon": 10.736641
+      "nom": "Pharmacie Slama",
+      "adresse": "pharmacie slama avenue hbib bourguiba kheniss",
+      "gouvernorat": "monastir",
+      "tel": "+21673535803",
+      "lat": 35.713768,
+      "lon": 10.817398
     },
     {
-      "nom": "PHARMACIE KHALIL FRIGUI",
-      "adresse": "33 rue gafsa station des bus lahwech",
-      "gouvernorat": "nabeul",
-      "tel": "+21672232331",
-      "lat": 36.451787,
-      "lon": 10.729252
+      "nom": "Pharmacie Jaafoura née Zaafrani Lamia",
+      "adresse": "cité R6 AV Moufida Bourguiba",
+      "gouvernorat": "monastir",
+      "tel": "+21673467877",
+      "lat": 35.768114,
+      "lon": 10.829111
     },
     {
-      "nom": "PHARMACIE MOUNA MILED BOUGHZALA",
-      "adresse": "72 Av HABIB BOURGUIBA",
-      "gouvernorat": "nabeul",
-      "tel": "+21672272817",
-      "lat": 36.452747,
-      "lon": 10.734854
+      "nom": "Pharmacie Fatma Ferchiou ep Debbabi",
+      "adresse": "Avenue du combattant suprême",
+      "gouvernorat": "monastir",
+      "tel": "+21673461640",
+      "lat": 35.771944,
+      "lon": 10.825809
     },
     {
-      "nom": "PHARMACIE SANDRA CHELLI",
-      "adresse": "Avenue Hedi Nouira - Oued Souhil Immeuble Fadhila (à côté de Topnet)",
-      "gouvernorat": "nabeul",
-      "tel": "+21655508546",
-      "lat": 36.445718,
-      "lon": 10.716789
+      "nom": "Pharmacie Malek Naili",
+      "adresse": "Rue Farhat Hached",
+      "gouvernorat": "monastir",
+      "tel": "+21636373750",
+      "lat": 35.713249,
+      "lon": 10.681442
     },
     {
-      "nom": "PHARMACIE SLIM JARRAYA",
-      "adresse": "Bd de l'environnement",
+      "nom": "Pharmacie Soua Wafa",
+      "adresse": "ALI BELHOUANE",
+      "gouvernorat": "monastir",
+      "tel": "+21673525519",
+      "lat": 35.749667,
+      "lon": 10.712719
+    },
+    {
+      "nom": "Pharmacie Mestir Abdelhamid",
+      "adresse": "Avenue Habib bourguiba",
+      "gouvernorat": "monastir",
+      "tel": "+21673688722",
+      "lat": 35.635515,
+      "lon": 10.971421
+    },
+    {
+      "nom": "Pharmacie Meddeb Chirine",
+      "adresse": "Cité commercial 5040",
+      "gouvernorat": "monastir",
+      "tel": "+21673498519",
+      "lat": 35.573513,
+      "lon": 10.733069
+    },
+    {
+      "nom": "Pharmacie Belaiba Imed",
+      "adresse": "Av. de la Révolution du 14 Janvier",
       "gouvernorat": "nabeul",
-      "tel": null,
+      "tel": "+21672205030",
+      "lat": 36.526239,
+      "lon": 10.555322
+    },
+    {
+      "nom": "Pharmacie Ben Ali Ali",
+      "adresse": "113, Rue Ali Chouk",
+      "gouvernorat": "nabeul",
+      "tel": "+21623345557",
+      "lat": 36.64927,
+      "lon": 10.593381
+    },
+    {
+      "nom": "Pharmacie Alouini Monia",
+      "adresse": "71 avenue de la république beni khiar",
+      "gouvernorat": "nabeul",
+      "tel": "+21672238178",
+      "lat": 36.472314,
+      "lon": 10.784062
+    },
+    {
+      "nom": "Pharmacie Achraf Mlika",
+      "adresse": "Avenue habib bourguiba",
+      "gouvernorat": "nabeul",
+      "tel": "+21672361484",
+      "lat": 36.464178,
+      "lon": 10.747605
+    },
+    {
+      "nom": "Pharmacie Guiga Ep.khelifa Fatma",
+      "adresse": "Rue Essalem · Nabeul",
+      "gouvernorat": "nabeul",
+      "tel": "+21672365900",
+      "lat": 36.457881,
+      "lon": 10.742801
+    },
+    {
+      "nom": "Pharmacie Ben Fadhel Slim",
+      "adresse": "Avenue Ali Belhouane",
+      "gouvernorat": "nabeul",
+      "tel": "+21672269391",
+      "lat": 37.049883,
+      "lon": 11.011879
+    },
+    {
+      "nom": "Pharmacie Snoussi Hezbri Kaouthar",
+      "adresse": "Avenue 7 Novembre",
+      "gouvernorat": "nabeul",
+      "tel": "+21672297999",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "PHARMACIE KAROUIA ÉP. HMIDA DONIA",
-      "adresse": "Avenue Habib Bourguiba",
+      "nom": "Pharmacie Abida Yousri",
+      "adresse": "200, rue Tahar Sfar",
       "gouvernorat": "nabeul",
-      "tel": "+21672238896",
-      "lat": 36.46495,
-      "lon": 10.77488
+      "tel": "+21672394060",
+      "lat": 36.599146,
+      "lon": 10.49429
     },
     {
-      "nom": "PHARMACIE BEL KAHLA KHEMAIES",
-      "adresse": "Rue Ali Belhouane",
+      "nom": "Pharmacie Bouothmani",
+      "adresse": "Beji kaied Essebsi",
       "gouvernorat": "nabeul",
-      "tel": "+21672213046",
-      "lat": 36.598112,
-      "lon": 10.500386
+      "tel": "+21672255400",
+      "lat": 36.595085,
+      "lon": 10.50116
     },
     {
-      "nom": "PHARMACIE MEHRI NABIL",
-      "adresse": "101, avenue Habib Bourguiba",
-      "gouvernorat": "nabeul",
-      "tel": "+21672213283",
-      "lat": 36.604187,
-      "lon": 10.494998
-    },
-    {
-      "nom": "PHARMACIE YOSRI GUIRAS",
-      "adresse": "Av Des Nations Unies en face du centre culturel Dar Sébastien",
-      "gouvernorat": "nabeul",
-      "tel": "+21672262662",
-      "lat": 36.405508,
-      "lon": 10.58919
-    },
-    {
-      "nom": "PHARMACIE BEN ZAHRA RIMEH",
-      "adresse": "Avenue Hedi Ouali",
-      "gouvernorat": "nabeul",
-      "tel": "+21672265571",
-      "lat": 36.407048,
-      "lon": 10.624266
-    },
-    {
-      "nom": "PHARMACIE SAYADI CHEDI",
+      "nom": "Pharmacie Sayadi Chedi",
       "adresse": "74 av taieb azzabi 8050 hammamet",
       "gouvernorat": "nabeul",
       "tel": "+21672103514",
@@ -1699,7 +2302,15 @@
       "lon": 10.620481
     },
     {
-      "nom": "PHARMACIE AHMED AMMAR",
+      "nom": "Pharmacie Yosri Guiras",
+      "adresse": "Av Des Nations Unies en face du centre culturel Dar Sébastien",
+      "gouvernorat": "nabeul",
+      "tel": "+21672262662",
+      "lat": 36.405508,
+      "lon": 10.58919
+    },
+    {
+      "nom": "Pharmacie Ahmed Ammar",
       "adresse": "120 avenue taieb mhiri",
       "gouvernorat": "nabeul",
       "tel": "+21672278809",
@@ -1707,63 +2318,143 @@
       "lon": 10.611246
     },
     {
-      "nom": "PHARMACIE KRARTI ÉP. AZAIEZ SARRA",
-      "adresse": "21,rue Farhat Hached",
+      "nom": "Pharmacie Ben Zahra Rimeh",
+      "adresse": "Avenue Hedi Ouali",
       "gouvernorat": "nabeul",
-      "tel": "+21672391243",
-      "lat": 36.695799,
-      "lon": 10.487676
+      "tel": "+21672265571",
+      "lat": 36.407048,
+      "lon": 10.624266
     },
     {
-      "nom": "PHARMACIE BEN SALAH NAOUFEL",
-      "adresse": "avenue Habib Bourguiba - route Nabeul",
+      "nom": "Pharmacie Bouslama Fethi",
+      "adresse": "Avenue Fayçal Ibn Abdelaziz",
       "gouvernorat": "nabeul",
-      "tel": null,
-      "lat": 36.571696,
-      "lon": 10.858073
+      "tel": "+21672226055",
+      "lat": 36.428571,
+      "lon": 10.57571
     },
     {
-      "nom": "PHARMACIE BEN SEDRINE MOHAMED SALAH",
-      "adresse": "Rue 4 janvier place du marché",
+      "nom": "Pharmacie Abdeddayem ep. Kazdaghli Saoussen",
+      "adresse": "Av. Abou Dhabi-Rte de Nabeul - EL MRAZGA",
       "gouvernorat": "nabeul",
-      "tel": "+21672344025",
-      "lat": 36.783211,
-      "lon": 10.988787
+      "tel": "+21672323443",
+      "lat": 36.427619,
+      "lon": 10.674068
     },
     {
-      "nom": "PHARMACIE MERIAM KHOUJA",
-      "adresse": "Boulevard de l'environnement 8080 Menzel temime",
+      "nom": "Pharmacie Gritli Ghada",
+      "adresse": "Avenue Ali Belhouane",
       "gouvernorat": "nabeul",
-      "tel": "+21672344560",
-      "lat": 36.776333,
-      "lon": 10.989161
+      "tel": "+21672306660",
+      "lat": 36.855718,
+      "lon": 11.092035
     },
     {
-      "nom": "PHARMACIE CHAHED MOHAMED SKANDER",
-      "adresse": "Place 23 Janvier 1952",
+      "nom": "Pharmacie Boufaied Abdelkader",
+      "adresse": "Avenue Habib Bourguiba",
       "gouvernorat": "nabeul",
-      "tel": "+21672371018",
-      "lat": 36.649557,
-      "lon": 10.59141
+      "tel": "+21672206254",
+      "lat": 36.845629,
+      "lon": 11.085452
     },
     {
-      "nom": "PHARMACIE AYMEN EL WASSIM AJENGUI",
-      "adresse": "Rue Habib Bourguiba",
+      "nom": "Pharmacie Najjar Soumaya",
+      "adresse": "Rue de la liberté",
       "gouvernorat": "nabeul",
-      "tel": "+21672258544",
-      "lat": 36.538482,
-      "lon": 10.547146
+      "tel": "+21672384223",
+      "lat": 36.576851,
+      "lon": 10.861372
     },
     {
-      "nom": "PHARMACIE DHAOUII ZAHOUA",
-      "adresse": "Rue Edharih sidi Ali Ben aoun",
-      "gouvernorat": "sidi-bouzid",
-      "tel": "+21698679808",
-      "lat": 34.923746,
-      "lon": 9.188791
+      "nom": "Pharmacie Oun Haytham",
+      "adresse": "Av habib bourguiba",
+      "gouvernorat": "nabeul",
+      "tel": "+21672254725",
+      "lat": 36.684007,
+      "lon": 10.578322
     },
     {
-      "nom": "PHARMACIE AISSAOUI AFEF",
+      "nom": "Pharmacie Gara Ali Rached",
+      "adresse": "33 av.H.bourguiba m.temime",
+      "gouvernorat": "nabeul",
+      "tel": "+21672344173",
+      "lat": 36.781136,
+      "lon": 10.991931
+    },
+    {
+      "nom": "Pharmacie Sihem Tira Ben Amor",
+      "adresse": "Rue abd el kader zhioua",
+      "gouvernorat": "nabeul",
+      "tel": "+21672345700",
+      "lat": 36.779863,
+      "lon": 10.989111
+    },
+    {
+      "nom": "Pharmacie Tabena Mohamed",
+      "adresse": "133,Avenue Habib Bourguiba",
+      "gouvernorat": "nabeul",
+      "tel": "+21672286910",
+      "lat": 36.455071,
+      "lon": 10.733176
+    },
+    {
+      "nom": "Pharmacie Lebib Donia",
+      "adresse": "48, avenue Hédi Chaker",
+      "gouvernorat": "nabeul",
+      "tel": "+21653508227",
+      "lat": 36.453725,
+      "lon": 10.737821
+    },
+    {
+      "nom": "Pharmacie Lotfi Gastli",
+      "adresse": "126 AVENUE JEDIDA MAGHREBIA",
+      "gouvernorat": "nabeul",
+      "tel": "+21672232851",
+      "lat": 36.450208,
+      "lon": 10.73141
+    },
+    {
+      "nom": "Pharmacie Hadidane Amira",
+      "adresse": "57 Avenue Bir Challouf",
+      "gouvernorat": "nabeul",
+      "tel": "+21622251789",
+      "lat": 36.451615,
+      "lon": 10.719646
+    },
+    {
+      "nom": "Pharmacie Cité El Wafa Hamida Chouikha",
+      "adresse": "Résidence IBIZA - cité El Wafa AFH 2 el MREZGA",
+      "gouvernorat": "nabeul",
+      "tel": "+21672314622",
+      "lat": 36.436221,
+      "lon": 10.692006
+    },
+    {
+      "nom": "Pharmacie Azaiz ép. Frikha Souad",
+      "adresse": "1,Boulevard du 7 Novembre",
+      "gouvernorat": "nabeul",
+      "tel": "+21672290036",
+      "lat": 36.696915,
+      "lon": 10.491463
+    },
+    {
+      "nom": "Pharmacie Bouaziz ép. Fakhfakh Saoussen",
+      "adresse": "résidence El Foll - avenue de Tunis -Cité Erriadh",
+      "gouvernorat": "nabeul",
+      "tel": "+21699126246",
+      "lat": 36.704802,
+      "lon": 10.414955
+    },
+    {
+      "nom": "Pharmacie Bounasri M'hamed",
+      "adresse": "BIR MROUA",
+      "gouvernorat": "nabeul",
+      "tel": "+21672396070",
+      "lat": 36.79333,
+      "lon": 10.62438
+    },
+    {
+      "nom": "Pharmacie Aissaoui Afef",
       "adresse": "Av. Habib Bourguiba",
       "gouvernorat": "sidi-bouzid",
       "tel": "+21676677457",
@@ -1771,15 +2462,7 @@
       "lon": 9.193693
     },
     {
-      "nom": "PHARMACIE MAHFOUDHI Yathreb",
-      "adresse": "Boulevard de l'environnement - route Sidi Bouzid",
-      "gouvernorat": "sidi-bouzid",
-      "tel": null,
-      "lat": 34.857868,
-      "lon": 9.785944
-    },
-    {
-      "nom": "PHARMACIE GAHBICHE SALAH",
+      "nom": "Pharmacie Gahbiche Salah",
       "adresse": "06, Rue Taieb M'hamdi - Sebalet Ouled Askar",
       "gouvernorat": "sidi-bouzid",
       "tel": "+21698403548",
@@ -1787,55 +2470,7 @@
       "lon": 9.277862
     },
     {
-      "nom": "PHARMACIE NSIBI MOHAMED JEMEY",
-      "adresse": "Rue Ali Belhaouane",
-      "gouvernorat": "sidi-bouzid",
-      "tel": "+21676633632",
-      "lat": 35.037088,
-      "lon": 9.492015
-    },
-    {
-      "nom": "PHARMACIE ZAIDI TAHA",
-      "adresse": "Cité El Wouroud",
-      "gouvernorat": "sidi-bouzid",
-      "tel": "+21676634754",
-      "lat": 35.033033,
-      "lon": 9.469186
-    },
-    {
-      "nom": "PHARMACIE WAFA AMAMI",
-      "adresse": "Route nationale numero 14 en face poste",
-      "gouvernorat": "sidi-bouzid",
-      "tel": "+21676673317",
-      "lat": 34.57334,
-      "lon": 9.421873
-    },
-    {
-      "nom": "PHARMACIE WAJDI DHIFAOUI",
-      "adresse": "Mongi slim",
-      "gouvernorat": "sidi-bouzid",
-      "tel": "+21628600527",
-      "lat": 35.081411,
-      "lon": 9.866617
-    },
-    {
-      "nom": "PHARMACIE YOUSSFI EP GHARBI IBTISSEM",
-      "adresse": "Av. Habib Bourguiba",
-      "gouvernorat": "sidi-bouzid",
-      "tel": "+21626053681",
-      "lat": 34.604998,
-      "lon": 9.602264
-    },
-    {
-      "nom": "PHARMACIE MAJDA CHENINI",
-      "adresse": "Rue elbassora",
-      "gouvernorat": "sidi-bouzid",
-      "tel": "+21676668077",
-      "lat": 34.58067,
-      "lon": 9.843014
-    },
-    {
-      "nom": "PHARMACIE KHALED JELLALI",
+      "nom": "Pharmacie Khaled Jellali",
       "adresse": "Habib bourguiba",
       "gouvernorat": "sidi-bouzid",
       "tel": "+21658538572",
@@ -1843,7 +2478,55 @@
       "lon": 9.42097
     },
     {
-      "nom": "PHARMACIE CHIRAZ NSIRI",
+      "nom": "Pharmacie Youssfi ep Gharbi Ibtissem",
+      "adresse": "Av. Habib Bourguiba",
+      "gouvernorat": "sidi-bouzid",
+      "tel": "+21626053681",
+      "lat": 34.604998,
+      "lon": 9.602264
+    },
+    {
+      "nom": "Pharmacie Wafa Amami",
+      "adresse": "Route nationale numero 14 en face poste",
+      "gouvernorat": "sidi-bouzid",
+      "tel": "+21676673317",
+      "lat": 34.57334,
+      "lon": 9.421873
+    },
+    {
+      "nom": "Pharmacie Majda Chenini",
+      "adresse": "Rue elbassora",
+      "gouvernorat": "sidi-bouzid",
+      "tel": "+21676668077",
+      "lat": 34.58067,
+      "lon": 9.843014
+    },
+    {
+      "nom": "Pharmacie Wajdi Dhifaoui",
+      "adresse": "Mongi slim",
+      "gouvernorat": "sidi-bouzid",
+      "tel": "+21628600527",
+      "lat": 35.081411,
+      "lon": 9.866617
+    },
+    {
+      "nom": "Pharmacie Nouira Raouf",
+      "adresse": "AVENUE DE LA REPUBLIQUE",
+      "gouvernorat": "sidi-bouzid",
+      "tel": "+21676641612",
+      "lat": 34.860267,
+      "lon": 9.786052
+    },
+    {
+      "nom": "Pharmacie Dhaouii Zahoua",
+      "adresse": "Rue Edharih sidi Ali Ben aoun · Bir El Hafey",
+      "gouvernorat": "sidi-bouzid",
+      "tel": "+21698679808",
+      "lat": 34.923746,
+      "lon": 9.188791
+    },
+    {
+      "nom": "Pharmacie Chiraz Nsiri",
       "adresse": "rue 02mars cité nwamer Sidi Bouzid",
       "gouvernorat": "sidi-bouzid",
       "tel": "+21620667484",
@@ -1851,23 +2534,23 @@
       "lon": 9.496562
     },
     {
-      "nom": "PHARMACIE ISSAM BOUZAYEN",
-      "adresse": "Makthar",
-      "gouvernorat": "siliana",
-      "tel": "+21671289389",
-      "lat": 35.85849,
-      "lon": 9.200284
+      "nom": "Pharmacie Zaidi Taha",
+      "adresse": "Cité El Wouroud",
+      "gouvernorat": "sidi-bouzid",
+      "tel": "+21676634754",
+      "lat": 35.033033,
+      "lon": 9.469186
     },
     {
-      "nom": "PHARMACIE OURABI MOHAMED HEDI",
-      "adresse": "14 janvier",
-      "gouvernorat": "siliana",
-      "tel": "+21678893596",
-      "lat": 35.651565,
-      "lon": 9.056299
+      "nom": "Pharmacie Nsibi Mohamed Jemey",
+      "adresse": "Rue Ali Belhaouane",
+      "gouvernorat": "sidi-bouzid",
+      "tel": "+21676633632",
+      "lat": 35.037088,
+      "lon": 9.492015
     },
     {
-      "nom": "PHARMACIE MOHAMED RJEB SFAR",
+      "nom": "Pharmacie Mohamed Rjeb Sfar",
       "adresse": "AV DE L'ENVIRONNEMENT",
       "gouvernorat": "siliana",
       "tel": "+21678806888",
@@ -1875,7 +2558,7 @@
       "lon": 9.621958
     },
     {
-      "nom": "PHARMACIE RIAHI TAOUFIK",
+      "nom": "Pharmacie Riahi Taoufik",
       "adresse": "Rue Farhat Hached",
       "gouvernorat": "siliana",
       "tel": "+21678817369",
@@ -1883,103 +2566,47 @@
       "lon": 9.32377
     },
     {
-      "nom": "PHARMACIE AYADI HASSANINE",
-      "adresse": "5 Rue de l’environnement",
+      "nom": "Pharmacie Tekaya M'hamed Ali",
+      "adresse": "Avenue Habib Bourguiba",
       "gouvernorat": "siliana",
-      "tel": "+21678891632",
-      "lat": 36.325875,
-      "lon": 9.136999
+      "tel": "+21678891452",
+      "lat": 36.324295,
+      "lon": 9.130823
     },
     {
-      "nom": "PHARMACIE SAIDI ROCHDI",
-      "adresse": "21 rue de bizerte Siliana 6100",
+      "nom": "Pharmacie Hasni",
+      "adresse": "Taieb MHIRI",
       "gouvernorat": "siliana",
-      "tel": "+21678872614",
-      "lat": 36.088935,
-      "lon": 9.37037
+      "tel": "+21678893610",
+      "lat": 35.652772,
+      "lon": 9.055372
     },
     {
-      "nom": "PHARMACIE GHEDAS ÉP. BENNOUR JIHENE",
-      "adresse": "Résidence NIRVANA\" - Sahloul 4\"",
+      "nom": "Pharmacie El Hajji Amel",
+      "adresse": "Avenue des martyrs siliana",
+      "gouvernorat": "siliana",
+      "tel": "+21678874676",
+      "lat": 36.084431,
+      "lon": 9.371413
+    },
+    {
+      "nom": "Pharmacie Turki ép. Souissi Soulaima",
+      "adresse": "01, Avenue de l'environnement - imm. Gamoun",
       "gouvernorat": "sousse",
-      "tel": "+21670879831",
-      "lat": 35.833597,
-      "lon": 10.603639
+      "tel": "+21673256435",
+      "lat": 35.866635,
+      "lon": 10.571218
     },
     {
-      "nom": "PHARMACIE AMEL SLIM Ép TOUZI",
-      "adresse": "45, rue Abdelhamid Belkadhi la corniche",
+      "nom": "Pharmacie Ben Romdhane Samir",
+      "adresse": "Avenue Hédi Chaker",
       "gouvernorat": "sousse",
-      "tel": "+21673204580",
-      "lat": 35.837405,
-      "lon": 10.633923
+      "tel": "+21673252011",
+      "lat": 36.300584,
+      "lon": 10.458169
     },
     {
-      "nom": "PHARMACIE FRIGUI HAFEDH",
-      "adresse": "Avenue Ibn Al Jazzar En face Bab Gharbi",
-      "gouvernorat": "sousse",
-      "tel": "+21673212222",
-      "lat": 35.82575,
-      "lon": 10.633541
-    },
-    {
-      "nom": "PHARMACIE PHAMACIE DRISS SAMIA",
-      "adresse": "Avenue Khelifa Karoui khezama ouest sousse",
-      "gouvernorat": "sousse",
-      "tel": "+21673243540",
-      "lat": 35.842782,
-      "lon": 10.599202
-    },
-    {
-      "nom": "PHARMACIE AMINE BEN HESSINE",
-      "adresse": "Rue des Oranges - Khezama Est",
-      "gouvernorat": "sousse",
-      "tel": "+21673277910",
-      "lat": 35.851817,
-      "lon": 10.613983
-    },
-    {
-      "nom": "PHARMACIE MOHAMED HEDI BEN HLIMA",
-      "adresse": "Rue 20 mars jawhra 4000 sousse",
-      "gouvernorat": "sousse",
-      "tel": null,
-      "lat": 35.833329,
-      "lon": 10.619954
-    },
-    {
-      "nom": "PHARMACIE MOHAMED MONCEF BEN CHERIFA",
-      "adresse": "17,rue de France",
-      "gouvernorat": "sousse",
-      "tel": "+21673223843",
-      "lat": 35.827207,
-      "lon": 10.640148
-    },
-    {
-      "nom": "PHARMACIE ACACHA BECHIR SAHBI",
-      "adresse": "25 av.leopold senghor",
-      "gouvernorat": "sousse",
-      "tel": "+21673223029",
-      "lat": 35.833834,
-      "lon": 10.628996
-    },
-    {
-      "nom": "PHARMACIE GHADDAB RYM",
-      "adresse": "Avenue ettahrir boukhzar",
-      "gouvernorat": "sousse",
-      "tel": "+21698451942",
-      "lat": 35.805534,
-      "lon": 10.618331
-    },
-    {
-      "nom": "PHARMACIE NASR RADHOUANE",
-      "adresse": "Avenue de la République",
-      "gouvernorat": "sousse",
-      "tel": "+21673389561",
-      "lat": 35.933263,
-      "lon": 10.296383
-    },
-    {
-      "nom": "PHARMACIE YOUSFI TOUMI SIHEM",
+      "nom": "Pharmacie Yousfi Toumi Sihem",
       "adresse": "Avenue Habib Bourguiba N°15 - Cité Rayhane",
       "gouvernorat": "sousse",
       "tel": "+21692030998",
@@ -1987,63 +2614,7 @@
       "lon": 10.591421
     },
     {
-      "nom": "PHARMACIE KSOUDA BOURAOUI",
-      "adresse": "20,avenue Habib Bourguiba",
-      "gouvernorat": "sousse",
-      "tel": "+21673249253",
-      "lat": 35.82298,
-      "lon": 10.562686
-    },
-    {
-      "nom": "PHARMACIE CHAHED MOHAMED BECHIR",
-      "adresse": "Avenue des Martyrs",
-      "gouvernorat": "sousse",
-      "tel": "+21698404302",
-      "lat": 35.872241,
-      "lon": 10.565627
-    },
-    {
-      "nom": "PHARMACIE OUAHADA FERIDA",
-      "adresse": "Rue el harik en face de la steg",
-      "gouvernorat": "sousse",
-      "tel": "+21673324062",
-      "lat": 35.84489,
-      "lon": 10.59093
-    },
-    {
-      "nom": "PHARMACIE DALY HATEM",
-      "adresse": "Rte de Tunis Km 3",
-      "gouvernorat": "sousse",
-      "tel": "+21673371929",
-      "lat": 35.855725,
-      "lon": 10.601793
-    },
-    {
-      "nom": "PHARMACIE BEN AMEUR EP.ROSTOM BALKIS",
-      "adresse": "Cité Commerciale",
-      "gouvernorat": "sousse",
-      "tel": "+21673253560",
-      "lat": 35.871644,
-      "lon": 10.535554
-    },
-    {
-      "nom": "PHARMACIE BEN SAAD MOHAMED CHERIF",
-      "adresse": "RUE 20 MARS",
-      "gouvernorat": "sousse",
-      "tel": "+21693609581",
-      "lat": 35.868951,
-      "lon": 10.531469
-    },
-    {
-      "nom": "PHARMACIE METHAMEM FAOUZI SIDI BOU ALI",
-      "adresse": "Habib bourguiba",
-      "gouvernorat": "sousse",
-      "tel": "+21673247366",
-      "lat": 35.956079,
-      "lon": 10.470898
-    },
-    {
-      "nom": "PHARMACIE OUMAIMA TRAD",
+      "nom": "Pharmacie Oumaima Trad",
       "adresse": "Av Habib Bourguiba",
       "gouvernorat": "sousse",
       "tel": "+21699226227",
@@ -2051,47 +2622,151 @@
       "lon": 10.624747
     },
     {
-      "nom": "PHARMACIE INES GUELMAMI",
-      "adresse": "Avenue Hedi Chaker 4010",
+      "nom": "Pharmacie Abir Aguir",
+      "adresse": "Km2 rte msaken zaouiet sousse 4081",
       "gouvernorat": "sousse",
-      "tel": "+21622716648",
-      "lat": 36.301302,
-      "lon": 10.455501
+      "tel": "+21658004613",
+      "lat": 35.798581,
+      "lon": 10.620988
     },
     {
-      "nom": "PHARMACIE GHRAIRI SALLEM",
-      "adresse": "Av.Republique",
+      "nom": "Pharmacie Raoudha Seghaier",
+      "adresse": "Av habib bouguiba",
       "gouvernorat": "sousse",
-      "tel": "+21673250033",
-      "lat": 36.135059,
-      "lon": 10.380362
+      "tel": "+21673381421",
+      "lat": 36.133884,
+      "lon": 10.380474
     },
     {
-      "nom": "PHARMACIE BOUSSETTA SALMA",
-      "adresse": "Cité El Mouhit",
+      "nom": "Pharmacie Zebidi",
+      "adresse": "14 Avenue de la République",
       "gouvernorat": "sousse",
-      "tel": "+21654614218",
-      "lat": 36.132771,
-      "lon": 10.377503
+      "tel": "+21673362740",
+      "lat": 35.857679,
+      "lon": 10.597046
     },
     {
-      "nom": "PHARMACIE KSOUS IMED EDDINE",
-      "adresse": "Boulevard de l'Environnement",
+      "nom": "Pharmacie Ernez Fatma",
+      "adresse": "Boulevard 14 janvier, route touristique 4089 el kantaoui",
       "gouvernorat": "sousse",
-      "tel": "+21673250362",
-      "lat": 36.132718,
-      "lon": 10.370175
+      "tel": "+21673348437",
+      "lat": 35.884359,
+      "lon": 10.59744
     },
     {
-      "nom": "PHARMACIE WISSAL DARDOURI JRAD",
-      "adresse": "Boulvard de l’environnement",
+      "nom": "Pharmacie Ben Slimen",
+      "adresse": "Av. de l'Environnement",
       "gouvernorat": "sousse",
-      "tel": "+21698418903",
-      "lat": 35.790982,
-      "lon": 10.62769
+      "tel": "+21673354270",
+      "lat": 35.881708,
+      "lon": 10.536835
     },
     {
-      "nom": "PHARMACIE BEN OUANES HABIBA",
+      "nom": "Pharmacie La Marsa",
+      "adresse": "Avenue Habib Bourguiba",
+      "gouvernorat": "sousse",
+      "tel": "+21673249144",
+      "lat": 35.82479,
+      "lon": 10.560427
+    },
+    {
+      "nom": "Pharmacie Nasr Radhouane",
+      "adresse": "Avenue de la République",
+      "gouvernorat": "sousse",
+      "tel": "+21673389561",
+      "lat": 35.933263,
+      "lon": 10.296383
+    },
+    {
+      "nom": "Pharmacie Hachicha Ahmed",
+      "adresse": "23,Avenue du 1er Juin",
+      "gouvernorat": "sousse",
+      "tel": "+21673259119",
+      "lat": 35.727248,
+      "lon": 10.580663
+    },
+    {
+      "nom": "Pharmacie Rziga Jaouhar",
+      "adresse": "12, rue 20 mars M'saken",
+      "gouvernorat": "sousse",
+      "tel": "+21673259102",
+      "lat": 35.731446,
+      "lon": 10.574011
+    },
+    {
+      "nom": "Pharmacie Ahlem Bacha",
+      "adresse": "Avenue habib bourguiba",
+      "gouvernorat": "sousse",
+      "tel": "+21673255455",
+      "lat": 35.954502,
+      "lon": 10.47406
+    },
+    {
+      "nom": "Pharmacie Mohamed Hedi Ben Hlima",
+      "adresse": "20/03/2025 12:00:00 AM",
+      "gouvernorat": "sousse",
+      "tel": "+21673210034",
+      "lat": 35.833329,
+      "lon": 10.619954
+    },
+    {
+      "nom": "Pharmacie Phamacie Driss Samia",
+      "adresse": "Avenue Khelifa Karoui khezama ouest sousse",
+      "gouvernorat": "sousse",
+      "tel": "+21673243540",
+      "lat": 35.842782,
+      "lon": 10.599202
+    },
+    {
+      "nom": "Pharmacie Frigui Hafedh",
+      "adresse": "Avenue Ibn Al Jazzar En face Bab Gharbi",
+      "gouvernorat": "sousse",
+      "tel": "+21673212222",
+      "lat": 35.82575,
+      "lon": 10.633541
+    },
+    {
+      "nom": "Pharmacie Ghedas ép. Bennour Jihene",
+      "adresse": "Résidence NIRVANA\" - Sahloul 4\"",
+      "gouvernorat": "sousse",
+      "tel": "+21670879831",
+      "lat": 35.833597,
+      "lon": 10.603639
+    },
+    {
+      "nom": "Pharmacie Acacha Bechir Sahbi",
+      "adresse": "25 av.leopold senghor",
+      "gouvernorat": "sousse",
+      "tel": "+21673223029",
+      "lat": 35.833834,
+      "lon": 10.628996
+    },
+    {
+      "nom": "Pharmacie Amine Ben Hessine",
+      "adresse": "Rue des Oranges - Khezama Est",
+      "gouvernorat": "sousse",
+      "tel": "+21673277910",
+      "lat": 35.851817,
+      "lon": 10.613983
+    },
+    {
+      "nom": "Pharmacie Amel Slim Ép Touzi",
+      "adresse": "45, rue Abdelhamid Belkadhi la corniche",
+      "gouvernorat": "sousse",
+      "tel": "+21673204580",
+      "lat": 35.837405,
+      "lon": 10.633923
+    },
+    {
+      "nom": "Pharmacie Mohamed Moncef Ben Cherifa",
+      "adresse": "17,rue de France",
+      "gouvernorat": "sousse",
+      "tel": "+21673223843",
+      "lat": 35.827207,
+      "lon": 10.640148
+    },
+    {
+      "nom": "Pharmacie Ben Ouanes Habiba",
       "adresse": "Avenue Ettaoufik",
       "gouvernorat": "sousse",
       "tel": "+21652105027",
@@ -2099,55 +2774,47 @@
       "lon": 10.60442
     },
     {
-      "nom": "PHARMACIE FARHAT KRIFA",
-      "adresse": "94, Avenue Farhat Hached",
+      "nom": "Pharmacie Ghaddab Rym",
+      "adresse": "Avenue ettahrir boukhzar",
       "gouvernorat": "sousse",
-      "tel": "+21673256196",
-      "lat": 35.728862,
-      "lon": 10.580575
+      "tel": "+21698451942",
+      "lat": 35.805534,
+      "lon": 10.618331
     },
     {
-      "nom": "PHARMACIE BOUHLEL",
-      "adresse": "38 rue taie hachicha",
-      "gouvernorat": "sousse",
-      "tel": "+21673259290",
-      "lat": 35.73516,
-      "lon": 10.578404
-    },
-    {
-      "nom": "PHARMACIE JARRAY NAOUFEL",
-      "adresse": "148, avenue Habib Bourguiba",
+      "nom": "Pharmacie Zakaria Radhouane",
+      "adresse": "Avenue Habib Bourguiba",
       "gouvernorat": "tataouine",
-      "tel": "+21621944048",
-      "lat": 33.059345,
-      "lon": 10.337197
+      "tel": "+21675869752",
+      "lat": 33.060033,
+      "lon": 10.339614
     },
     {
-      "nom": "PHARMACIE CHAHED MAHMOUD",
-      "adresse": "21 Av.Tlili Ahmed",
+      "nom": "Pharmacie Gammar Mabrouka",
+      "adresse": "92,Av. Habib Bourguiba",
       "gouvernorat": "tataouine",
-      "tel": "+21675861249",
-      "lat": 32.930283,
-      "lon": 10.448212
+      "tel": "+21636155385",
+      "lat": 32.934494,
+      "lon": 10.451338
     },
     {
-      "nom": "PHARMACIE ELAZHER SOUHEIL",
-      "adresse": "25 AVENUE HABIB BOURGUIBA",
+      "nom": "Pharmacie Abdennour Abdelmajid",
+      "adresse": "Rue 18 Janvier 1952",
       "gouvernorat": "tataouine",
-      "tel": "+21656505329",
-      "lat": 32.927926,
-      "lon": 10.448493
+      "tel": "+21675860078",
+      "lat": 32.928948,
+      "lon": 10.449656
     },
     {
-      "nom": "PHARMACIE BEN ATTIA ISSAM",
-      "adresse": "Avenue Habib bourguiba",
+      "nom": "Pharmacie Haloui Wassim",
+      "adresse": "Avenue Habib Bourguiba Degueche 2260",
       "gouvernorat": "tozeur",
-      "tel": null,
-      "lat": null,
-      "lon": null
+      "tel": "+21676420050",
+      "lat": 33.983928,
+      "lon": 8.215662
     },
     {
-      "nom": "PHARMACIE KHCHINI FAIZA",
+      "nom": "Pharmacie Khchini Faiza",
       "adresse": "Place de l'Indépendance",
       "gouvernorat": "tozeur",
       "tel": null,
@@ -2155,12 +2822,36 @@
       "lon": 7.880254
     },
     {
-      "nom": "PHARMACIE BENI DAOUD RIDHA",
-      "adresse": "Rue Lamine Chebbi - Cité de l'Hôpital",
+      "nom": "Pharmacie Manita Houssem Eddine",
+      "adresse": "74 avenue farhat hached tozeur",
       "gouvernorat": "tozeur",
-      "tel": "+21676460619",
-      "lat": 33.917394,
-      "lon": 8.130167
+      "tel": "+21676461370",
+      "lat": 33.922385,
+      "lon": 8.13342
+    },
+    {
+      "nom": "Pharmacie Samaali Mohamed",
+      "adresse": "Av.de l'Environnement et rue Ahmed Tlili",
+      "gouvernorat": "zaghouan",
+      "tel": "+21672670014",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmacie Ben Slimene Houda",
+      "adresse": "Avenue Habib Bourguiba",
+      "gouvernorat": "zaghouan",
+      "tel": "+21672678076",
+      "lat": 36.119228,
+      "lon": 10.095629
+    },
+    {
+      "nom": "Pharmacie Ons Hammami",
+      "adresse": "Avenue Habib Bourguiba-HAMMAM ZRIBA",
+      "gouvernorat": "zaghouan",
+      "tel": null,
+      "lat": 36.351851,
+      "lon": 10.208665
     }
   ]
 }

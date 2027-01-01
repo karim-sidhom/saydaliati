@@ -23,7 +23,7 @@ export function extraire(html, gouvernorat) {
   const nuit = new Set([...html.matchAll(/#nuit-(\d+)/g)].map((m) => m[1])); // à ne pas mélanger
   for (const bloc of html.split(/(?=<h2\b)/i).slice(1)) {
     const titre = texte(bloc.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/i)?.[1] ?? "");
-    if (!/^pharmacies? de garde\b/i.test(titre) || /voisins/i.test(titre)) continue;
+    if (!/^(pharmacies? )?de garde\b/i.test(titre) || /voisins|demain/i.test(titre)) continue;
     const vues = new Map();
     for (const [, id, li] of bloc.matchAll(/<li class="ph[^"]*"[^>]*\bdata-ph="(\d+)"[^>]*>([\s\S]*?)<\/li>/g)) {
       if (nuit.has(id)) continue;
@@ -71,7 +71,9 @@ export function jourDeGarde(t) {
   return j === 0 || (j === 6 && t.getUTCHours() >= 13) || FERIES.includes(iso.slice(5)) || FERIES_MOBILES.includes(iso);
 }
 
-// Deuxième source : la liste « Garde de jour » de Tunisie Numérique
+// Deuxième source : la liste « Garde de jour » de Tunisie Numérique.
+// EN PAUSE : le 1er janvier 2027, elle montrait encore la liste de la veille. Mettre true pour la réactiver.
+const SECOURS_TN = false;
 export function extraireTN(html, gouvernorat, date) {
   for (const [, bloc] of html.matchAll(/<details\b[^>]*>([\s\S]*?)<\/details>/gi)) {
     const m = texte(bloc.match(/<summary\b[^>]*>([\s\S]*?)<\/summary>/i)?.[1] ?? "")
@@ -121,7 +123,7 @@ async function main() {
     try { const h = await page(`${BASE}${g}/`); memoriser(memoire, h, g); l = fiches ? null : extraire(h, g); if (!l) raison = "pas de garde publiée"; }
     catch (e) { raison = e.message; }
     await pause();
-    if (!l && garde && !fiches) {
+    if (!l && garde && !fiches && SECOURS_TN) {
       try {
         l = extraireTN(await page(`https://www.tunisienumerique.com/pharmacies-de-garde/${g}/`), g, date); src = "Tunisie Numérique";
         if (l) l = l.map((p) => ({ ...p, ...memoire[g]?.[cle(p.nom)] })); else raison += " ; Tunisie Numérique : pas de liste";
@@ -134,7 +136,7 @@ async function main() {
   await writeFile("annuaire.json", JSON.stringify(memoire));
   if (fiches) { console.log("Mémoire :", Object.values(memoire).reduce((n, m) => n + Object.keys(m).length, 0), "fiches"); return; }
   if (!pharmacies.length) { console.log("Aucune garde publiée : gardes.json n'est pas modifié."); return; }
-  await completer("gardes.json", pharmacies, erreurs, (a) => a.date === date);
+  await completer("gardes.json", pharmacies, erreurs, (a) => a.date === date && a.source === "pharmaciedegarde.tn");
   nettoyerTel(pharmacies);
   await writeFile("gardes.json.tmp", JSON.stringify({
     date, releve: new Date().toISOString(), type: "garde",
