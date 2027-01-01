@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "releve": "2027-01-01T07:41:35.775Z",
+  "releve": "2027-01-01T16:00:59.748Z",
   "type": "garde",
   "source": "pharmaciedegarde.tn",
   "erreurs": [],
@@ -202,8 +202,8 @@
       "adresse": "mostpha Khaznadar malessine",
       "gouvernorat": "tunis",
       "tel": "+21671560659",
-      "lat": 36.801344,
-      "lon": 10.15897
+      "lat": 36.798973,
+      "lon": 10.155178
     },
     {
       "nom": "Pharmacie Ezzouhour Farouk Khabthani",
@@ -1182,7 +1182,7 @@
       "lon": 10.283665
     },
     {
-      "nom": "Pharmacie Bouchoucha Ep.lassoued Monia",
+      "nom": "Pharmacie Ahmed Karim Lassoued",
       "adresse": "18,Avenue d'Algerie",
       "gouvernorat": "bizerte",
       "tel": "+21672433636",
@@ -2703,7 +2703,7 @@
     },
     {
       "nom": "Pharmacie Mohamed Hedi Ben Hlima",
-      "adresse": "20/03/2025 12:00:00 AM",
+      "adresse": "Rue 20 mars jawhra 4000 sousse",
       "gouvernorat": "sousse",
       "tel": "+21673210034",
       "lat": 35.833329,
