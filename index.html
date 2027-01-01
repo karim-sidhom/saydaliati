@@ -714,6 +714,7 @@
 
         /* ══ VUE DE LA RUE ══ */
         .btn-vue { min-height:44px; padding:0 12px; border-radius:10px; font-family:'Tajawal',sans-serif; font-size:13px; font-weight:700; cursor:pointer; white-space:nowrap; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.32); color:var(--gold-shine); }
+        .btn-vue[hidden] { display:none; }
         .garde-act .btn-vue { flex:1; }
         .simple-act { display:flex; flex-direction:column; gap:6px; flex-shrink:0; }
         .simple-act .btn-map { display:flex; align-items:center; justify-content:center; min-height:44px; }
@@ -954,7 +955,7 @@
 <div class="vue" id="vue" role="dialog" aria-modal="true" aria-labelledby="vue-nom">
     <div class="vue-haut"><div class="vue-nom" id="vue-nom"></div><button id="vue-x" aria-label="إغلاق" onclick="fermerVue()">✕</button></div>
     <iframe id="vue-cadre" title="Street View" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
-    <div class="vue-note">أقرب صورة متوفرة من Google · أدِر الصورة بإصبعك لرؤية الصيدلية</div>
+    <div class="vue-note" id="vue-note"></div>
     <div class="vue-bas">
         <button id="vue-rue" onclick="modeVue('rue')">👁 الشارع</button>
         <button id="vue-sat" onclick="modeVue('sat')">🛰 من فوق</button>
@@ -1175,13 +1176,48 @@ async function reverseGeocode(lat,lon){try{const res=await fetch(`https://nomina
 // ══════════════════════════════════════════════════════
 // MODULE VUE — Street View de chaque pharmacie (repris d'Alami)
 // ══════════════════════════════════════════════════════
-let vuePos=null, vueRetour=null;
+let vuePos=null, vuePano=null, vueRetour=null;
+// Repris d'Alami (alami-services.js), sans clé : on lit la couche de couverture Street View (lignes bleues)
+// et on prend le point couvert le plus proche. Jusqu'à 100 m : la rue ; de 100 à 500 m : le quartier ; plus loin : pas de bouton.
+const vues={}, tuiles={};
+function tuileVue(x,y,z){ // → pixels de la tuile, ou null si elle est vide
+    const k=z+'/'+x+'/'+y; return tuiles[k]||(tuiles[k]=new Promise((ok,ko)=>{
+        const im=new Image(),tm=setTimeout(ko,9000);im.crossOrigin='anonymous';
+        im.onerror=()=>{clearTimeout(tm);ko();};
+        im.onload=()=>{clearTimeout(tm);if(im.width<2)return ok(null);try{const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');g.drawImage(im,0,0,256,256);ok(g.getImageData(0,0,256,256).data);}catch(e){ko(e);}};
+        im.src=`https://mts1.googleapis.com/vt?hl=fr&lyrs=svv|cb_client:apiv3&style=40,18&x=${x}&y=${y}&z=${z}`;
+    }).catch(e=>{delete tuiles[k];throw e||new Error('tuile');}));
+}
+async function pointBleu(f,z,c){ // point couvert le plus proche de f, dans les 9 tuiles autour de c
+    const n=256*2**z,px=p=>{const a=d2r(p.lat);return[(p.lon+180)/360*n,(1-Math.log(Math.tan(a)+1/Math.cos(a))/Math.PI)/2*n];};
+    const F=px(f),P=px(c),X=Math.floor(P[0]/256),Y=Math.floor(P[1]/256),l=[];let best=null,bd=Infinity;
+    for(let i=-1;i<2;i++)for(let j=-1;j<2;j++)l.push([X+i,Y+j]);
+    (await Promise.all(l.map(q=>tuileVue(q[0],q[1],z)))).forEach((d,k)=>{
+        if(!d)return;const x0=l[k][0]*256+.5,y0=l[k][1]*256+.5;
+        for(let y=0;y<256;y++)for(let x=0;x<256;x++)if(d[(y*256+x)*4+3]>120){const e=(x0+x-F[0])**2+(y0+y-F[1])**2;if(e<bd){bd=e;best=[x0+x,y0+y];}}
+    });
+    return best&&{lat:Math.atan(Math.sinh(Math.PI*(1-2*best[1]/n)))*180/Math.PI,lon:best[0]/n*360-180};
+}
+function chercherVue(lat,lon){ // null : rien de couvert, ou pas de réseau → pas de bouton
+    const k=lat+','+lon,f={lat,lon},m=(a,b)=>haversineKm(a.lat,a.lon,b.lat,b.lon)*1000;
+    return vues[k]||(vues[k]=(async()=>{
+        let v=await pointBleu(f,17,f);
+        if(!v||m(v,f)>190){v=await pointBleu(f,15,f);if(v)v=(await pointBleu(f,17,v))||v;}
+        if(v)v.d=m(v,f);if(!v||v.d>500)return null;
+        const a=d2r(v.lat),b=d2r(lat),l=d2r(lon-v.lon); // vue tournée vers la pharmacie
+        v.cap=Math.round((Math.atan2(Math.sin(l)*Math.cos(b),Math.cos(a)*Math.sin(b)-Math.sin(a)*Math.cos(b)*Math.cos(l))*180/Math.PI+360)%360)%360;
+        return v;
+    })().catch(()=>{delete vues[k];return null;}));
+}
 function boutonVue(nom,lat,lon){
     const b=document.createElement('button');b.className='btn-vue';b.textContent='👁 شاهدها';b.setAttribute('aria-label','مشاهدة '+nom);
+    b.hidden=true; // n'apparaît que si la photo existe vraiment
+    let pano=null; chercherVue(lat,lon).then(p=>{if(p){pano=p;if(p.d>100)b.textContent='👁 شاهد الحي';b.hidden=false;}});
     b.onclick=()=>{
-        vuePos=lat+','+lon;vueRetour=b;
+        vuePos=lat+','+lon;vuePano=pano;vueRetour=b;
+        document.getElementById('vue-note').textContent=pano.d>100?`أقرب صورة على بعد ${Math.round(pano.d/10)*10} م من الصيدلية`:'صورة من Google · قد يكون الشارع تغيّر منذ ذلك الحين';
         document.getElementById('vue-nom').textContent=nom;
-        document.getElementById('vue-google').href='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+encodeURIComponent(vuePos);
+        document.getElementById('vue-google').href='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+encodeURIComponent(pano.lat.toFixed(6)+','+pano.lon.toFixed(6))+'&heading='+pano.cap;
         document.getElementById('vue').classList.add('ouverte');document.body.style.overflow='hidden';
         document.getElementById('bg-video').pause();
         history.pushState({vue:1},'');modeVue('rue');document.getElementById('vue-x').focus();
@@ -1193,7 +1229,7 @@ function modeVue(m){
     document.getElementById('vue-sat').setAttribute('aria-pressed',m==='sat');
     // location.replace : ne remplit pas l'historique, le bouton retour ferme donc la vue
     document.getElementById('vue-cadre').contentWindow.location.replace(m==='rue'
-        ?'https://maps.google.com/maps?layer=c&cbll='+vuePos+'&cbp=12,0,0,0,0&output=svembed'
+        ?'https://maps.google.com/maps?layer=c&cbll='+vuePano.lat.toFixed(6)+','+vuePano.lon.toFixed(6)+'&cbp=12,'+vuePano.cap+',0,0,0&output=svembed'
         :'https://maps.google.com/maps?q='+vuePos+'&t=k&z=19&output=embed');
 }
 function cacherVue(){
