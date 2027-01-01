@@ -414,6 +414,30 @@
         }
         .btn-map:hover { background: rgba(212,160,23,0.3); box-shadow: 0 0 14px rgba(212,160,23,0.3); }
 
+        /* ══ GARDE / NUIT ══ */
+        .garde-tabs { display:none; gap:8px; margin-bottom:12px; }
+        .garde-tabs button {
+            flex:1; min-height:46px; border-radius:12px; cursor:pointer;
+            font-family:'Tajawal',sans-serif; font-size:14px; font-weight:700;
+            background:var(--card); color:var(--text-dim); border:1px solid rgba(212,160,23,0.25);
+        }
+        .garde-tabs button[aria-pressed="true"] {
+            background:linear-gradient(135deg,var(--gold-deep),var(--gold-bright));
+            color:var(--royal-deep); border-color:var(--gold-shine);
+        }
+        .garde-maj { display:none; font-size:12px; color:var(--text-dim); margin-bottom:14px; text-align:center; }
+        .garde-item { flex-wrap:wrap; }
+        .garde-item .p-name { white-space:normal; overflow:visible; font-size:15px; unicode-bidi:plaintext; text-align:right; }
+        .garde-item .p-adr { font-size:12px; color:var(--text-dim); margin-top:3px; unicode-bidi:plaintext; text-align:right; }
+        .garde-act { display:flex; gap:8px; width:100%; }
+        .garde-act a, .garde-act button {
+            display:flex; align-items:center; justify-content:center; min-height:44px;
+            font-family:'Tajawal',sans-serif; font-size:13px; cursor:pointer;
+        }
+        .garde-act a { flex:1; }
+        .garde-appel { border-radius:10px; font-weight:800; text-decoration:none; background:linear-gradient(135deg,var(--gold-deep),var(--gold-bright)); color:var(--royal-deep); }
+        .garde-fermee { background:none; border:0; color:#ff8d9c; padding:0 8px; }
+
         /* ══ MAPS LINK ══ */
         .maps-global { text-align: center; margin-bottom: 24px; }
         .maps-global a {
@@ -865,6 +889,11 @@
         <span>☽</span>
         <span id="zone-title">الصيدليات القريبة</span>
     </div>
+    <div class="garde-tabs" id="garde-tabs">
+        <button id="tab-garde" aria-pressed="true" onclick="choisirVue('garde')">☽ المناوبة</button>
+        <button id="tab-toutes" aria-pressed="false" onclick="choisirVue('toutes')">✦ كل الصيدليات</button>
+    </div>
+    <div class="garde-maj" id="garde-maj"></div>
     <div class="pharmacy-list" id="pharmacy-list"></div>
 
     <!-- ذيل الصفحة -->
@@ -1016,7 +1045,7 @@ function ttsRestart(){
 function toggleTTS(){ ttsStop(); }
 
 const EMERGENCY_DB = {
-    TN:{name:'تونس',flag:'🇹🇳',numbers:[{num:'190',label:'الشرطة الوطنية'},{num:'197',label:'الحرس الوطني'},{num:'198',label:'الحماية المدنية'},{num:'1404',label:'الإسعاف SAMU'}]},
+    TN:{name:'تونس',flag:'🇹🇳',numbers:[{num:'190',label:'الإسعاف SAMU'},{num:'197',label:'الشرطة (النجدة)'},{num:'198',label:'الحماية المدنية'},{num:'193',label:'الحرس الوطني'}]},
     FR:{name:'فرنسا',flag:'🇫🇷',numbers:[{num:'15',label:'الإسعاف'},{num:'17',label:'الشرطة'},{num:'18',label:'رجال الإطفاء'},{num:'112',label:'طوارئ أوروبا'}]},
     DE:{name:'ألمانيا',flag:'🇩🇪',numbers:[{num:'112',label:'طوارئ / إطفاء'},{num:'110',label:'الشرطة'}]},
     RU:{name:'روسيا',flag:'🇷🇺',numbers:[{num:'112',label:'الطوارئ الموحدة'},{num:'103',label:'الإسعاف'},{num:'102',label:'الشرطة'},{num:'101',label:'الإطفاء'}]},
@@ -1079,6 +1108,102 @@ async function fetchPharm(lat,lon,r,ctrl){const url=`https://nominatim.openstree
 
 async function reverseGeocode(lat,lon){try{const res=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${lat}&lon=${lon}&accept-language=ar`);if(!res.ok)throw new Error('');const d=await res.json();if(d&&d.address){const cc=d.address.country_code?d.address.country_code.toUpperCase():'';const city=d.address.city||d.address.town||d.address.village||'';const state=d.address.state||'';const country=d.address.country||'';return{countryCode:cc,city,state,country};}}catch(e){}return{countryCode:'',city:'',state:'',country:''};}
 
+// ══════════════════════════════════════════════════════
+// MODULE GARDE — pharmacies de garde (jour) et de nuit, Tunisie
+// Lit nuits.json et gardes.json, posés à côté de index.html
+// ══════════════════════════════════════════════════════
+const URL_NUITS='./nuits.json', URL_GARDES='./gardes.json';
+const URL_SIGNALER=''; // ton serveur : reçoit {nom,gouvernorat,type,date}
+const GARDE_KM=30;
+let vueGarde='garde', periodeAffichee='';
+const memoGet=k=>{try{return localStorage.getItem(k);}catch(e){return null;}};
+const memoSet=(k,v)=>{try{localStorage.setItem(k,v);}catch(e){}};
+const heureTunis=(d=new Date())=>new Date(d.getTime()+3600e3); // UTC+1 toute l'année
+const jourISO=d=>d.toISOString().slice(0,10);
+
+// Été (juin-août) : 8h-20h. Reste de l'année : 8h30-19h30.
+function periodeGarde(){
+    const t=heureTunis(),m=t.getUTCHours()*60+t.getUTCMinutes(),ete=[5,6,7].includes(t.getUTCMonth());
+    const a=ete?480:510,b=ete?1200:1170,nuit=m<a||m>=b;
+    const debut=new Date(t); if(nuit&&m<a)debut.setUTCDate(debut.getUTCDate()-1);
+    return{nuit,fin:nuit?(ete?'08:00':'08:30'):(ete?'20:00':'19:30'),cle:(nuit?'nuit-':'jour-')+jourISO(debut)};
+}
+async function chargerGarde(P){
+    const nom=P.nuit?'nuits':'gardes',valable=d=>d&&Array.isArray(d.pharmacies)&&(P.nuit||d.date===jourISO(heureTunis()));
+    try{
+        // ?v change chaque heure : le service worker ne peut pas resservir une vieille liste
+        const res=await fetch((P.nuit?URL_NUITS:URL_GARDES)+'?v='+heureTunis().toISOString().slice(0,13),{signal:AbortSignal.timeout(12000)});
+        if(res.ok){const d=await res.json();if(valable(d)){memoSet('garde-'+nom,JSON.stringify(d));return d;}}
+    }catch(e){}
+    try{const d=JSON.parse(memoGet('garde-'+nom));if(valable(d))return d;}catch(e){}
+    return null;
+}
+function texteMaj(iso){
+    const d=heureTunis(new Date(iso)),h=d.toISOString().slice(11,16);
+    if(jourISO(d)===jourISO(heureTunis()))return'اليوم '+h;
+    if(jourISO(d)===jourISO(heureTunis(new Date(Date.now()-864e5))))return'أمس '+h;
+    return d.getUTCDate()+'/'+(d.getUTCMonth()+1)+'/'+d.getUTCFullYear();
+}
+const nomPropre=n=>n.toLowerCase().replace(/(^|[\s('’.-])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase());
+function fermeesGet(P){try{return JSON.parse(memoGet('fermees-'+P.cle))||{};}catch(e){return{};}}
+function choisirVue(v){vueGarde=v;if(Number.isFinite(currentLat))findNearby(currentLat,currentLng);}
+function majOnglets(visible){
+    document.getElementById('garde-tabs').style.display=visible?'flex':'none';
+    document.getElementById('garde-maj').style.display='none';
+    document.getElementById('tab-garde').setAttribute('aria-pressed',vueGarde==='garde');
+    document.getElementById('tab-toutes').setAttribute('aria-pressed',vueGarde==='toutes');
+}
+// true = la liste de garde est affichée
+async function afficherGarde(lat,lon,seq){
+    const P=periodeGarde(); periodeAffichee=P.cle;
+    pharmacyState('☽ جارٍ تحميل صيدليات المناوبة...');
+    const data=await chargerGarde(P);
+    if(seq!==pharmacySearchSeq)return true;
+    const maj=document.getElementById('garde-maj');
+    document.getElementById('zone-title').textContent=P.nuit?'صيدليات الليل':'صيدليات المناوبة اليوم';
+    if(!data){_lastPharmacyItems=[];pharmacyState('قائمة المناوبة لليوم لم تصل بعد. اضغط على «كل الصيدليات».');return true;}
+    maj.textContent=`حتى الساعة ${P.fin} · آخر تحديث: ${texteMaj(data.releve)}`;maj.style.display='block';
+    const tous=data.pharmacies.filter(p=>p.lat!=null&&p.lon!=null)
+        .map(p=>({...p,id:p.gouvernorat+'|'+p.nom,name:nomPropre(p.nom),dist:haversineKm(lat,lon,p.lat,p.lon)})).sort((a,b)=>a.dist-b.dist);
+    const proches=tous.filter(p=>p.dist<=GARDE_KM);
+    const liste=proches.length>=3?proches:tous.slice(0,5);
+    // Gardes sans GPS : on garde celles du gouvernorat, sans distance, en fin de liste
+    const sansGps=data.pharmacies.filter(p=>p.lat==null||p.lon==null),erreurs=data.erreurs||[];
+    if(sansGps.length||erreurs.length){
+        const ref=(P.nuit?data:await chargerGarde({...P,nuit:true}))||{pharmacies:[]};
+        if(seq!==pharmacySearchSeq)return true;
+        let gouv='',min=Infinity;
+        ref.pharmacies.forEach(p=>{if(p.lat==null)return;const d=haversineKm(lat,lon,p.lat,p.lon);if(d<min){min=d;gouv=p.gouvernorat;}});
+        // Ce gouvernorat n'a pas pu être relevé : mieux vaut le dire que montrer des pharmacies lointaines
+        if(erreurs.some(e=>e.gouvernorat===gouv)){_lastPharmacyItems=[];maj.style.display='none';pharmacyState('قائمة المناوبة لليوم لم تصل بعد. اضغط على «كل الصيدليات».');return true;}
+        sansGps.filter(p=>p.gouvernorat===gouv).forEach(p=>liste.push({...p,id:p.gouvernorat+'|'+p.nom,name:nomPropre(p.nom),dist:null}));
+    }
+    renderGarde(liste,P,5);
+    return true;
+}
+function renderGarde(items,P,shown){
+    const fermees=fermeesGet(P),vis=items.filter(m=>!fermees[m.id]);
+    _lastPharmacyItems=vis.filter(m=>m.dist!=null);
+    const list=document.getElementById('pharmacy-list');list.innerHTML='';
+    if(!vis.length)pharmacyState('لا توجد صيدلية أخرى قريبة.');
+    const mk=(t,c,x)=>{const e=document.createElement(t);e.className=c;if(x!=null)e.textContent=x;return e;};
+    vis.slice(0,shown).forEach((m,i)=>{
+        const item=mk('div','pharmacy-item garde-item'),info=mk('div','p-info'),act=mk('div','garde-act');
+        info.append(mk('div','p-name',m.name),mk('div','p-adr',[m.adresse,m.ville].filter(Boolean).join(', ')),
+            mk('div','p-dist',m.dist==null?'المسافة غير معروفة':`📍 ${m.dist<1?(m.dist*1000).toFixed(0)+' م':m.dist.toFixed(2)+' كم'}`));
+        if(m.tel){const a=mk('a','garde-appel','📞 اتصال');a.href='tel:'+m.tel;act.append(a);}
+        const c=mk('a','btn-map','✦ الطريق');c.target='_blank';c.rel='noopener';c.href=m.dist==null?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([m.nom,m.adresse,m.gouvernorat,'Tunisie'].filter(Boolean).join(', ')):`https://www.google.com/maps/dir/?api=1&destination=${m.lat}%2C${m.lon}`;
+        const f=mk('button','garde-fermee','وجدتها مغلقة');
+        f.onclick=()=>{const x=fermeesGet(P);x[m.id]=1;memoSet('fermees-'+P.cle,JSON.stringify(x));renderGarde(items,P,shown);showNotif('شكراً، أخفيناها من قائمتك',true);
+            if(URL_SIGNALER)fetch(URL_SIGNALER,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nom:m.nom,gouvernorat:m.gouvernorat,type:P.nuit?'nuit':'jour',date:new Date().toISOString()})}).catch(()=>{});};
+        act.append(c,f);item.append(mk('div','p-rank',i+1),info,act);list.append(item);
+    });
+    if(shown<vis.length){const b=mk('button','load-more-btn',`✦ عرض المزيد (${vis.length-shown} متبقية)`);b.onclick=()=>renderGarde(items,P,shown+5);list.append(b);}
+    if(items.some(m=>fermees[m.id])){const b=mk('button','load-more-btn','↺ إظهار الصيدليات المخفية');b.onclick=()=>{memoSet('fermees-'+P.cle,'{}');renderGarde(items,P,shown);};list.append(b);}
+}
+// Bascule automatique jour / nuit si l'appli reste ouverte
+setInterval(()=>{if(vueGarde==='garde'&&periodeAffichee&&periodeGarde().cle!==periodeAffichee&&Number.isFinite(currentLat))findNearby(currentLat,currentLng);},60000);
+
 async function findNearby(lat,lon){
     const seq=++pharmacySearchSeq;
     pharmacyState('جارٍ البحث عن الصيدليات...');
@@ -1086,6 +1211,10 @@ async function findNearby(lat,lon){
     if(seq!==pharmacySearchSeq)return;
     const parts=[geo.city,geo.state,geo.country].filter(Boolean);
     const label=[...new Set(parts)].join('، ');
+    const enTunisie=geo.countryCode?geo.countryCode==='TN':(lat>30.2&&lat<37.6&&lon>7.5&&lon<11.6);
+    majOnglets(enTunisie);
+    if(!enTunisie)periodeAffichee='';
+    if(enTunisie&&vueGarde==='garde'){await afficherGarde(lat,lon,seq);return;}
     const norm=places=>places.map(p=>{const mL=parseFloat(p.lat),mO=parseFloat(p.lon);const n=p.name||(p.display_name&&p.display_name.split(',')[0].trim())||'صيدلية';return{name:n,lat:mL,lon:mO,dist:haversineKm(lat,lon,mL,mO)};}).sort((a,b)=>a.dist-b.dist);
     async function tryR(rIdx,req=true){
         const r=RADII[rIdx]; if(!r)return false;
